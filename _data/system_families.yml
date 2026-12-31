@@ -1,6 +1,6 @@
-- { id: day, name: "Day and diary lists", about: "Work is tied to dates." }
-- { id: autofocus, name: "Autofocus and SuperFocus", about: "One long list, worked in pages or parts by what stands out." }
-- { id: final, name: "The Final Version", about: "Tasks are weighed against each other to build a short chain." }
-- { id: long, name: "Other ways to work a list", about: "Other rules for choosing the next task from a list." }
-- { id: short, name: "Short lists and no list", about: "You hold only a few tasks at a time, with no master list." }
-- { id: project, name: "Building up projects", about: "You take on more only when what you have is under control." }
+- { id: day, name: "Day lists" }
+- { id: autofocus, name: "Autofocus" }
+- { id: final, name: "Final Version" }
+- { id: long, name: "Other full lists" }
+- { id: short, name: "Short or no list" }
+- { id: project, name: "Projects" }

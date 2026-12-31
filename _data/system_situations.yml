@@ -1,55 +1,13 @@
-- when: "I’m new to all this"
-  try:
-    - { id: simple-scanning, why: "One list, one rule. A good way to learn what \"standing out\" feels like." }
-    - { id: af1, why: "One of Mark’s lasting favourites, with full instructions." }
-- when: "I have a few tasks and I’m stuck on them"
-  try:
-    - { id: 3t, why: "Rotate between three. Mark found it very effective for projects that have got stuck." }
-    - { id: five-two, why: "The 2/1 version alternates just two tasks until one gives way." }
-- when: "I want to overhaul how I manage my projects"
-  try:
-    - { id: spinning-plates, why: "Bring projects up to date a few at a time and find your real limit." }
-    - { id: girkir, why: "The same idea with simpler rules." }
-    - { id: dit, why: "One Current Initiative gets your first effort every day." }
-- when: "I’m far behind, or just back from holiday"
-  try:
-    - { id: girkir, why: "Mark’s own example of when to use it." }
-    - { id: dit, why: "The Current Initiative suits backlogs, and the daily list shows why you fell behind." }
-- when: "I have a deadline and I’m panicking"
-  try:
-    - { id: panic-list, why: "Made for exactly this. Drop it when the deadline has passed." }
-- when: "I keep putting things off"
-  try:
-    - { id: resistance-zero, why: "Only ever do what you feel no resistance to, and let scanning wear the rest down." }
-    - { id: random, why: "Takes the decision away from you." }
-    - { id: simple-powerful, why: "The opposite approach: do what you are resisting most." }
-- when: "My days are unpredictable"
-  try:
-    - { id: next-hour, why: "Mark relied on it when he couldn’t plan a day ahead." }
-    - { id: bounce, why: "Keeps a full list and still responds quickly." }
-- when: "I’m juggling lots of urgent things"
-  try:
-    - { id: af2, why: "Mark’s suggestion for a lot of urgent tasks." }
-    - { id: superfocus, why: "Has a column for urgent work and still moves the rest along." }
-- when: "I start things and don’t finish them"
-  try:
-    - { id: superfocus, why: "Unfinished tasks must be worked on before you can move on." }
-    - { id: af4-3t, why: "Finish two of three tasks before taking more." }
-- when: "I want everything on one list"
-  try:
-    - { id: fvp, why: "Mark’s choice in 2020 for long lists." }
-    - { id: nq-fvp, why: "Lighter to run. In 2022 he said it was the one he kept coming back to." }
-    - { id: simple-scanning, why: "The fewest rules." }
-- when: "My list is too long and never shrinks"
-  try:
-    - { id: real-af, why: "Clears out anything older than two days, every day." }
-    - { id: af1, why: "Dismisses pages you keep passing over." }
-    - { id: dwm, why: "Tasks expire by themselves." }
-- when: "Long lists put me off"
-  try:
-    - { id: five-two, why: "Never more than five tasks." }
-    - { id: no-list-fvp, why: "Builds each day from what you want to do first." }
-    - { id: predict, why: "Write a list, then don’t look at it." }
-- when: "I want to know when I’m done for the day"
-  try:
-    - { id: dit, why: "A closed list with an end." }
+# Which systems fit a situation. Every pick rests on the system's rules or on something Mark wrote about it.
+- { when: "A few tasks, all stuck", try: [3t, five-two] }
+- { when: "Overhauling projects", try: [spinning-plates, girkir, dit] }
+- { when: "Far behind", try: [girkir, dit] }
+- { when: "Deadline close", try: [panic-list, first-and-last] }
+- { when: "Putting things off", try: [resistance-zero, random, no-list-fvp] }
+- { when: "Unpredictable days", try: [next-hour, bounce] }
+- { when: "Many urgent tasks", try: [af2, superfocus] }
+- { when: "Starting but not finishing", try: [superfocus, af4-3t] }
+- { when: "Everything on one list", try: [fvp, nq-fvp, simple-scanning] }
+- { when: "List too long", try: [real-af, af1, dwm] }
+- { when: "Long lists don’t work", try: [five-two, no-list-fvp] }
+- { when: "Finishing each day’s work", try: [dit] }
