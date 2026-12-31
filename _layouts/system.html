@@ -7,34 +7,36 @@ layout: guide
 <h1>{{ s.name | escape }}{% if s.abbr %} <small>{{ s.abbr }}</small>{% endif %}</h1>
 <p class="when">{% if s.when %}{{ s.when }}{% else %}{{ s.date | date: "%B %Y" }}{% endif %}</p>
 <p class="lead">{{ s.how | escape }}</p>
-<dl class="facts">
-  <dt>Good for</dt><dd>{{ s.good | escape }}</dd>
-  <dt>Watch out for</dt><dd>{{ s.watch | escape }}</dd>
-  <dt>In Mark’s posts</dt><dd>
+<dl class="group facts">
+  {%- if s.good %}
+  <div><dt>Good for</dt><dd>{{ s.good | escape }}</dd></div>
+  {%- endif %}
+  <div><dt>Limits</dt><dd>{{ s.watch | escape }}</dd></div>
+  <div><dt>Mark’s posts</dt><dd>
     {%- if s.links %}{% for l in s.links %}{% include source-link.html url=l.url text=l.text %}{% unless forloop.last %}, {% endunless %}{% endfor %}
-    {%- else %}{% include source-link.html url=s.src text="Rules" %}{% endif %}</dd>
+    {%- else %}{% include source-link.html url=s.src text="Rules" %}{% endif %}</dd></div>
 </dl>
 <figure class="mark"><blockquote>{{ s.quote }}</blockquote><figcaption>Mark Forster{% if s.quote_about %} {{ s.quote_about }}{% endif %}, {% include source-link.html url=s.src text="original post" %}</figcaption></figure>
 {{ content }}
 {%- if site.data.system_rules[s.id] %}
-<h2>Rule card</h2>
-<p>The steps in short, in our words. <button type="button" onclick="window.print()">Print this card</button> or <a href="{{ '/systems/cards/' | relative_url }}">see all the cards</a>.</p>
+<h2>Rules</h2>
 {% include system-card.html s=s %}
+<p><button type="button" onclick="window.print()">Print card</button></p>
 {%- endif %}
 {%- assign comments = site.data.system_comments[s.id] %}
 {%- if comments %}
 {%- assign later = comments | where: "later", true %}
 {%- assign tips = comments | where_exp: "c", "c.later != true" %}
-<h2 id="comments">What Mark added in his comments</h2>
-<p>Copied from his replies to readers under the blog posts. The headings are ours. Follow a link to read the whole exchange.</p>
-{%- if tips.size > 0 %}{% include mark-comments.html title="Tips and explanations" list=tips %}{% endif %}
-{%- if later.size > 0 %}{% include mark-comments.html title="What he said about it later" list=later %}{% endif %}
+<h2 id="comments">Mark’s comments</h2>
+<p>His words, from the blog. Headings added.</p>
+{%- if tips.size > 0 %}{% include mark-comments.html title="Tips" list=tips %}{% endif %}
+{%- if later.size > 0 %}{% include mark-comments.html title="Later views" list=later %}{% endif %}
 {%- endif %}
 {%- assign forum = site.data.system_forum[s.id] %}
 {%- if forum %}
-<h2 id="forum">What Mark wrote on the forum</h2>
-<p>Copied from his own posts in the discussion forum. The headings are ours. The links go to the original site, where you can read the whole discussion.</p>
-{% for p in forum %}
-<figure class="mark"><figcaption class="topic">{{ p.heading | escape }}</figcaption><blockquote class="lines">{{ p.text | escape }}</blockquote><p class="from">Mark Forster, <a href="http://markforster.squarespace.com/forum/post/{{ p.topic }}#post{{ p.post }}">forum post on {{ p.date | date: "%-d %B %Y" }}</a></p></figure>
-{% endfor %}
+<h2 id="forum">Mark’s forum posts</h2>
+<p>His words, from the original forum. Headings added.</p>
+<div class="group quotes">{% for p in forum %}
+<details><summary>{{ p.heading | escape }}</summary><blockquote>{{ p.text | escape }}</blockquote><p class="from"><a href="http://markforster.squarespace.com/forum/post/{{ p.topic }}#post{{ p.post }}">Forum post, {{ p.date | date: "%-d %B %Y" }}</a></p></details>
+{% endfor %}</div>
 {%- endif %}

@@ -63,6 +63,7 @@ blockquote { margin: 0 0 14px; padding-left: 20px; border-left: 3px solid #cdcdc
 .post-list { margin: 0; padding: 0; list-style: none; }
 .post-list li { display: flex; gap: 14px; }
 .post-list time { flex: 0 0 48px; }
+.dated time { flex-basis: 90px; }
 
 aside { font-size: 12.6px; line-height: 1.8; }
 aside section { margin-bottom: 30px; }
@@ -77,3 +78,9 @@ aside p { margin: 0; }
   .page { display: block; padding-top: 28px; }
   .site-nav a { padding: 10px 14px; }
 }
+
+.topics { width: 100%; border-collapse: collapse; line-height: 1.5; }
+.topics th { text-align: left; color: #333; }
+.topics th, .topics td { padding: 8px 10px 8px 0; border-bottom: 1px dotted #cdcdcd; vertical-align: top; }
+.topics td:last-child { white-space: nowrap; }
+.topics span { display: block; font-size: 11px; }

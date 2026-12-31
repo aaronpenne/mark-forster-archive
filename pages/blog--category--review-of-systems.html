@@ -1,0 +1,13 @@
+---
+layout: "default"
+title: "Review of Systems"
+permalink: "/blog/category/review-of-systems/"
+---
+<h1>Review of Systems</h1>
+{%- assign posts = site.categories["Review of Systems"] %}
+<p>{{ posts | size }} posts, newest first.</p>
+<ul class="post-list dated">
+  {%- for post in posts %}
+  <li><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+  {%- endfor %}
+</ul>

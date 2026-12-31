@@ -48,7 +48,7 @@
       ...meta, count, pageOf, systems,
       common: new Map(meta.common.map((word, i) => [word, i])),
       titles: meta.pages.map(page => words(page[1])),
-      years: meta.day.map(day => new Date(EPOCH + day * 864e5).getUTCFullYear()),
+      years: meta.day.map(day => day < 0 ? 0 : new Date(EPOCH + day * 864e5).getUTCFullYear()),
       mark: meta.authors.indexOf('Mark Forster'),
       averageLength: meta.length.reduce((a, b) => a + b, 0) / meta.length.length,
     };
@@ -240,7 +240,7 @@
     const kind = field.in.value, year = +field.year.value, system = index.systems.get(field.system.value);
     return entry => {
       const page = index.pages[index.pageOf[entry]];
-      return (!kind || (kind === 'mark' ? index.author[entry] === index.mark : kind === (page[2] ? 'forum' : entry === page[3] ? 'posts' : 'comments')))
+      return (!kind || (kind === 'mark' ? index.author[entry] === index.mark : kind === (page[2] === 1 ? 'forum' : entry === page[3] ? 'posts' : 'comments')))
         && (!year || index.years[entry] === year)
         && (!system || system.has(entry));
     };
@@ -254,7 +254,7 @@
       pages.get(page).push(hit);
     }
     const byDate = (a, b) => index.day[a.entry] - index.day[b.entry] || a.entry - b.entry;
-    const order = { new: (a, b) => byDate(b, a), old: byDate }[sort] || ((a, b) => b.score - a.score || a.entry - b.entry);
+    const order = { new: (a, b) => byDate(b, a), old: (a, b) => (index.day[a.entry] < 0) - (index.day[b.entry] < 0) || byDate(a, b) }[sort] || ((a, b) => b.score - a.score || a.entry - b.entry);
     const groups = [...pages].map(([page, list]) => ({ page, list: list.sort(order) }));
     for (const g of groups) g.score = g.list[0].score * (1 + Math.min(0.3, 0.05 * (g.list.length - 1)));
     return groups.sort((a, b) => sort ? order(a.list[0], b.list[0]) : b.score - a.score || a.page - b.page);
@@ -300,8 +300,8 @@
     const texts = [];
     const add = ({ entry }) => {
       const id = anchor(entry);
-      const kind = page[2] ? (id ? 'Forum reply' : 'Forum topic') : id ? 'Comment' : 'Post';
-      const date = new Date(EPOCH + index.day[entry] * 864e5).toLocaleDateString('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
+      const kind = id ? ['Comment', 'Forum reply'][page[2]] : ['Post', 'Forum topic', 'Page'][page[2]];
+      const date = index.day[entry] < 0 ? '' : new Date(EPOCH + index.day[entry] * 864e5).toLocaleDateString('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
       const author = index.authors[index.author[entry]];
       const text = element('p', { textContent: '…' });
       box.append(element('div', { className: 'hit' }, text, element('p', { className: 'source' },
@@ -317,14 +317,14 @@
         return;
       }
       for (const [node, id] of texts.splice(0)) {
-        const body = (id ? doc.getElementById(id) : doc.querySelector('article'))?.querySelector('.body');
+        const body = (id ? doc.getElementById(id)?.querySelector('.body') : doc.querySelector('article .body') || doc.querySelector('main'));
         body?.querySelectorAll('p, br, li, blockquote, div').forEach(n => n.after(' '));
         node.replaceChildren(...excerpt(body?.textContent || '', marked));
       }
     };
     add(list[0]);
     if (list.length > 1) {
-      const rest = element('button', { className: 'link', textContent: `${list.length - 1} more on this page` });
+      const rest = element('button', { textContent: `${list.length - 1} more on this page` });
       rest.addEventListener('click', () => {
         rest.remove();
         list.slice(1).forEach(add);
@@ -404,12 +404,12 @@
   status.textContent = 'Loading…';
   open().then(opened => {
     index = opened;
-    const years = [...new Set(index.years)].sort((a, b) => b - a);
+    const years = [...new Set(index.years)].filter(Boolean).sort((a, b) => b - a);
     field.year.append(...years.map(year => new Option(year)));
     field.system.append(...[...index.systems.keys()].map(name => new Option(name)));
-    if (index.pages.some(p => p[2])) {
+    if (index.pages.some(p => p[2] === 1)) {
       form.querySelector('label[hidden]').hidden = false;
-      field.q.placeholder = 'Posts, comments and forum';
+      field.q.placeholder = 'Posts, comments, pages and forum';
     }
     const params = new URLSearchParams(location.search);
     for (const [name, value] of params) {

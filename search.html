@@ -1,12 +1,12 @@
 ---
 layout: guide
 title: Search
-description: Search Mark Forster’s posts and their comments.
+description: Search Mark Forster’s posts, comments and pages.
 permalink: /search/
 ---
 <h1>Search</h1>
 <form class="search" id="search" role="search" data-root="{{ '/' | relative_url }}">
-  <input type="search" name="q" aria-label="Search" placeholder="Posts and comments" autocomplete="off" enterkeyhint="search">
+  <input type="search" name="q" aria-label="Search" placeholder="Posts, comments and pages" autocomplete="off" enterkeyhint="search">
   <fieldset class="scope">
     <legend class="sr">Show</legend>
     <label><input type="radio" name="in" value="" checked><span>All</span></label>
@@ -16,8 +16,8 @@ permalink: /search/
     <label><input type="radio" name="in" value="mark"><span>By Mark</span></label>
   </fieldset>
   <div class="menus">
-    <select name="system" aria-label="System"><option value="">Any system</option></select>
-    <select name="year" aria-label="Year"><option value="">Any year</option></select>
+    <select name="system" aria-label="System"><option value="">System</option></select>
+    <select name="year" aria-label="Year"><option value="">Year</option></select>
     <select name="sort" aria-label="Order"><option value="">Best match</option><option value="new">Newest</option><option value="old">Oldest</option></select>
   </div>
 </form>

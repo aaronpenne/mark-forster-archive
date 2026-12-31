@@ -2,11 +2,12 @@
 """Build the search index in assets/search/ from the built site.
 
 Run `jekyll build` first, then `python3 tools/build_search.py [SITE_DIR]`.
-Reads every page that has an <article> plus optional div.comment blocks.
+Reads posts and forum topics (an <article> plus div.comment blocks) and the
+standalone pages listed in pages/, apart from the category lists.
 assets/search.js reads these files:
 
-meta.json  pages    [url, title, forum 0/1, index of first entry, reply anchors or 0]
-           entries  parallel lists: author, day (since 2000-01-01), length
+meta.json  pages    [url, title, kind (0 post, 1 forum topic, 2 page), index of first entry, reply anchors or 0]
+           entries  parallel lists: author, day (since 2000-01-01, -1 if undated), length
            systems  [name, entry numbers as gaps]
            common   words kept in their own shard and optional in a query
 vocab.txt  one "word count" per line
@@ -42,9 +43,11 @@ COMMON = (
 class Page(HTMLParser):
     """Collects the article and comments of one page."""
 
-    def __init__(self):
+    def __init__(self, whole=False):
         super().__init__(convert_charrefs=True)
         self.stack = []
+        self.whole = whole
+        self.name = ""
         self.title = self.date = self.author = ""
         self.entries = []
 
@@ -52,7 +55,8 @@ class Page(HTMLParser):
         attrs = dict(attrs)
         classes = (attrs.get("class") or "").split()
         role = None
-        if tag == "article":
+        if tag == "article" or (tag == "main" and self.whole):
+            role = "text" if tag == "main" else None
             self.entries.append({"id": "", "text": [], "signature": []})
         elif "comment" in classes and self.entries:
             role = "comment"
@@ -61,7 +65,9 @@ class Page(HTMLParser):
             role = "text"
         elif "signature" in classes:
             role = "signature"
-        elif tag == "h1" and self.inside("article"):
+        elif tag == "title":
+            role = "name"
+        elif tag == "h1" and (self.whole or self.inside("article")):
             role = "title"
         elif tag == "time" and self.inside("article") and not self.date:
             self.date = attrs.get("datetime", "")
@@ -87,7 +93,7 @@ class Page(HTMLParser):
 
     def handle_data(self, data):
         role = next((r for _, r in reversed(self.stack) if r), None)
-        if role in ("title", "author"):
+        if role in ("title", "author", "name"):
             setattr(self, role, getattr(self, role) + data)
         elif role in ("text", "signature"):
             self.entries[-1][role].append(data)
@@ -112,6 +118,8 @@ def gaps(numbers):
 
 def day(text):
     text = text.split(" at ")[0]
+    if not text:
+        return -1
     for form in ("%Y-%m-%d", "%B %d, %Y"):
         try:
             return (datetime.datetime.strptime(text.strip(), form).date() - EPOCH).days
@@ -143,20 +151,25 @@ def main():
     postings, tagged = defaultdict(list), defaultdict(list)
     count = 0
     paths = [p for d in ("[0-9]*", "forum/post", "fv-forum/post") for p in site.glob(f"{d}/**/index.html")]
-    for path in sorted(paths):
-        page = Page()
+    standalone = set()
+    for source in (ROOT / "pages").glob("*.html"):
+        link = re.search(r'^permalink: "?/([^"\n]*)', source.read_text(encoding="utf-8"), re.M)[1]
+        if not link.startswith("blog/"):
+            standalone.add(site / link / "index.html" if link.endswith("/") else site / link)
+    for path in sorted([*paths, *standalone]):
+        page = Page(whole=path in standalone)
         page.feed(path.read_text(encoding="utf-8"))
         if not page.entries:
             continue
-        url = path.parent.relative_to(site).as_posix() + "/"
+        url = path.relative_to(site).as_posix().removesuffix("index.html")
         forum = int("forum" in url.split("/")[0])
-        title = " ".join(page.title.split())
+        title = " ".join((page.title or page.name.split(" | ")[0]).split())
         in_title = find(title)
         anchors = [e["id"] for e in page.entries[1:]]
         if not all(anchors):
             sys.exit(f"{url}: a comment has no id")
         numbered = anchors == [f"c{i + 1}" for i in range(len(anchors))]
-        pages.append([url, title, forum, count, 0 if numbered else anchors])
+        pages.append([url, title, 2 if page.whole else forum, count, 0 if numbered else anchors])
         for i, entry in enumerate(page.entries):
             text = "".join(entry["text"])
             if i:
@@ -199,8 +212,8 @@ def main():
         "systems": [[s["name"], gaps(tagged[i])] for i, s in enumerate(systems) if tagged[i]],
         "common": COMMON, "shards": SHARDS,
     })
-    forum_pages = sum(p[2] for p in pages)
-    print(f"{len(pages) - forum_pages} posts, {forum_pages} forum topics, {count - len(pages)} comments and replies, {len(postings)} words")
+    kinds = [sum(p[2] == kind for p in pages) for kind in range(3)]
+    print(f"{kinds[0]} posts, {kinds[1]} forum topics, {kinds[2]} pages, {count - len(pages)} comments and replies, {len(postings)} words")
 
 
 if __name__ == "__main__":
