@@ -15,7 +15,16 @@ plugins:
 # Categories are left out on purpose: index and README links rely on date and title only.
 permalink: /:year/:month/:day/:title/
 
+collections:
+  topics:
+    output: true
+
 defaults:
+  - scope:
+      path: ""
+      type: topics
+    values:
+      layout: topic
   - scope:
       path: ""
       type: posts

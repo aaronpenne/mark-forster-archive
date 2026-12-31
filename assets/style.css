@@ -74,3 +74,9 @@ aside p { margin: 0; }
   .page { display: block; padding-top: 28px; }
   .site-nav a { padding: 10px 14px; }
 }
+
+.topics { width: 100%; border-collapse: collapse; line-height: 1.5; }
+.topics th { text-align: left; color: #333; }
+.topics th, .topics td { padding: 8px 10px 8px 0; border-bottom: 1px dotted #cdcdcd; vertical-align: top; }
+.topics td:last-child { white-space: nowrap; }
+.topics span { display: block; font-size: 11px; }

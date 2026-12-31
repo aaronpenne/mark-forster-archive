@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<p class="post-nav"><a href="{{ page.forum | prepend: '/' | append: '/' | relative_url }}">{{ page.forum_title }}</a>
+  {%- assign year = page.started | slice: 0, 4 %} | Topics from {{ year }}</p>
+<h1>{{ page.title | escape }}</h1>
+<section class="comments">
+{{ content }}
+</section>
+<p class="meta"><a href="{{ page.original_url }}">Original topic</a></p>
