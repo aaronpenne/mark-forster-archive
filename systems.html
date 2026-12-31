@@ -7,18 +7,18 @@ permalink: /systems/
 {%- assign all = site.data.systems | sort: "date" -%}
 {%- assign families = site.data.system_families -%}
 <h1>Systems</h1>
-<p class="lead">{{ all | size }} time management systems by Mark Forster, {{ all.first.date | date: "%Y" }} to {{ all.last.date | date: "%Y" }}.</p>
+<p>{{ all | size }} time management systems by Mark Forster, {{ all.first.date | date: "%Y" }} to {{ all.last.date | date: "%Y" }}.</p>
 <ul class="jump"><li><a href="#choose">Choose</a></li><li><a href="#compare">Compare</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#list">List</a></li></ul>
 
 <h2 id="choose">Choose</h2>
-<dl class="group situations">
+<dl class="situations">
   {%- for x in site.data.system_situations %}
   <div><dt>{{ x.when }}</dt><dd>{% for id in x.try %}{% assign s = all | where: "id", id | first %}<a href="{{ '/systems/' | append: id | append: '/' | relative_url }}">{{ s.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd></div>
   {%- endfor %}
 </dl>
 
 <h2 id="compare">Compare</h2>
-<p>Strengths come from what Mark wrote.</p>
+<p>An x means yes. The strengths are ones Mark wrote about.</p>
 <form id="filter" hidden>
   <fieldset><legend>Filter by strength</legend>
     <label><input type="checkbox" value="urgent"> Urgent tasks</label>
@@ -67,14 +67,14 @@ permalink: /systems/
 <h2 id="list">List</h2>
 {%- for f in families %}{% assign members = all | where: "family", f.id %}
 <h3>{{ f.name }}</h3>
-<dl class="group systems">
+<dl class="systems">
   {%- for s in members %}
-  <div id="{{ s.id }}"><dt><a href="{{ '/systems/' | append: s.id | append: '/' | relative_url }}">{{ s.name }}</a>{% if s.abbr %} <small>{{ s.abbr }}</small>{% endif %}</dt>
+  <div id="{{ s.id }}"><dt><a href="{{ '/systems/' | append: s.id | append: '/' | relative_url }}">{{ s.name }}</a>{% if s.abbr %} ({{ s.abbr }}){% endif %}</dt>
   <dd>{{ s.how | escape }}</dd></div>
   {%- endfor %}
 </dl>
 {%- endfor %}
-<p class="note">Covers systems Mark named or wrote up on the blog. See also his own <a href="{{ '/tm-systems/' | relative_url }}">TM Systems</a> page.</p>
+<p>Covers systems Mark named or wrote up on the blog. See also his own <a href="{{ '/tm-systems/' | relative_url }}">TM Systems</a> page.</p>
 
 <script>
   const form = document.getElementById('filter');

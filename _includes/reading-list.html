@@ -1,10 +1,10 @@
-<ol class="cards">
+<ul class="reading">
   {%- for item in include.items %}
   {%- assign path = item.post | prepend: '_posts/' %}
   {%- assign md = path | append: '.md' %}
   {%- assign html = path | append: '.html' %}
   {%- assign post = site.posts | where: 'path', md | first %}
   {%- unless post %}{% assign post = site.posts | where: 'path', html | first %}{% endunless %}
-  <li><a href="{{ post.url | relative_url }}"><b>{{ post.title | escape }}</b><span>{{ item.note | smartify }} <small>{{ post.date | date: "%b&nbsp;%Y" }}</small></span></a></li>
+  <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>, {{ post.date | date: "%B&nbsp;%Y" }}<br>{{ item.note | smartify }}</li>
   {%- endfor %}
-</ol>
+</ul>

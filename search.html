@@ -7,18 +7,11 @@ permalink: /search/
 <h1>Search</h1>
 <form class="search" id="search" role="search" data-root="{{ '/' | relative_url }}">
   <input type="search" name="q" aria-label="Search" placeholder="Posts, comments and pages" autocomplete="off" enterkeyhint="search">
-  <fieldset class="scope">
-    <legend class="sr">Show</legend>
-    <label><input type="radio" name="in" value="" checked><span>All</span></label>
-    <label><input type="radio" name="in" value="posts"><span>Posts</span></label>
-    <label><input type="radio" name="in" value="comments"><span>Comments</span></label>
-    <label hidden><input type="radio" name="in" value="forum"><span>Forum</span></label>
-    <label><input type="radio" name="in" value="mark"><span>By Mark</span></label>
-  </fieldset>
   <div class="menus">
-    <select name="system" aria-label="System"><option value="">System</option></select>
-    <select name="year" aria-label="Year"><option value="">Year</option></select>
-    <select name="sort" aria-label="Order"><option value="">Best match</option><option value="new">Newest</option><option value="old">Oldest</option></select>
+    <label>Search in <select name="in"><option value="">Everything</option><option value="posts">Posts</option><option value="comments">Comments</option><option value="forum" hidden disabled>Forum</option><option value="mark">Mark’s words only</option></select></label>
+    <label>System <select name="system"><option value="">Any</option></select></label>
+    <label>Year <select name="year"><option value="">Any</option></select></label>
+    <label>Order <select name="sort"><option value="">Best match</option><option value="new">Newest</option><option value="old">Oldest</option></select></label>
   </div>
 </form>
 <noscript><p>Search needs JavaScript. <a href="{{ '/archive/' | relative_url }}">Browse all posts</a></p></noscript>

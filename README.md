@@ -28,7 +28,7 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `_posts/` | Blog posts and comments |
 | `blog/`, `archive.html` | The blog's front page and the full list by year |
 | `_layouts/default.html`, `assets/style.css` | Look of the blog, as on the original site |
-| `_layouts/guide.html`, `assets/guide.css` | Look of the guide, based on Apple's Human Interface Guidelines |
+| `_layouts/guide.html`, `assets/guide.css` | Look of the guide: plain, light, in the typefaces of the original site |
 | `index.html`, `start-here.html`, `topics.html`, `systems.html`, `cards.html`, `_systems/` | Guide pages |
 | `_data/guide_nav.yml` | Guide menu and home page |
 | `_data/start_here.yml`, `_data/trails.yml` | Posts listed on Start here and Topics |
