@@ -7,6 +7,7 @@ An unofficial archive of [markforster.squarespace.com](http://markforster.square
 ## What is here
 
 - **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,031 posts we know of, with reader comments, in the look of the original site. It includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
+- **[General Forum](https://aaronpenne.github.io/mark-forster-archive/forum/)** and **[FV and FVP Forum](https://aaronpenne.github.io/mark-forster-archive/fv-forum/)**: topics and replies, without the later spam. Removed posts are listed in `tools/removed-spam*.tsv`.
 - **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each. Added later, and labelled so.
 - **[Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/)** and **[Topics](https://aaronpenne.github.io/mark-forster-archive/topics/)**: an introduction, and posts by subject. Added later, and labelled so.
 - **[Search](https://aaronpenne.github.io/mark-forster-archive/search/)**: every post, comment and page. It allows for misspellings. Added later, and labelled so.
@@ -15,7 +16,7 @@ Still being restored from a fresh capture of the original:
 
 - Comments beyond the first 50 on 29 posts
 - Links, bold text and images inside many posts
-- Both forums
+- Most topics in the two forums
 - Downloads such as PDFs
 
 ## How it works
@@ -34,6 +35,7 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `_data/systems.yml`, `_data/system_*.yml` | Facts, rules and Mark's quotes for each system |
 | `search.html`, `assets/search.js` | Search page |
 | `assets/search/` | Search index, generated |
+| `_topics/`, `forum/`, `fv-forum/` | Forum topics and their lists, generated |
 | `pages/` | Standalone pages and category lists, generated |
 | `tools/capture.py` | Saves untouched copies of the original pages |
 | `tools/build_posts.py` | Rebuilds blog posts from the capture, with links and formatting |
