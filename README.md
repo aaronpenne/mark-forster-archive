@@ -30,7 +30,7 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `_layouts/guide.html`, `assets/guide.css` | Look of the guide: plain, light, in the typefaces of the original site |
 | `index.html`, `start-here.html`, `topics.html`, `systems.html`, `cards.html` | Guide pages |
 | `_data/guide_nav.yml` | Guide menu and home page |
-| `_data/start_here.yml`, `_data/trails.yml` | Posts listed on Start here and Topics |
+| `_data/start_here.yml`, `_data/trails.yml` | Posts and forum replies listed on Start here and Topics |
 | `_systems/` | One account per system, written from Mark's posts, comments and forum replies, with links to each source |
 | `_data/systems.yml`, `_data/system_*.yml` | Facts and card rules for each system |
 | `search.html`, `assets/search.js` | Search page |

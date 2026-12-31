@@ -1,7 +1,7 @@
 ---
 layout: guide
 title: Topics
-description: Mark Forster’s posts by subject.
+description: Mark Forster’s posts and forum replies by subject.
 permalink: /topics/
 ---
 <h1>Topics</h1>
@@ -17,6 +17,15 @@ permalink: /topics/
   <p>{{ trail.intro }}</p>
   {%- endif %}
   {% include reading-list.html items=trail.posts %}
+  {%- if trail.replies %}
+  <h3>Mark’s replies in the forum</h3>
+  <ul class="reading">
+    {%- for item in trail.replies %}
+    {%- assign topic = site.topics | where: 'permalink', item.topic | first %}
+    <li><a href="{{ item.topic | relative_url }}#post{{ item.reply }}">{{ topic.title | escape }}</a>, {{ item.date | date: "%B&nbsp;%Y" }}<br>{{ item.note }}</li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
   {%- if trail.systems %}
   <p>Related systems:
     {%- for id in trail.systems %}
