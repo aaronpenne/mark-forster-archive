@@ -1,0 +1,109 @@
+---
+layout: guide
+title: Systems
+description: Mark Forster's time management systems in brief, with a guide to choosing one, a comparison table and a timeline.
+permalink: /systems/
+---
+{%- assign all = site.data.systems | sort: "date" -%}
+{%- assign families = site.data.system_families -%}
+<h1>Mark Forster’s systems</h1>
+<p class="lead">{{ all | size }} systems in brief. Jump to <a href="#choose">which one fits you</a>, <a href="#compare">how they compare</a>, <a href="#timeline">when they appeared</a> or <a href="#list">what each one is</a>.</p>
+
+<h2 id="choose">Which one fits you?</h2>
+<dl class="situations">
+  {%- for x in site.data.system_situations %}
+  <div><dt>{{ x.when }}</dt>
+    {%- for t in x.try %}{% assign s = all | where: "id", t.id | first %}
+    <dd><a href="{{ '/systems/' | append: s.id | append: '/' | relative_url }}">{{ s.name }}</a> {{ t.why }}</dd>
+    {%- endfor %}</div>
+  {%- endfor %}
+</dl>
+
+<h2 id="compare">How they compare</h2>
+<p>An <abbr>M</abbr> means the rating comes from something Mark wrote about that system. The others are our reading of the rules. A dash means there was nothing clear to go on.</p>
+<form id="filter" hidden>
+  <fieldset><legend>Show only systems that are strong on</legend>
+    <label><input type="checkbox" value="urgent"> urgent tasks</label>
+    <label><input type="checkbox" value="stuck"> hard or stuck tasks</label>
+    <label><input type="checkbox" value="finish"> finishing</label>
+    <label><input type="checkbox" value="projects"> projects</label>
+    <label><input type="checkbox" value="long"> long lists</label>
+    <label><input type="checkbox" value="simple"> being simple</label>
+  </fieldset>
+  <p id="count" role="status"></p>
+</form>
+<div class="scroll" tabindex="0" role="region" aria-label="Comparison of systems">
+<table class="matrix">
+  <thead><tr><th scope="col">System</th><th scope="col">List</th><th scope="col">What you do next</th><th scope="col">Urgent tasks</th><th scope="col">Hard or stuck tasks</th><th scope="col">Finishing</th><th scope="col">Projects</th><th scope="col">Long lists</th><th scope="col">Simple to run</th><th scope="col">Drops old tasks</th></tr></thead>
+  {%- for f in families %}{% assign group = all | where: "family", f.id %}
+  <tbody>
+    <tr class="group"><th colspan="10" scope="rowgroup">{{ f.name }}</th></tr>
+    {%- for s in group %}
+    <tr data-strong="{% for r in s.ratings %}{% assign v = r[1] | downcase %}{% if v == 's' %}{{ r[0] }} {% endif %}{% endfor %}">
+      <th scope="row"><a href="{{ '/systems/' | append: s.id | append: '/' | relative_url }}">{{ s.name }}</a></th>
+      <td>{{ s.list }}</td><td>{{ s.pick }}</td>
+      <td>{% include rating.html r=s.ratings.urgent %}</td>
+      <td>{% include rating.html r=s.ratings.stuck %}</td>
+      <td>{% include rating.html r=s.ratings.finish %}</td>
+      <td>{% include rating.html r=s.ratings.projects %}</td>
+      <td>{% include rating.html r=s.ratings.long %}</td>
+      <td>{% include rating.html r=s.ratings.simple %}</td>
+      <td>{% if s.prunes == 'unknown' %}{% include rating.html %}{% elsif s.prunes %}Yes{% else %}No{% endif %}</td>
+    </tr>
+    {%- endfor %}
+  </tbody>
+  {%- endfor %}
+</table>
+</div>
+
+<h2 id="timeline">When they appeared</h2>
+<p>Dates are when Mark first published the rules, or the version described here.</p>
+{%- assign years = all | group_by_exp: "s", "s.date | date: '%Y'" %}
+<div class="scroll" tabindex="0" role="region" aria-label="Timeline of systems">
+<table class="timeline">
+  <thead><tr><th scope="col">Year</th>{% for f in families %}<th scope="col">{{ f.name }}</th>{% endfor %}</tr></thead>
+  <tbody>
+    {%- for y in years %}
+    <tr><th scope="row">{{ y.name }}</th>
+      {%- for f in families %}{% assign cell = y.items | where: "family", f.id %}
+      <td data-family="{{ f.name }}">{% if cell.size > 0 %}<ul>{% for s in cell %}<li><a href="{{ '/systems/' | append: s.id | append: '/' | relative_url }}">{{ s.name }}</a> <span>{% if s.when contains 'book' %}book{% else %}{{ s.date | date: "%b" }}{% endif %}</span></li>{% endfor %}</ul>{% endif %}</td>
+      {%- endfor %}</tr>
+    {%- endfor %}
+  </tbody>
+</table>
+</div>
+
+<h2 id="list">What each one is</h2>
+{%- for f in families %}{% assign group = all | where: "family", f.id %}
+<h3>{{ f.name }}</h3>
+<p>{{ f.about }}</p>
+<dl class="systems">
+  {%- for s in group %}
+  <div id="{{ s.id }}"><dt><a href="{{ '/systems/' | append: s.id | append: '/' | relative_url }}">{{ s.name }}</a>{% if s.abbr %} <small>{{ s.abbr }}</small>{% endif %} <span>{{ s.date | date: "%Y" }}</span></dt>
+  <dd>{{ s.how | escape }} <b>Good for:</b> {{ s.good | escape }}</dd></div>
+  {%- endfor %}
+</dl>
+{%- endfor %}
+<p class="scope">Mark tried many more variations, some only on his forum. This list covers the ones he named or wrote up on the blog. His own list is on the original <a href="{{ site.original_site }}/tm-systems/">TM Systems</a> page.</p>
+
+<script>
+  const form = document.getElementById('filter');
+  const rows = [...document.querySelectorAll('.matrix [data-strong]')];
+  const apply = () => {
+    const want = [...form.querySelectorAll(':checked')].map(box => box.value);
+    let shown = 0;
+    for (const row of rows) {
+      const has = row.dataset.strong.split(' ');
+      row.hidden = !want.every(w => has.includes(w));
+      if (!row.hidden) shown++;
+    }
+    for (const body of document.querySelectorAll('.matrix tbody')) {
+      body.hidden = !body.querySelector('[data-strong]:not([hidden])');
+    }
+    document.getElementById('count').textContent =
+      shown ? `${shown} of ${rows.length} systems` : 'No system is strong on all of these. Untick one.';
+  };
+  form.addEventListener('change', apply);
+  form.hidden = false;
+  apply();
+</script>

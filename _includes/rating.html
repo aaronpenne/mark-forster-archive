@@ -1,0 +1,10 @@
+{%- assign r = include.r -%}
+{%- case r -%}
+{%- when 'S' -%}<span class="r r3">Strong <abbr title="Mark said so himself">M</abbr></span>
+{%- when 's' -%}<span class="r r3">Strong</span>
+{%- when 'P' -%}<span class="r r2">Partly <abbr title="Mark said so himself">M</abbr></span>
+{%- when 'p' -%}<span class="r r2">Partly</span>
+{%- when 'W' -%}<span class="r r1">Weak <abbr title="Mark said so himself">M</abbr></span>
+{%- when 'w' -%}<span class="r r1">Weak</span>
+{%- else -%}<span class="r0">–<span class="sr"> no evidence</span></span>
+{%- endcase -%}

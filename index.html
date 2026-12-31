@@ -1,13 +1,12 @@
 ---
-layout: default
+layout: guide
+title: Mark Forster Archive
 ---
-<p class="gap">This is an unofficial archive of Mark Forster’s blog.</p>
-{% for post in site.posts limit: 10 %}
-{%- assign text = post.content | split: '<h2 id="comments">Comments</h2>' | first | strip %}
-<article>
-  <h2 class="title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-  <p class="meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%A, %B %-d, %Y" }}</time></p>
-  <div class="body">{% if text == "" %}<p class="gap">The text of this post is still being restored.</p>{% else %}<p>{{ text | strip_html | truncatewords: 70 }}</p>{% endif %}</div>
-</article>
-{% endfor %}
-<p class="post-nav"><a href="{{ '/archive/' | relative_url }}">All {{ site.posts | size }} posts »</a></p>
+<h1>Mark Forster’s time management work, kept and explained</h1>
+<p class="lead">Mark Forster wrote about time management online from 2006 to 2024. This site keeps a copy of his blog and adds a guide to the systems he invented along the way.</p>
+<ul class="cards">
+  <li class="card-original"><h2><a href="{{ '/blog/' | relative_url }}">The original blog</a></h2><p>{{ site.posts | size }} posts with their reader comments, kept to look like Mark’s own site.</p></li>
+  {%- for item in site.data.guide_nav %}
+  <li><h2><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h2><p>{{ item.about }}</p></li>
+  {%- endfor %}
+</ul>
