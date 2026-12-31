@@ -54,6 +54,7 @@ _layouts/guide.html      Page template for the guide, styled by assets/guide.css
 _data/systems.yml        Facts about each system
 _data/system_rules.yml   Steps for the rule cards
 _data/system_comments.yml  Mark's comments shown on the system pages
+_data/system_forum.yml  Mark's forum posts shown on the system pages
 _data/guide_nav.yml      The guide's menu and home page cards
 index.html, systems.html The guide's home page and systems index
 _systems/                One page per system

@@ -30,3 +30,11 @@ layout: guide
 {%- if tips.size > 0 %}{% include mark-comments.html title="Tips and explanations" list=tips %}{% endif %}
 {%- if later.size > 0 %}{% include mark-comments.html title="What he said about it later" list=later %}{% endif %}
 {%- endif %}
+{%- assign forum = site.data.system_forum[s.id] %}
+{%- if forum %}
+<h2 id="forum">What Mark wrote on the forum</h2>
+<p>Copied from his own posts in the discussion forum. The headings are ours. The links go to the original site, where you can read the whole discussion.</p>
+{% for p in forum %}
+<figure class="mark"><figcaption class="topic">{{ p.heading | escape }}</figcaption><blockquote class="lines">{{ p.text | escape }}</blockquote><p class="from">Mark Forster, <a href="http://markforster.squarespace.com/forum/post/{{ p.topic }}#post{{ p.post }}">forum post on {{ p.date | date: "%-d %B %Y" }}</a></p></figure>
+{% endfor %}
+{%- endif %}

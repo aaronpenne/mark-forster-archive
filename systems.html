@@ -48,7 +48,7 @@ permalink: /systems/
       <td>{% include rating.html r=s.ratings.projects %}</td>
       <td>{% include rating.html r=s.ratings.long %}</td>
       <td>{% include rating.html r=s.ratings.simple %}</td>
-      <td>{% if s.prunes == 'unknown' %}{% include rating.html %}{% elsif s.prunes %}Yes{% else %}No{% endif %}</td>
+      <td>{% if s.prunes %}Yes{% else %}No{% endif %}</td>
     </tr>
     {%- endfor %}
   </tbody>
