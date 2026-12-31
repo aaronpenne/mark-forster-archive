@@ -115,7 +115,7 @@ footer { margin-top: 64px; padding: 24px 0; border-top: 1px solid #d9e1e5; font-
 .scope :checked + span { background: #fff; font-weight: bold; box-shadow: 0 1px 3px #0004; }
 .scope :focus-visible + span { outline: 3px solid #d98a00; }
 .menus { display: flex; flex-wrap: wrap; gap: 8px; }
-.menus select { flex: 1 1 116px; min-width: 0; padding: 7px 4px; background: #fff; color: inherit; border: 1px solid #b9c6cd; border-radius: 8px; font: inherit; }
+.menus select { flex: 1 1 108px; min-width: 0; padding: 7px 4px; background: #fff; color: inherit; border: 1px solid #b9c6cd; border-radius: 8px; font: inherit; }
 main button { padding: 9px 16px; background: #16394a; color: #fff; border: 0; border-radius: 8px; font: 15px/1.6 Arial, Helvetica, sans-serif; cursor: pointer; }
 main button.link { padding: 4px 0; background: none; color: #0b5d7a; }
 .menus select:focus-visible, main button:focus-visible { outline: 3px solid #d98a00; outline-offset: 2px; }
