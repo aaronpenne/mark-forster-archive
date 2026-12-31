@@ -69,11 +69,11 @@ class Capture:
         if url in self.done:
             row = self.done[url]
             return gzip.decompress(self.path(url).read_bytes()) if row["status"] == 200 else b""
-        for attempt in range(5):
+        for attempt in range(8):
             time.sleep(self.delay)
-            status, ctype, final, body = self.request(ROOT + url)
+            status, ctype, final, wait, body = self.request(ROOT + url)
             if status == 429 or b"429 Too Many Requests" in body[:1500]:
-                pause = 480  # the site allows a few hundred pages, then needs a rest
+                pause = (int(wait) if wait.isdigit() else 30) * 2 ** attempt + 5
                 print(f"throttled, resting {pause}s", flush=True)
                 time.sleep(pause)
                 continue
@@ -100,14 +100,14 @@ class Capture:
     @staticmethod
     def request(url):
         cmd = ["curl", "-sSL", "--compressed", "-m", "60", "-A", "archive-capture/1.0",
-               "-w", "\n%{http_code}\t%{content_type}\t%{url_effective}"]
+               "-w", "\n%{http_code}\t%{content_type}\t%{url_effective}\t%header{retry-after}"]
         proxy = os.environ.get("HTTPS_PROXY")
         if proxy:
             cmd += ["--proxytunnel", "-x", proxy]
         out = subprocess.run(cmd + [url], capture_output=True).stdout
         body, _, tail = out.rpartition(b"\n")
-        status, ctype, final = (tail.decode(errors="replace").split("\t") + ["", "", ""])[:3]
-        return int(status or 0), ctype, final, body
+        status, ctype, final, wait = (tail.decode(errors="replace").split("\t") + [""] * 4)[:4]
+        return int(status or 0), ctype, final, wait, body
 
 
 def normalise(href, base):
