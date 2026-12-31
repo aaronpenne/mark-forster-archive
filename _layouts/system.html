@@ -16,3 +16,17 @@ layout: guide
 </dl>
 <figure class="mark"><blockquote>{{ s.quote }}</blockquote><figcaption>Mark Forster{% if s.quote_about %} {{ s.quote_about }}{% endif %}, {% include source-link.html url=s.src text="original post" %}</figcaption></figure>
 {{ content }}
+{%- if site.data.system_rules[s.id] %}
+<h2>Rule card</h2>
+<p>The steps in short, in our words. <button type="button" onclick="window.print()">Print this card</button> or <a href="{{ '/systems/cards/' | relative_url }}">see all the cards</a>.</p>
+{% include system-card.html s=s %}
+{%- endif %}
+{%- assign comments = site.data.system_comments[s.id] %}
+{%- if comments %}
+{%- assign later = comments | where: "later", true %}
+{%- assign tips = comments | where_exp: "c", "c.later != true" %}
+<h2 id="comments">What Mark added in his comments</h2>
+<p>Copied from his replies to readers under the blog posts. The headings are ours. Follow a link to read the whole exchange.</p>
+{%- if tips.size > 0 %}{% include mark-comments.html title="Tips and explanations" list=tips %}{% endif %}
+{%- if later.size > 0 %}{% include mark-comments.html title="What he said about it later" list=later %}{% endif %}
+{%- endif %}

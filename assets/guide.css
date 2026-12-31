@@ -77,6 +77,21 @@ label { display: inline-block; margin: 4px 16px 4px 0; }
 .mark blockquote { margin: 14px 0 6px; font-style: italic; }
 .mark figcaption { margin-bottom: 14px; font-size: 15px; }
 
+.mark .topic { margin: 12px 0 0; font-weight: bold; }
+.mark .lines { margin-top: 4px; font-style: normal; white-space: pre-line; }
+.from { margin: 0 0 14px; font-size: 15px; }
+
+.rule-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px 20px; margin-top: 28px; }
+.pick label { position: relative; }
+.card { max-width: 460px; padding: 16px 18px; border: 1px solid #16394a; border-radius: 6px; font-size: 16px; line-height: 1.45; }
+.card h3 { margin: 0 0 8px; }
+.card ol { margin: 0; padding-left: 22px; }
+.card li { margin-bottom: 5px; }
+.card p { margin: 10px 0 0; color: #55646e; font-size: 13px; }
+button { padding: 5px 12px; border: 1px solid #0b5d7a; border-radius: 4px; background: #fff; color: #0b5d7a; font: inherit; cursor: pointer; }
+button:hover { background: #0b5d7a; color: #fff; }
+button:focus-visible { outline: 3px solid #d98a00; outline-offset: 2px; }
+
 footer { margin-top: 64px; padding: 24px 0; border-top: 1px solid #d9e1e5; font-size: 15px; }
 
 @media (max-width: 700px) {
@@ -106,3 +121,12 @@ main button.link { padding: 4px 0; background: none; color: #0b5d7a; text-decora
 .hit.reply { padding: 8px 14px; background: #f1f4f6; border-radius: 4px; }
 .result .hit .signature { color: #55646e; font-size: 15px; }
 mark { background: #ffe39a; color: inherit; }
+
+/* A page with rule cards prints only the cards: the ticked ones, or all of them if none is ticked. */
+@media print {
+  @page { margin: 12mm; }
+  body:has(.card) :is(header, footer, .skip, main > :not(.card, .rule-cards), .pick > :not(.card)) { display: none; }
+  .rule-cards:has(:checked) .pick:not(:has(:checked)) { display: none; }
+  .rule-cards { display: block; margin: 0; columns: 2; column-gap: 8mm; }
+  .card { margin: 0 0 6mm; break-inside: avoid; font-size: 11pt; }
+}
