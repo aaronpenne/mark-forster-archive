@@ -1,0 +1,211 @@
+#!/usr/bin/env python3
+"""Turn captured forum pages into browsable archive pages.
+
+    python3 tools/build_forums.py CAPTURE_DIR
+
+Reads the output of capture.py and rewrites _topics/, forum/ and fv-forum/.
+Posts judged to be spam are left out and listed in removed-spam.tsv, so a
+wrong call can be spotted and undone.
+"""
+import gzip
+import hashlib
+import html
+import json
+import re
+import shutil
+import sys
+from collections import defaultdict
+from datetime import datetime
+from pathlib import Path
+from urllib.parse import urlparse
+
+from bs4 import BeautifulSoup, NavigableString
+
+REPO = Path(__file__).resolve().parent.parent
+ROOT = "http://markforster.squarespace.com"
+OWN = re.compile(r"^(www\.)?markforster\.(net|squarespace\.com)$")
+FORUMS = {"forum": "General Forum", "fv-forum": "FV and FVP Forum"}
+KEEP = {"a", "br", "b", "i", "em", "strong", "p", "ul", "ol", "li", "blockquote", "u", "s", "sub", "sup",
+        "h2", "h3", "h4", "h5", "h6", "hr", "pre", "code", "table", "tbody", "thead", "tr", "td", "th"}
+SPAM_ERA = datetime(2025, 3, 1)
+SPAM = re.compile(
+    r"\b(viagra|cialis|tramadol|sildenafil|tadalafil|zopiclone?|modafinil|armodafinil|xanax|ambien"
+    r"|lorazepam|alprazolam|clonazepam|klonopin|valium|diazepam|adderall|ritalin|phentermine"
+    r"|levitra|kamagra|ozempic|pr[eé]gabaline?|lyrica|oxycodone|hydrocodone|casino|payday loans?"
+    r"|escorts?|togel|slot gacor|replica watches|ordonnance|senza ricetta|sin receta|rezeptfrei)\b"
+    r"|WA 08\d\d", re.I)
+
+
+def baseurl():
+    return re.search(r'^baseurl: "(.*)"', (REPO / "_config.yml").read_text(), re.M)[1]
+
+
+def blog_paths():
+    """Original blog path -> address in the archive."""
+    found = {}
+    for f in (REPO / "_posts").iterdir():
+        head = f.read_text(encoding="utf-8").split("\n---\n")[0]
+        url = re.search(r'^original_url: "(.*)"', head, re.M)[1]
+        day = re.search(r"^date: (\d{4})-(\d\d)-(\d\d)", head, re.M)
+        found[urlparse(url).path] = "/{}/{}/{}/{}/".format(*day.groups(), f.stem[11:])
+    return found
+
+
+class Builder:
+    def __init__(self, capture):
+        self.raw = Path(capture) / "raw"
+        rows = map(json.loads, (Path(capture) / "manifest.jsonl").read_text().splitlines())
+        self.saved = {r["url"] for r in rows if r["status"] == 200}
+        self.base = baseurl()
+        self.blog = blog_paths()
+        self.removed = []
+
+    def page(self, url):
+        name = hashlib.sha1(url.encode()).hexdigest() + ".gz"
+        return BeautifulSoup(gzip.decompress((self.raw / name).read_bytes()), "lxml")
+
+    def link(self, href):
+        try:
+            u = urlparse(href)
+        except ValueError:
+            return None
+        if u.scheme not in ("", "http", "https", "mailto") or (not u.scheme and not href.startswith("/")):
+            return None
+        if u.scheme and not OWN.match(u.netloc):
+            return href
+        path = re.sub(r";jsessionid=[^/?]*", "", u.path)
+        if path in self.blog:
+            return self.base + self.blog[path]
+        if re.match(r"^/(fv-)?forum/post/\d+$", path) and path in self.topics:
+            return f"{self.base}{path}/" + (f"#{u.fragment}" if u.fragment else "")
+        return ROOT + path + (f"?{u.query}" if u.query else "")
+
+    def clean(self, el):
+        """Keep simple formatting and links; show anything else as its text."""
+        out = []
+        for node in el.children if el else []:
+            if isinstance(node, NavigableString):
+                if type(node) is NavigableString:
+                    out.append(html.escape(str(node), quote=False))
+            elif node.name in ("script", "style"):
+                continue
+            elif node.name in ("br", "hr"):
+                out.append(f"<{node.name}>")
+            elif node.name == "img" and "inline-icon" not in node.get("class", []):
+                src = node.get("src", "")
+                src = src if urlparse(src).netloc else ROOT + src
+                out.append(f'<img src="{html.escape(src)}" alt="{html.escape(node.get("alt", ""))}">')
+            elif node.name in ("iframe", "embed"):
+                if src := self.link(node.get("src", "")):
+                    out.append(f'<a href="{html.escape(src)}">Embedded media</a>')
+            elif node.name == "div" and node.find_parent(class_="body"):
+                out.append(f"<div>{self.clean(node)}</div>")
+            elif node.name == "a" and (href := self.link(node.get("href", ""))):
+                out.append(f'<a href="{html.escape(href)}">{self.clean(node)}</a>')
+            elif node.name in KEEP and node.name != "a":
+                out.append(f"<{node.name}>{self.clean(node)}</{node.name}>")
+            else:
+                out.append(self.clean(node))
+        return "".join(out).strip() if el.name == "div" else "".join(out)
+
+    def posts(self, url):
+        """Every post in a topic, across its pages, in order."""
+        pages = [url] + sorted((u for u in self.saved if u.startswith(url + "?currentPage=")),
+                               key=lambda u: int(u.rsplit("=", 1)[1]))
+        seen, title = {}, ""
+        for page in pages:
+            soup = self.page(page)
+            head = soup.select_one("h2.document-title")
+            title = title or (head.get_text(" ", strip=True).split(">", 1)[-1].strip() if head else "")
+            for c in soup.select(".discussion-comment-thread .comment"):
+                sig = " ".join(c.select_one(".signature").get_text(" ", strip=True).split())
+                when, _, who = sig.partition(" | ")
+                body = c.select_one(".body")
+                seen[c["id"]] = {
+                    "id": c["id"], "author": who.strip() or "Anonymous",
+                    "date": datetime.strptime(when.strip(), "%B %d, %Y at %H:%M"),
+                    "html": self.clean(body), "text": body.get_text(" ", strip=True),
+                }
+        return title, list(seen.values())
+
+    @staticmethod
+    def stamp(p):
+        return f'{p["date"]:%B} {p["date"].day}, {p["date"].year} at {p["date"].hour}:{p["date"]:%M}'
+
+    def opening(self, title, p):
+        return (f'<article id="{p["id"]}">\n<h1>{html.escape(title)}</h1>\n'
+                f'<p class="meta"><time datetime="{p["date"]:%Y-%m-%d}">{self.stamp(p)}</time>'
+                f' | <b class="author">{html.escape(p["author"])}</b></p>\n'
+                f'<div class="body"><p>{p["html"]}</p></div>\n</article>')
+
+    def reply(self, p):
+        mark = " by-mark" if p["author"] == "Mark Forster" else ""
+        return (f'<div class="comment{mark}" id="{p["id"]}"><div class="body"><p>{p["html"]}</p></div>'
+                f'<p class="signature">{self.stamp(p)} | <b>{html.escape(p["author"])}</b></p></div>')
+
+    def is_spam(self, title, post):
+        if SPAM.search(title) or SPAM.search(post["text"]) or SPAM.search(post["author"]):
+            return post["date"] >= SPAM_ERA or len(SPAM.findall(title + " " + post["text"])) > 2
+        return False
+
+    def build(self):
+        self.topics = {u for u in self.saved if re.match(r"^/(fv-)?forum/post/\d+$", u)}
+        out = REPO / "_topics"
+        shutil.rmtree(out, ignore_errors=True)
+        out.mkdir()
+        listing = {f: [] for f in FORUMS}
+        for url in sorted(self.topics, key=lambda u: int(u.rsplit("/", 1)[1])):
+            forum, number = url.split("/")[1], url.rsplit("/", 1)[1]
+            title, posts = self.posts(url)
+            good = []
+            for p in posts:
+                if self.is_spam(title if p is posts[0] else "", p):
+                    self.removed.append((url, p["id"], p["date"].date(), p["author"], title, p["text"][:120]))
+                else:
+                    good.append(p)
+            if not good or good[0] is not posts[0]:
+                if good:
+                    self.removed.append((url, "topic", posts[0]["date"].date(), posts[0]["author"], title, "opening post removed"))
+                continue
+            first, last = good[0], good[-1]
+            meta = {"title": title or "Untitled", "forum": forum, "forum_title": FORUMS[forum],
+                    "started": first["date"].strftime("%Y-%m-%d"), "author": first["author"],
+                    "permalink": f"{url}/", "original_url": ROOT + url}
+            body = "\n".join([self.opening(meta["title"], first), *map(self.reply, good[1:])])
+            head = "\n".join(f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in meta.items())
+            (out / f"{forum}-{number}.html").write_text(
+                f"---\n{head}\n---\n{{% raw %}}{body.replace('{% endraw %}', '')}{{% endraw %}}\n", encoding="utf-8")
+            listing[forum].append((first["date"], last["date"], url, meta["title"], first["author"], len(good) - 1))
+        for forum, topics in listing.items():
+            self.lists(forum, topics)
+        with (REPO / "tools" / "removed-spam.tsv").open("w", encoding="utf-8") as f:
+            f.writelines("\t".join(" ".join(str(x).split()) for x in r) + "\n" for r in self.removed)
+        print({f: len(t) for f, t in listing.items()}, "removed", len(self.removed))
+
+    def lists(self, forum, topics):
+        """One page of topics per year, newest first, with the latest year in front."""
+        where = REPO / forum
+        shutil.rmtree(where, ignore_errors=True)
+        years = defaultdict(list)
+        for t in topics:
+            years[t[0].year].append(t)
+        order = sorted(years, reverse=True)
+        for i, year in enumerate(order):
+            nav = " | ".join(
+                f"<b>{y}</b>" if y == year else f'<a href="{self.base}/{forum}/{"" if j == 0 else f"{y}/"}">{y}</a>'
+                for j, y in enumerate(order))
+            table = "\n".join(
+                f'<tr><td><a href="{self.base}{url}/">{html.escape(title)}</a><span>by {html.escape(who)}</span></td>'
+                f"<td>{replies}</td><td>{last:%b} {last.day}, {last.year}</td></tr>"
+                for first, last, url, title, who, replies in sorted(years[year], key=lambda t: t[1], reverse=True))
+            target = where / ("index.html" if i == 0 else f"{year}/index.html")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(
+                f'---\nlayout: default\ntitle: "{FORUMS[forum]}, topics from {year}"\nforum: {forum}\n---\n{{% raw %}}'
+                f'<h1>{FORUMS[forum]}</h1>\n<p>{len(topics):,} topics, by the year they started.</p>\n'
+                f'<p class="post-nav">{nav}</p>\n<table class="topics">\n<thead><tr><th>Topic</th><th>Replies</th>'
+                f"<th>Last post</th></tr></thead>\n<tbody>\n{table}\n</tbody>\n</table>{{% endraw %}}\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    Builder(sys.argv[1]).build()

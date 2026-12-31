@@ -1,82 +1,42 @@
 # Mark Forster Archive
 
-An unofficial archive of Mark Forster's productivity blog, preserving his influential work on time management systems like Autofocus, Do It Tomorrow, and Final Version Perfected (FVP).
+An unofficial archive of [markforster.squarespace.com](http://markforster.squarespace.com), where Mark Forster wrote about time management from 2006 to 2024. It is kept so that his work is not lost.
 
-## 🌐 View the Archive
+**Read it here: [aaronpenne.github.io/mark-forster-archive](https://aaronpenne.github.io/mark-forster-archive/)**
 
-**Website**: [aaronpenne.github.io/mark-forster-archive](https://aaronpenne.github.io/mark-forster-archive)
+## What is here
 
-## 📚 Key Topics & Systems
+All 1,031 blog posts we know of, with reader comments, in the look of the original site.
 
-### Time Management Systems
-- [**Autofocus**](https://aaronpenne.github.io/mark-forster-archive/2008/12/20/autofocus/) - The original revolutionary system
-- [**Do It Tomorrow**](https://aaronpenne.github.io/mark-forster-archive/2006/10/23/do-it-tomorrow-interview/) - Closed list system 
-- [**Final Version Perfected (FVP)**](https://aaronpenne.github.io/mark-forster-archive/2015/05/27/a-day-with-fvp/) - Mark's ultimate system
-- [**No-List Methods**](https://aaronpenne.github.io/mark-forster-archive/2016/04/17/no-list-tag/) - Later experiments
+Still being restored from a fresh capture of the original:
 
-### Popular Posts
-- [**"Dreams" - The Underestimated Book**](https://aaronpenne.github.io/mark-forster-archive/2008/02/28/dreams-the-underestimated-book/)
-- [**Secrets of Productive People**](https://aaronpenne.github.io/mark-forster-archive/2016/02/11/secrets-of-productive-people/)
-- [**101 Little Hacks to Get Work Finished**](https://aaronpenne.github.io/mark-forster-archive/2007/10/15/101-little-hacks-to-help-you-get-your-work-finished-more-qui/)
-- [**A Message from Mark's Daughter Anna**](https://aaronpenne.github.io/mark-forster-archive/2015/07/23/a-message-from-marks-daughter-anna/)
+- Comments beyond the first 50 on 29 posts
+- Links, bold text and images inside many posts
+- Both forums, TM Systems, the Final Version FAQs and the Autofocus instructions
 
-### Categories
-- **Articles** - Core productivity content
-- **Dieting** - The "No S Diet" experiments  
-- **Dreams & Goals** - Goal achievement methods
-- **Reviews** - Book and system reviews
-- **Road Tests** - System trials and reports
+## How it works
 
-## 📖 What is here so far
+GitHub Pages builds the site with Jekyll from the `main` branch.
 
-- **1,029 blog posts** from 2006 to 2024, with reader comments
-- Links between archived posts stay inside the archive
+| Path | Purpose |
+| --- | --- |
+| `_posts/` | Blog posts and comments |
+| `_layouts/`, `_includes/`, `assets/` | Page templates and styling |
+| `tools/capture.py` | Saves untouched copies of the original pages |
+| `tools/build_posts.py` | Rebuilds blog posts from the capture, with links and formatting |
+| `tools/build_forums.py` | Turns captured forum topics into archive pages |
 
-Known gaps, being restored from a fresh capture of the original site:
+Other Python files in the root belong to the first crawl in 2025 and are no longer used.
 
-- 63 posts have a title but no text yet
-- 29 long comment threads stop at 50 comments
-- Many links, bold text and images inside posts are missing
-- The two forums and the standalone pages (TM Systems, Final Version FAQs, Autofocus instructions) are not included yet
-
-## 💾 For Developers
-
-```
-_posts/                  Blog posts with comments, as Markdown
-_layouts/, _includes/    Page templates
-assets/style.css         Recreates the look of the original site
-index.html, archive.html Home page and the full list by year
-tools/capture.py         Saves untouched copies of the original pages
-```
-
-`tools/capture.py` is slow and resumable. Run `python3 tools/capture.py OUT` again to carry on where it stopped.
-
-### Running Locally
 ```bash
-# Install Jekyll (if not already installed)
 gem install jekyll -v 3.10.0
 gem install kramdown-parser-gfm jekyll-feed jekyll-seo-tag jekyll-sitemap webrick
-
-# Serve locally
 jekyll serve
 
-# Build for production
-jekyll build
+pip install beautifulsoup4 lxml
+python3 tools/capture.py CAPTURE_DIR        # slow; run again to resume
+python3 tools/build_posts.py CAPTURE_DIR
+python3 tools/build_forums.py CAPTURE_DIR
 ```
 
-### Content Format
-All posts are stored in `_posts/` with Jekyll front matter:
-```yaml
----
-title: "Post Title"
-author: "Mark Forster"
-date: 2006-08-14
-original_url: "http://markforster.squarespace.com/blog/2006/8/14/post-title.html"
-layout: post
----
-```
-
----
-
-**Original site**: markforster.squarespace.com 
-**Archive created**: 2025 as a community project
+All writing belongs to Mark Forster and the people who commented. This project is not affiliated with his estate.
