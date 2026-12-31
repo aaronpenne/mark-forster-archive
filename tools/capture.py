@@ -42,7 +42,7 @@ SEEDS = [
 ]
 # Forum topics started after this date are almost all spam. Their list rows are
 # still saved, and any that drew a reply are captured for later review.
-SPAM_ERA = datetime(2025, 6, 1)
+SPAM_ERA = datetime(2026, 3, 20)
 
 
 class Throttled(Exception):

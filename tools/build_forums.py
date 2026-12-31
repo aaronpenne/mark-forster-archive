@@ -5,7 +5,7 @@
 
 Reads the output of capture.py and rewrites _topics/, forum/ and fv-forum/.
 Posts judged to be spam are left out and listed in removed-spam.tsv, so a
-wrong call can be spotted and undone.
+wrong call can be looked up on the original and undone.
 """
 import gzip
 import hashlib
@@ -36,6 +36,12 @@ SPAM = re.compile(
     r"|levitra|kamagra|ozempic|pr[eé]gabaline?|lyrica|oxycodone|hydrocodone|casino|payday loans?"
     r"|escorts?|togel|slot gacor|replica watches|ordonnance|senza ricetta|sin receta|rezeptfrei)\b"
     r"|WA 08\d\d", re.I)
+
+# Read by hand on 2026-12-31: every topic started from this date on is an advert.
+LAST_REAL_TOPIC = datetime(2026, 3, 20)
+GAME_ADS = re.compile(r"mmoexp|u4gm|rsvsr|nba2king|eld\.gg|rsorder|diablo 4 gold", re.I)
+CHECKED_SPAM = {"/forum/post/2800220", "/forum/post/2800221", "/forum/post/2800222",
+                "/fv-forum/post/2801872", "post2802503"}
 
 # Only applied to posts since the spam began: investment scams, and posts that are nothing but a link.
 LATE_SPAM = re.compile(r"(stolen|lost|recover\w*)\W+(my |your |their )?(crypto|bitcoin|funds)|pocket option", re.I)
@@ -167,6 +173,11 @@ class Builder:
             return post["date"] >= SPAM_ERA or len(SPAM.findall(title + " " + post["text"])) > 2
         return False
 
+    def advert(self, url, title, first):
+        """True for a whole topic that is spam."""
+        return (first["date"] >= LAST_REAL_TOPIC or url in CHECKED_SPAM
+                or first["date"] >= SPAM_ERA and GAME_ADS.search(title))
+
     def complete(self, url):
         """True once every page of a topic is saved."""
         pages = capture.last_page(gzip.decompress(
@@ -193,15 +204,18 @@ class Builder:
         for url in sorted(self.topics, key=lambda u: int(u.rsplit("/", 1)[1])):
             forum, number = url.split("/")[1], url.rsplit("/", 1)[1]
             title, posts = self.posts(url)
+            if self.advert(url, title, posts[0]):
+                self.removed.append((url, "topic", posts[0]["date"].date()))
+                continue
             good = []
             for p in posts:
-                if self.is_spam(title if p is posts[0] else "", p):
-                    self.removed.append((url, p["id"], p["date"].date(), p["author"], title, p["text"][:120]))
+                if p["id"] in CHECKED_SPAM or self.is_spam(title if p is posts[0] else "", p):
+                    self.removed.append((url, p["id"], p["date"].date()))
                 else:
                     good.append(p)
             if not good or good[0] is not posts[0]:
                 if good:
-                    self.removed.append((url, "topic", posts[0]["date"].date(), posts[0]["author"], title, "opening post removed"))
+                    self.removed.append((url, "topic", posts[0]["date"].date()))
                 continue
             first, last = good[0], good[-1]
             meta = {"title": title or "Untitled", "forum": forum, "forum_title": FORUMS[forum],
