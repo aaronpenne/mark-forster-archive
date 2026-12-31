@@ -1,6 +1,7 @@
 {%- comment %} The link jumps to the first words of the quote in the original post. Typographic quotes match how the posts are rendered. {% endcomment -%}
 <h3>{{ include.title }}</h3>
+<div class="group quotes">
 {% for c in include.list %}
 {%- assign start = c.text | newline_to_br | split: "<br" | first | remove_first: "… " | remove_first: "1. " | remove_first: "- All" | prepend: " " | replace: ' "', " “" | replace: '" ', "” " | replace: "'", "’" | strip | truncatewords: 6, "" | url_encode | replace: "+", "%20" | replace: "-", "%2D" -%}
-<figure class="mark"><figcaption class="topic">{{ c.topic | escape }}</figcaption><blockquote class="lines">{{ c.text | escape }}</blockquote><p class="from">Mark Forster, <a href="{{ c.post | relative_url }}#comments:~:text={{ start }}">comment on {{ c.date | date: "%-d %B %Y" }}</a></p></figure>
-{% endfor %}
+<details><summary>{{ c.topic | escape }}</summary><blockquote>{{ c.text | escape }}</blockquote><p class="from"><a href="{{ c.post | relative_url }}#comments:~:text={{ start }}">Comment, {{ c.date | date: "%-d %B %Y" }}</a></p></details>
+{% endfor %}</div>

@@ -1,96 +1,54 @@
 # Mark Forster Archive
 
-An unofficial archive of Mark Forster's productivity blog, preserving his influential work on time management systems like Autofocus, Do It Tomorrow, and Final Version Perfected (FVP).
+An unofficial archive of [markforster.squarespace.com](http://markforster.squarespace.com), where Mark Forster wrote about time management from 2006 to 2024. It is kept so that his work is not lost.
 
-## 🌐 View the Archive
+**Read it here: [aaronpenne.github.io/mark-forster-archive](https://aaronpenne.github.io/mark-forster-archive/)**
 
-**Website**: [aaronpenne.github.io/mark-forster-archive](https://aaronpenne.github.io/mark-forster-archive)
+## What is here
 
-The site has two parts:
+- **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,031 posts we know of, with reader comments, in the look of the original site. Includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
+- **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each. Added later, and labelled so.
+- **[Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/)** and **[Topics](https://aaronpenne.github.io/mark-forster-archive/topics/)**: an introduction, and posts by subject. Added later, and labelled so.
 
-- **The guide**, at the front, was written for this archive: [Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/), [topic trails](https://aaronpenne.github.io/mark-forster-archive/topics/), and [systems](https://aaronpenne.github.io/mark-forster-archive/systems/) with [rule cards](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) to print.
-- **[The original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)** is the copy of Mark's site.
+Still being restored from a fresh capture of the original:
 
-## 📚 Key Topics & Systems
+- Comments beyond the first 50 on 29 posts
+- Links, bold text and images inside many posts
+- Both forums
+- Downloads such as PDFs
 
-### Time Management Systems
-- [**Autofocus**](https://aaronpenne.github.io/mark-forster-archive/2008/12/20/autofocus/) - The original revolutionary system
-- [**Do It Tomorrow**](https://aaronpenne.github.io/mark-forster-archive/2006/10/23/do-it-tomorrow-interview/) - Closed list system 
-- [**Final Version Perfected (FVP)**](https://aaronpenne.github.io/mark-forster-archive/2015/05/27/a-day-with-fvp/) - Mark's ultimate system
-- [**No-List Methods**](https://aaronpenne.github.io/mark-forster-archive/2016/04/17/no-list-tag/) - Later experiments
+## How it works
 
-### Popular Posts
-- [**"Dreams" - The Underestimated Book**](https://aaronpenne.github.io/mark-forster-archive/2008/02/28/dreams-the-underestimated-book/)
-- [**Secrets of Productive People**](https://aaronpenne.github.io/mark-forster-archive/2016/02/11/secrets-of-productive-people/)
-- [**101 Little Hacks to Get Work Finished**](https://aaronpenne.github.io/mark-forster-archive/2007/10/15/101-little-hacks-to-help-you-get-your-work-finished-more-qui/)
-- [**A Message from Mark's Daughter Anna**](https://aaronpenne.github.io/mark-forster-archive/2015/07/23/a-message-from-marks-daughter-anna/)
+GitHub Pages builds the site with Jekyll from the `main` branch.
 
-### Categories
-- **Articles** - Core productivity content
-- **Dieting** - The "No S Diet" experiments  
-- **Dreams & Goals** - Goal achievement methods
-- **Reviews** - Book and system reviews
-- **Road Tests** - System trials and reports
+| Path | Purpose |
+| --- | --- |
+| `_posts/` | Blog posts and comments |
+| `blog/`, `archive.html` | The blog's front page and the full list by year |
+| `_layouts/default.html`, `assets/style.css` | Look of the blog, as on the original site |
+| `_layouts/guide.html`, `assets/guide.css` | Look of the guide, based on Apple's Human Interface Guidelines |
+| `index.html`, `start-here.html`, `topics.html`, `systems.html`, `cards.html`, `_systems/` | Guide pages |
+| `_data/guide_nav.yml` | Guide menu and home page |
+| `_data/start_here.yml`, `_data/trails.yml` | Posts listed on Start here and Topics |
+| `_data/systems.yml`, `_data/system_*.yml` | Facts, rules and Mark's quotes for each system |
+| `pages/` | Standalone pages and category lists, generated |
+| `tools/capture.py` | Saves untouched copies of the original pages |
+| `tools/build_posts.py` | Rebuilds blog posts from the capture, with links and formatting |
+| `tools/build_pages.py` | Rebuilds the standalone pages and category lists |
+| `tools/build_forums.py` | Turns captured forum topics into archive pages |
 
-## 📖 What is here so far
+Other Python files in the root belong to the first crawl in 2025 and are no longer used.
 
-- **1,029 blog posts** from 2006 to 2024, with reader comments
-- Links between archived posts stay inside the archive
-
-Known gaps, being restored from a fresh capture of the original site:
-
-- 63 posts have a title but no text yet
-- 29 long comment threads stop at 50 comments
-- Many links, bold text and images inside posts are missing
-- The two forums and the standalone pages (TM Systems, Final Version FAQs, Autofocus instructions) are not included yet
-
-## 💾 For Developers
-
-```
-_posts/                  Blog posts with comments, as Markdown
-blog/, archive.html      The blog's front page and the full list by year
-_layouts/default.html    Page template for the blog, styled by assets/style.css
-_layouts/guide.html      Page template for the guide, styled by assets/guide.css
-_data/systems.yml        Facts about each system
-_data/trails.yml         Reading lists for topics.html (start-here.html uses start_here.yml)
-_data/system_rules.yml   Steps for the rule cards
-_data/system_comments.yml  Mark's comments shown on the system pages
-_data/system_forum.yml  Mark's forum posts shown on the system pages
-_data/guide_nav.yml      The guide's menu and home page cards
-index.html, systems.html The guide's home page and systems index
-_systems/                One page per system
-cards.html               The rule cards page
-tools/capture.py         Saves untouched copies of the original pages
-```
-
-`tools/capture.py` is slow and resumable. Run `python3 tools/capture.py OUT` again to carry on where it stopped.
-
-### Running Locally
 ```bash
-# Install Jekyll (if not already installed)
 gem install jekyll -v 3.10.0
 gem install kramdown-parser-gfm jekyll-feed jekyll-seo-tag jekyll-sitemap webrick
-
-# Serve locally
 jekyll serve
 
-# Build for production
-jekyll build
+pip install beautifulsoup4 lxml
+python3 tools/capture.py CAPTURE_DIR        # slow; run again to resume
+python3 tools/build_posts.py CAPTURE_DIR
+python3 tools/build_pages.py CAPTURE_DIR
+python3 tools/build_forums.py CAPTURE_DIR
 ```
 
-### Content Format
-All posts are stored in `_posts/` with Jekyll front matter:
-```yaml
----
-title: "Post Title"
-author: "Mark Forster"
-date: 2006-08-14
-original_url: "http://markforster.squarespace.com/blog/2006/8/14/post-title.html"
-layout: post
----
-```
-
----
-
-**Original site**: markforster.squarespace.com 
-**Archive created**: 2025 as a community project
+All writing belongs to Mark Forster and the people who commented. This project is not affiliated with his estate.

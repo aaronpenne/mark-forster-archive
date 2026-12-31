@@ -1,0 +1,13 @@
+---
+layout: "default"
+title: "3-Task Method"
+permalink: "/blog/category/3-task-method/"
+---
+<h1>3-Task Method</h1>
+{%- assign posts = site.categories["3-Task Method"] %}
+<p>{{ posts | size }} posts, newest first.</p>
+<ul class="post-list dated">
+  {%- for post in posts %}
+  <li><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+  {%- endfor %}
+</ul>

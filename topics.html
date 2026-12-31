@@ -1,18 +1,18 @@
 ---
 layout: guide
-title: Topic trails
+title: Topics
 description: Mark Forster’s posts by subject.
 permalink: /topics/
 ---
-<h1>Topic trails</h1>
+<h1>Topics</h1>
 <p class="lead">Posts by subject.</p>
-<ul class="trail-list">
+<ul class="jump">
   {%- for trail in site.data.trails %}
   <li><a href="#{{ trail.id }}">{{ trail.title }}</a></li>
   {%- endfor %}
 </ul>
 {%- for trail in site.data.trails %}
-<section class="trail">
+<section>
   <h2 id="{{ trail.id }}">{{ trail.title }}</h2>
   {%- if trail.intro %}
   <p>{{ trail.intro }}</p>

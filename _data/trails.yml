@@ -1,5 +1,4 @@
-# Reading lists for the topic trails page. `post` is the file name in _posts/ without its extension.
-# A post that is not in the archive yet is left out.
+# Reading lists for the Topics page. `post` is the file name in _posts/ without its extension.
 # `intro` and `systems` (ids from systems.yml) are optional.
 - id: procrastination
   title: Procrastination
