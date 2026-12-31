@@ -1,25 +1,29 @@
 ---
 layout: guide
 title: Search
-description: Search every post and comment in the archive of Mark Forster’s blog. Spelling mistakes are fine.
+description: Search Mark Forster’s posts and their comments.
 permalink: /search/
 ---
 <h1>Search</h1>
 <form class="search" id="search" role="search" data-root="{{ '/' | relative_url }}">
-  <div class="search-row">
-    <input type="search" name="q" aria-label="Search the archive" placeholder="Search the archive" autocomplete="off">
-    <button>Search</button>
-  </div>
-  <div class="search-row">
-    <label>In <select name="in"><option value="">Everything</option><option value="posts">Posts</option><option value="comments">Comments</option><option value="forum">Forum</option></select></label>
-    <label>Year <select name="year"><option value="">Any</option></select></label>
-    <label>System <select name="system"><option value="">Any</option></select></label>
-    <label>Order <select name="sort"><option value="">Best match</option><option value="new">Newest</option><option value="old">Oldest</option></select></label>
-    <label><input type="checkbox" name="mark" value="1"> Only Mark’s own words</label>
+  <input type="search" name="q" aria-label="Search" placeholder="Posts and comments" autocomplete="off" enterkeyhint="search">
+  <fieldset class="scope">
+    <legend class="sr">Show</legend>
+    <label><input type="radio" name="in" value="" checked><span>All</span></label>
+    <label><input type="radio" name="in" value="posts"><span>Posts</span></label>
+    <label><input type="radio" name="in" value="comments"><span>Comments</span></label>
+    <label hidden><input type="radio" name="in" value="forum"><span>Forum</span></label>
+    <label><input type="radio" name="in" value="mark"><span>By Mark</span></label>
+  </fieldset>
+  <div class="menus">
+    <select name="system" aria-label="System"><option value="">Any system</option></select>
+    <select name="year" aria-label="Year"><option value="">Any year</option></select>
+    <select name="sort" aria-label="Order"><option value="">Best match</option><option value="new">Newest</option><option value="old">Oldest</option></select>
   </div>
 </form>
-<noscript><p>Search needs JavaScript. The <a href="{{ '/archive/' | relative_url }}">archive page</a> lists every post.</p></noscript>
+<noscript><p>Search needs JavaScript. <a href="{{ '/archive/' | relative_url }}">Browse all posts</a></p></noscript>
 <p id="search-status" role="status"></p>
+<p><button id="search-clear" type="button" hidden>Clear filters</button></p>
 <div id="search-results"></div>
-<p><button id="search-more" hidden>Show more</button></p>
+<p><button id="search-more" type="button" hidden>Show more</button></p>
 <script src="{{ '/assets/search.js' | relative_url }}" defer></script>

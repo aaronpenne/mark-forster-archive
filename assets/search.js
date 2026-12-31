@@ -4,6 +4,7 @@
   const status = document.getElementById('search-status');
   const results = document.getElementById('search-results');
   const more = document.getElementById('search-more');
+  const clear = document.getElementById('search-clear');
   const root = form.dataset.root;
   const field = form.elements;
   const PAGE_SIZE = 10;
@@ -239,10 +240,9 @@
     const kind = field.in.value, year = +field.year.value, system = index.systems.get(field.system.value);
     return entry => {
       const page = index.pages[index.pageOf[entry]];
-      return (!kind || kind === (page[2] ? 'forum' : entry === page[3] ? 'posts' : 'comments'))
+      return (!kind || (kind === 'mark' ? index.author[entry] === index.mark : kind === (page[2] ? 'forum' : entry === page[3] ? 'posts' : 'comments')))
         && (!year || index.years[entry] === year)
-        && (!system || system.has(entry))
-        && (!field.mark.checked || index.author[entry] === index.mark);
+        && (!system || system.has(entry));
     };
   }
 
@@ -266,14 +266,14 @@
     for (const m of text.matchAll(/[\p{L}\p{N}\p{M}'’]+/gu)) {
       if (words(m[0]).some(word => marked.has(word))) spots.push([m.index, m.index + m[0].length, words(m[0])[0]]);
     }
-    const SIZE = 260;
+    const SIZE = 180;
     let start = 0, best = 0;
     for (const [from] of spots) {
-      const near = spots.filter(s => s[0] >= from && s[1] <= from + SIZE - 60);
+      const near = spots.filter(s => s[0] >= from && s[1] <= from + SIZE - 40);
       const value = new Set(near.map(s => s[2])).size * 10 + near.length;
       if (value > best) [best, start] = [value, from];
     }
-    start = Math.max(0, start - 60);
+    start = Math.max(0, start - 40);
     if (start) start = text.indexOf(' ', start) + 1;
     let end = Math.min(text.length, start + SIZE);
     if (end < text.length) end = Math.max(text.lastIndexOf(' ', end), start + 1);
@@ -301,11 +301,11 @@
     const add = ({ entry }) => {
       const id = anchor(entry);
       const kind = page[2] ? (id ? 'Forum reply' : 'Forum topic') : id ? 'Comment' : 'Post';
-      const date = new Date(EPOCH + index.day[entry] * 864e5).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+      const date = new Date(EPOCH + index.day[entry] * 864e5).toLocaleDateString('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
       const author = index.authors[index.author[entry]];
       const text = element('p', { textContent: '…' });
-      box.append(element('div', { className: id ? 'hit reply' : 'hit' }, text,
-        element('p', { className: 'signature' }, element('a', { href: url + (id && `#${id}`), textContent: kind }), ` | ${date}`, ...(author ? [' | ', element('b', { textContent: author })] : []))));
+      box.append(element('div', { className: 'hit' }, text, element('p', { className: 'source' },
+        element('a', { href: url + (id && `#${id}`), textContent: kind }), ['', author, date].filter((part, i) => part || !i).join(' · '))));
       texts.push([text, id]);
     };
     const fill = async () => {
@@ -322,12 +322,12 @@
         node.replaceChildren(...excerpt(body?.textContent || '', marked));
       }
     };
-    list.slice(0, 2).forEach(add);
-    if (list.length > 2) {
-      const rest = element('button', { className: 'link', textContent: `${plural(list.length - 2, 'more match', 'more matches')} on this page` });
+    add(list[0]);
+    if (list.length > 1) {
+      const rest = element('button', { className: 'link', textContent: `${list.length - 1} more on this page` });
       rest.addEventListener('click', () => {
         rest.remove();
-        list.slice(2).forEach(add);
+        list.slice(1).forEach(add);
         fill();
       });
       box.append(rest);
@@ -339,18 +339,17 @@
   async function search() {
     const mine = ++run;
     const query = words(field.q.value).length ? field.q.value.trim() : '';
-    const filters = ['in', 'year', 'system', 'mark'].some(name => new FormData(form).get(name));
+    const filters = ['in', 'year', 'system'].some(name => new FormData(form).get(name));
     const params = new URLSearchParams([...new FormData(form)].filter(([, value]) => value));
     history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
-    more.hidden = true;
+    more.hidden = clear.hidden = true;
     if (!query && !filters) {
       results.replaceChildren();
-      const forums = index.pages.filter(p => p[2]).length;
-      status.textContent = `Searches ${plural(index.pages.length - forums, 'post')}${forums ? `, ${plural(forums, 'forum topic')}` : ''} and ${plural(index.day.length - index.pages.length, forums ? 'reply' : 'comment', forums ? 'comments and replies' : 'comments')}. Spelling mistakes are fine. Put words in "quotes" to match them exactly.`;
+      status.textContent = '';
       return;
     }
     const allowed = filter();
-    let hits, note = '', marked = new Set();
+    let hits, close = false, corrected = [], marked = new Set();
     if (query) {
       const parsed = parse(query);
       const { all, partial } = await match(parsed);
@@ -358,16 +357,21 @@
       hits = all.filter(h => allowed(h.entry));
       if (hits.length < 3 && !parsed.phrases.length) {
         const loose = partial.filter(h => allowed(h.entry));
-        if (loose.length) note = hits.length ? ' Some match only part of your search.' : ' No entry has all your words, so these match some of them.';
+        close = !hits.length && loose.length > 0;
         hits = hits.concat(loose);
       }
-      if (parsed.corrected.length) note += ` Including results for ${parsed.corrected.join(', ')}.`;
+      corrected = parsed.corrected;
       marked = new Set([...parsed.slots.filter(s => !s.optional).flatMap(s => [...s.found.keys()]), ...parsed.joined.map(j => j[0])]);
     } else {
       hits = index.day.map((_, entry) => ({ entry, score: 0 })).filter(h => allowed(h.entry));
     }
     const groups = group(hits, field.sort.value || (query ? '' : 'new'));
-    status.textContent = hits.length ? `${plural(hits.length, 'match', 'matches')} on ${plural(groups.length, 'page')}.${note}` : 'Nothing found. Try fewer words or clear a filter.';
+    if (hits.length) {
+      status.textContent = close ? 'No exact results. Showing close matches.' : plural(hits.length, 'result') + (corrected.length ? ` for ${corrected.join(', ')}` : '');
+    } else {
+      status.textContent = query ? `No results for “${query}”` : 'No results';
+      clear.hidden = !filters;
+    }
     results.replaceChildren();
     let shown = 0;
     const next = () => {
@@ -380,7 +384,7 @@
 
   const fail = error => {
     console.error(error);
-    status.textContent = 'The search files could not be loaded. Check your connection and try again.';
+    status.textContent = 'Unable to load search. Check the connection and reload the page.';
   };
   let timer;
   const start = () => { clearTimeout(timer); if (index) search().catch(fail); };
@@ -390,20 +394,29 @@
     timer = setTimeout(start, event.target === field.q ? 250 : 0);
   });
 
+  clear.addEventListener('click', () => {
+    field.year.value = field.system.value = '';
+    form.querySelector('[name=in]').checked = true;
+    start();
+    field.q.focus();
+  });
+
   status.textContent = 'Loading…';
   open().then(opened => {
     index = opened;
     const years = [...new Set(index.years)].sort((a, b) => b - a);
     field.year.append(...years.map(year => new Option(year)));
     field.system.append(...[...index.systems.keys()].map(name => new Option(name)));
-    if (!index.pages.some(p => p[2])) field.in.querySelector('[value=forum]').remove();
+    if (index.pages.some(p => p[2])) {
+      form.querySelector('label[hidden]').hidden = false;
+      field.q.placeholder = 'Posts, comments and forum';
+    }
     const params = new URLSearchParams(location.search);
     for (const [name, value] of params) {
-      if (name === 'mark') field.mark.checked = true;
-      else if (['q', 'in', 'year', 'system', 'sort'].includes(name)) field[name].value = value;
+      if (['q', 'in', 'year', 'system', 'sort'].includes(name)) field[name].value = value;
     }
     for (const select of form.querySelectorAll('select')) if (select.selectedIndex < 0) select.value = '';
-    if (!params.size) field.q.focus();
+    if (!params.size && matchMedia('(pointer: fine)').matches) field.q.focus();
     return search();
   }).catch(fail);
 })();

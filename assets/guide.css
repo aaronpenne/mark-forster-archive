@@ -105,21 +105,25 @@ footer { margin-top: 64px; padding: 24px 0; border-top: 1px solid #d9e1e5; font-
   .timeline td:has(ul)::before { content: attr(data-family); display: block; margin-top: 8px; color: #55646e; }
 }
 
-.search-row { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; max-width: 720px; margin-bottom: 10px; font: 15px/1.6 Arial, Helvetica, sans-serif; }
-.search label { margin: 0; }
-.search input[type="search"] { flex: 1 1 200px; min-width: 0; }
-.search input[type="search"], .search select { padding: 8px 10px; background: #fff; color: inherit; border: 1px solid #7d909b; border-radius: 4px; font: inherit; }
-.search input[type="search"] { font-size: 17px; }
-.search select { max-width: 200px; padding: 5px; }
-main button { padding: 9px 16px; background: #16394a; color: #fff; border: 0; border-radius: 4px; font: 15px/1.6 Arial, Helvetica, sans-serif; cursor: pointer; }
-main button.link { padding: 4px 0; background: none; color: #0b5d7a; text-decoration: underline; }
-.search select:focus-visible, main button:focus-visible { outline: 3px solid #d98a00; outline-offset: 2px; }
-.result { max-width: 720px; margin-bottom: 32px; overflow-wrap: break-word; }
-.result h2 { margin: 0 0 4px; font-size: 21px; }
+.search { max-width: 720px; font: 15px/1.6 Arial, Helvetica, sans-serif; }
+.search [type="search"] { width: 100%; padding: 10px 14px; background: #fff; color: inherit; border: 1px solid #7d909b; border-radius: 10px; font: inherit; font-size: 17px; }
+.scope { display: flex; margin: 12px 0; padding: 2px; background: #e6ebee; border-radius: 9px; }
+.scope label { flex: 1; margin: 0; text-align: center; }
+.scope label[hidden] { display: none; }
+.scope input { position: absolute; opacity: 0; }
+.scope span { display: block; padding: 5px 4px; border-radius: 7px; cursor: pointer; }
+.scope :checked + span { background: #fff; font-weight: bold; box-shadow: 0 1px 3px #0004; }
+.scope :focus-visible + span { outline: 3px solid #d98a00; }
+.menus { display: flex; flex-wrap: wrap; gap: 8px; }
+.menus select { flex: 1 1 100px; min-width: 0; padding: 7px 8px; background: #fff; color: inherit; border: 1px solid #b9c6cd; border-radius: 8px; font: inherit; }
+main button { padding: 9px 16px; background: #16394a; color: #fff; border: 0; border-radius: 8px; font: 15px/1.6 Arial, Helvetica, sans-serif; cursor: pointer; }
+main button.link { padding: 4px 0; background: none; color: #0b5d7a; }
+.menus select:focus-visible, main button:focus-visible { outline: 3px solid #d98a00; outline-offset: 2px; }
+.result { max-width: 720px; padding: 14px 0; border-top: 1px solid #d9e1e5; overflow-wrap: break-word; }
+.result h2 { margin: 0 0 2px; font-size: 20px; }
 .result p { margin: 0; }
-.hit { margin: 0 0 10px; }
-.hit.reply { padding: 8px 14px; background: #f1f4f6; border-radius: 4px; }
-.result .hit .signature { color: #55646e; font-size: 15px; }
+.hit + .hit { margin-top: 12px; }
+.source { color: #55646e; font-size: 15px; }
 mark { background: #ffe39a; color: inherit; }
 
 /* A page with rule cards prints only the cards: the ticked ones, or all of them if none is ticked. */
