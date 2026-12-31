@@ -200,7 +200,7 @@
   quote: "This is a powerful system but still has problems getting the right balance between tasks."
   src: /2011/01/29/review-of-the-systems-af4-revised/
   links:
-    - { text: "Rules (original forum)", url: "http://markforster.squarespace.com/forum/post/1325521" }
+    - { text: "Rules (forum)", url: "/forum/post/1325521/" }
   full_list: true
   prunes: true
 
@@ -218,7 +218,7 @@
   src: /2011/02/10/rules-for-superfocus/
   links:
     - { text: "Rules", url: /2011/02/10/rules-for-superfocus/ }
-    - { text: "November 2010 rules (original forum)", url: "http://markforster.squarespace.com/forum/post/1317396" }
+    - { text: "November 2010 rules (forum)", url: "/forum/post/1317396/" }
     - { text: "Review of the first version", url: /2011/01/28/review-of-the-systems-superfocus/ }
   full_list: true
   prunes: true

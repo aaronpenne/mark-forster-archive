@@ -1,5 +1,5 @@
 # Mark Forster's own posts on the forum, by system. `text` is copied word for word, with line breaks added around numbered points. Only `heading` is written for the archive.
-# `topic` and `post` are the ids in the original forum address, /forum/post/<topic>#post<post>.
+# `topic` and `post` are the ids in the forum page address, /forum/post/<topic>/#post<post>.
 
 resistance-principle:
   - heading: "Using it all the time"
@@ -49,6 +49,21 @@ dit:
     topic: 367635
     post: 368007
     date: 2008-03-10
+  - heading: "Why not do two-minute tasks at once"
+    text: "With DIT the question is whether the task is so urgent that it needs to be done today. If not, it should be written down for action tomorrow. It doesn't matter how small the task is. There are several reasons for this:\n1) Small tasks can easily become distractions, e.g. \"it will only take two minutes to check this link\" turns into an hour of web-surfing.\n2) It's good to have small tasks in your Will Do list to prime the pot.\n3) Small tasks done very quickly can generate more small tasks, e.g. dashing off a short reply to Bill's email results in another email from him coming straight back.\n4) Ten two-minute tasks takes twenty minutes. So dealing with small tasks can still take a lot of time.\n5) With DIT you know what to do with the task (do it tomorrow). With GTD if you don't do a task immediately you then have to decide what to do with it and it may or may not get done quickly. The GTD system is more cumbersome, so the rule makes more sense in that context.\nHaving said all the above, I would be lying if I claimed that I have always religiously written down every small task for tomorrow rather than get it out of the way immediately."
+    topic: 485458
+    post: 485466
+    date: 2008-07-16
+  - heading: "Why the gap is one day"
+    text: "The primary purpose of the buffer is not to prevent the reactive mind from dominating (though it does do that), but to enable us to impose order on the random events of our working day by batching up our work so we can do it more speedily and efficiently. If the buffer is longer than a day, the amount of work in a batch is likely to be daunting and the delay in replying to/actioning items is unacceptably long. If it's shorter than a day one is likely to jeopardise the connection between the amount of incoming work equalling the amount of outgoing work."
+    topic: 580921
+    post: 582038
+    date: 2008-10-20
+  - heading: "Projects with a deadline"
+    text: "The basic rule for a project with a deadline (which I assume includes your example task) is that you should start work on it the day after you are given it (i.e. don't defer starting it until nearer the deadline). You should then work on it daily using the \"little and often\" principle until it is completed."
+    topic: 592441
+    post: 607316
+    date: 2008-12-05
 
 colley:
   - heading: "April 2014: the best he had found for fresh work"
@@ -58,6 +73,56 @@ colley:
     date: 2014-04-14
 
 af1:
+  - heading: "Too much or too little \"little and often\""
+    text: "Symptoms of not enough \"little and often\" are:\n1) slow movement through the list\n2) excessive worry about deadlines\n3) difficulty in leaving a task unfinished\nSymptoms of too much \"little and often\" are:\n1) tendency to spend most of one's time at the end of the list\n2) lots of half-finished projects\n3) superficial actions rather than real progress\nAsk yourself: Am I getting through the list at least once on a normal day? If the answer is YES, you are probably balanced in your approach to AF.\nIf the answer is NO, then ask yourself: Am I spending most of my time near the end of the list? If the answer is YES, you are probably using too much \"little and often\". Although you are near the end of the list, you are re-entering actions so fast that you hardly ever get right to the end. If the answer is NO, then you are probably using not enough \"little and often\" and are getting stuck on earlier pages."
+    topic: 642846
+    post: 642846
+    date: 2009-01-26
+  - heading: "What \"standing out\" means"
+    text: "I don't like talking about \"wanting to do\" a task. It gives the wrong impression. I prefer saying that the task \"feels ready to be done\". Whether it's a nice task or a nasty task, it just has that feeling about it that it's ready to be done."
+    topic: 667000
+    post: 668186
+    date: 2009-02-18
+  - heading: "The last page"
+    text: "You treat the last page (i.e. the one which you are still writing tasks on) like any other page, except that you don't dismiss any items on it. This is because the last page might only contain a few items, all of which were recent re-entries, and you wouldn't want to start on any of them again almost immediately. Once you've done every item you want to on the last page, you start again on the first active page."
+    topic: 626913
+    post: 627003
+    date: 2009-01-13
+  - heading: "Dismissing and deleting"
+    text: "Dismissing a task and deleting a task are not the same thing. You can delete a task at any time when you decide it is no longer relevant or no longer possible, or that you have simply decided not to do it at all. Deleted tasks are crossed out like any other completed task. \"Dismissal\" happens when you are faced with the choice: \"Am I going to do this task now, or face up to the fact that I'm not going to do it at all?\" It usually happens after you have had multiple chances to do the task. Tasks which have been dismissed in this way can be reviewed in order to see why they were dismissed. It's a good idea to have a task \"Review dismissed tasks\" as a recurrent item on your list."
+    topic: 698321
+    post: 698501
+    date: 2009-03-18
+  - heading: "Limiting the number of pages"
+    text: "The system is NOT intended to enable you to get everything done. It is intended to help you to focus on what is important, and to reject the rest. I would recommend you to give yourself a maximum number of active pages. 15 would be about right. Once you start a 16th active page, all the items on the first active page are dismissed. Once you have got your focus more under control you can let this drop, but start it up again if you find yourself getting unfocussed again."
+    topic: 634184
+    post: 634530
+    date: 2009-01-19
+  - heading: "Tasks that may not be possible yet"
+    text: "What I do with any item that depends on circumstances that may or may not have happened when I come to the item is put it on the list with a question mark after it: Work on patio? Then if the answer is \"No\", I've answered the question! I can then cross it out with a clear conscience and re-enter it at the end of the list."
+    topic: 664073
+    post: 664408
+    date: 2009-02-14
+  - heading: "Work and home on one list"
+    text: "My preferred solution is to divide the page into two (or more) segments, approximately in the proportion of the number of tasks falling into each area. For example if you usually get twice as many work tasks as home tasks, then divide the page 2/3 work and 1/3 home. You use the whole page when scanning for the next item to action, which means you can do work tasks at home and home tasks at work if you wish. But you treat each segment as a separate page for the purpose of closing pages and dismissing items. So you would only dismiss work items when you are at work, and home items when you are at home."
+    topic: 624652
+    post: 624701
+    date: 2009-01-09
+  - heading: "Starting a new notebook"
+    text: "You have a choice between using both the old and new notebooks until everything is finished in the old one (which is what I think I will probably do), or alternatively transferring all open items to the new notebook. If you do that, be careful to maintain the page structure. So, if there are two items on the first open page, transfer both items to the new notebook and draw a line right across the page to signify that the two items represent one page. If you try to consolidate all the items into a new page structure you will mess up the system."
+    topic: 624999
+    post: 625218
+    date: 2009-01-09
+  - heading: "January 2009: dropping his \"same day\" list"
+    text: "For the very first time since starting AF, I found yesterday that I was experiencing some resistance to working on the list. When I examined why I was feeling that resistance, I realised that what I was actually resisting was my list of \"same day\" items. So I've decided to go back to using just the standard AF list with the original \"common sense\" rule of \"If it needs to be done now, do it now!\" Result: my resistance has disappeared."
+    topic: 629549
+    post: 635804
+    date: 2009-01-20
+  - heading: "June 2009: starting the list without backlogs"
+    text: "I think the one thing which I will need to change when I write \"the book of Autofocus\" is the instruction to put all your backlogs onto the list. This works fine provided that people obey the instructions about dismissing. But the trouble is that when someone is new to the system they are usually reluctant to do that. The result is that huge slow-moving lists build up, and then people need to develop \"tweaks\" to get round something that wouldn't be a problem if the rules had been followed in the first place.\nMy current recommendation for building the list is to start off with a few easy tasks and to add tasks as one thinks of them or as they come up. That way the whole list remains relevant to what is actually concerning you at the moment."
+    topic: 801547
+    post: 802796
+    date: 2009-06-12
   - heading: "November 2013: a seedbed"
     text: "It occurred to me that one of the reasons I like Autofocus, specifically AF1, is precisely because it results in a long list in which almost every thought of my mind is reflected. So what is often seen as a disadvantage is actually an advantage. I think I mistook what AF achieves when I named it. It is not a whittling down of a lot of things into a few, which is what I thought it would do. It is more a case of growing a few splendid plants from a lot of seeds. The seedbed is necessary to this process. So perhaps I ought to change the name from AutoFocus to Seedbed."
     topic: 2227611
@@ -122,3 +187,39 @@ utms:
     topic: 2227611
     post: 2237038
     date: 2013-11-14
+
+af2:
+  - heading: "The daily routine"
+    text: "The preliminary at the start of the days consists of dismissing any uncompleted tasks on notice from the previous day, identifying the tasks on notice for dismissal for the current day and reading through the list from beginning to end. Once that preliminary is finished there are only two things you have to do (with regard to the list that is):\n1. Add new tasks to the end of the list as they occur to you or come up.\n2. Starting from the last item on the list, look at each item in turn in turn until one \"stands out\". When you've done it, go back to the end of the list and do the same again. There is no need to take account of anything else, and you should not re-enter tasks on notice of dismissal (either as a whole or broken down further) at the end of the list."
+    topic: 819735
+    post: 819864
+    date: 2009-06-29
+  - heading: "What dismissal is for"
+    text: "The whole point of the dismissal process is that it encourages you to move back to the beginning of the list, rather than spend all your time on the last few pages. There are two ways it does this:\n1) Certain items are on notice for dismissal. So to avoid having to dismiss them you need to move to the beginning of the list. While doing this you have to look at every item on the way, so that helps to keep the entire contents of the list in your mind.\n2) In order to avoid having to dismiss a large number of tasks at once, you need to keep the tasks well broken up. Again that encourages you to move back so that you can chip away at any large blocks."
+    topic: 818889
+    post: 819115
+    date: 2009-06-28
+  - heading: "Why it works backwards"
+    text: "I tried this during the testing process, but what I found was that I was simply reading the same items over and over again and not taking them in at all. Working from the back of the list means that you are starting from a different place nearly every time (since tasks are constantly being added) and the tasks imprint themselves much more on one's mind."
+    topic: 830928
+    post: 831727
+    date: 2009-07-10
+  - heading: "Weekly and monthly tasks"
+    text: "My own feeling is that tasks which recur less than every couple of days should be put into some form of reminder. The reminder should be the trigger to put the task back on the list. The main reason for this is that is likely to be a long way back from the end page, and therefore may escape being given the urgency that it merits. If there is a weekly reminder it will go back on the end of the list and should get done quickly."
+    topic: 819851
+    post: 819924
+    date: 2009-06-29
+
+af3:
+  - heading: "Why there are two modes"
+    text: "Because an open list approach is more suited to urgent tasks, and a closed list approach to important but non-urgent tasks."
+    topic: 849937
+    post: 849957
+    date: 2009-07-30
+
+superfocus:
+  - heading: "When column 2 is full"
+    text: "If it's really urgent, then abandon your current page, move to the next page, enter the task in Column 2 and start working on it. If it's not quite so urgent, then write it as normal at the end of the list so that it's parked. When you move to the next page in the normal course of work then you can enter it on the next page's column 2 if you still feel it's urgent. By the way, the purpose of the rule is to stop Column 2 being overused, so the situation should only occur very rarely if the system is being used properly."
+    topic: 1317396
+    post: 1319012
+    date: 2010-11-27
