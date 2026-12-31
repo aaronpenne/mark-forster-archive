@@ -55,18 +55,15 @@ small { font-size: 0.8em; font-weight: 400; }
 .jump { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0; padding: 0; list-style: none; }
 .jump a { display: inline-block; padding: 8px 0; }
 
-.scroll { position: relative; overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.35; }
 th, td { padding: 9px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-weight: 400; }
 thead th, .family th, .timeline tbody th { font-weight: 600; }
 thead th { border-bottom: 2px solid var(--navy); color: var(--navy); vertical-align: bottom; }
 .family th { color: var(--navy); }
-.matrix { min-width: 860px; }
 .matrix td, .matrix thead th:not(:first-child), .matrix thead [colspan] { text-align: center; }
 .matrix tbody td { font-weight: 600; }
 .matrix tbody th[scope="row"] { min-width: 170px; }
 .matrix tbody tr:not(.family):hover > * { background: var(--fill); }
-.matrix [scope="row"], .matrix thead tr > :first-child { position: sticky; left: 0; background: var(--bg); }
 .matrix thead tr:first-child > * { padding-bottom: 0; border: 0; color: var(--secondary); font-weight: 400; }
 .matrix colgroup + colgroup { border-left: 1px solid var(--line); }
 .family th { padding-top: 24px; }
@@ -76,7 +73,7 @@ label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; m
 input[type="checkbox"] { width: 20px; height: 20px; margin: 0; accent-color: var(--link); }
 #count { margin: 4px 0 12px; }
 
-.timeline { min-width: 900px; table-layout: fixed; }
+.timeline { table-layout: fixed; }
 .timeline thead th:first-child { width: 60px; }
 .timeline ul { margin: 0; padding: 0; list-style: none; }
 .timeline li { margin-bottom: 6px; }
@@ -90,7 +87,7 @@ summary { padding: 11px 0; cursor: pointer; }
 .quotes blockquote { max-width: 680px; margin: 0; white-space: pre-line; }
 .quotes .from { margin: 8px 0 16px; }
 
-.rule-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px 20px; }
+.rule-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 24px 20px; }
 .pick label { position: relative; }
 .card { max-width: 480px; padding: 16px 20px; border: 1px solid var(--line); border-top: 3px solid var(--navy); }
 .card h3 { margin: 0 0 8px; }
@@ -102,6 +99,23 @@ button:hover { background: var(--link); }
 
 footer { margin-top: 64px; padding: 20px 0; border-top: 1px solid var(--line); color: var(--secondary); font-size: 0.8125rem; }
 
+/* Below 900px the matrix headings turn on their side, so all the columns fit, and the timeline becomes a list. */
+@media (max-width: 900px) {
+  .matrix { table-layout: fixed; }
+  .matrix colgroup[span] { width: clamp(22px, 6.4vw, 52px); }
+  .matrix td, .matrix thead th:not(:first-child) { padding-left: 0; padding-right: 0; }
+  .matrix thead th:first-child, .matrix .family th { padding-left: 0; }
+  .matrix tbody th[scope="row"] { min-width: 0; padding: 0; }
+  .matrix tbody th a { display: flex; align-items: center; min-height: 44px; padding: 4px 8px 4px 0; }
+  .matrix td { vertical-align: middle; }
+  .matrix td + td, .matrix thead th + th { border-left: 1px solid var(--line); }
+  .matrix thead th > span { display: inline-block; writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-size: 0.8125rem; line-height: 1; }
+  .timeline thead { display: none; }
+  .timeline tr, .timeline td, .timeline th { display: block; padding: 0; border: 0; }
+  .timeline th { margin: 24px 0 4px; }
+  .timeline td:has(ul)::before { content: attr(data-family); display: block; margin-top: 8px; color: var(--secondary); }
+}
+
 @media (max-width: 700px) {
   html { scroll-padding-top: 16px; }
   header { position: static; }
@@ -112,11 +126,9 @@ footer { margin-top: 64px; padding: 20px 0; border-top: 1px solid var(--line); c
   nav a { padding: 11px 0 9px; font-size: 0.875rem; }
   .added-label { margin: 16px 0; font-size: 0.8125rem; }
   .situations > div, .facts > div { display: block; }
-  .timeline { min-width: 0; }
-  .timeline thead { display: none; }
-  .timeline tr, .timeline td, .timeline th { display: block; padding: 0; border: 0; }
-  .timeline th { margin: 24px 0 4px; }
-  .timeline td:has(ul)::before { content: attr(data-family); display: block; margin-top: 8px; color: var(--secondary); }
+  fieldset { display: grid; grid-template-columns: 1fr 1fr; }
+  label { margin-right: 0; }
+  .matrix thead tr:last-child th { position: sticky; top: 0; background: var(--bg); border-bottom: 0; box-shadow: inset 0 -2px var(--navy); }
 }
 
 .search, .result { max-width: 680px; }
