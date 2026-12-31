@@ -230,10 +230,13 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("out")
     ap.add_argument("--delay", type=float, default=2.5, help="seconds between requests")
+    ap.add_argument("--first", help="file of site paths to save before anything else")
     args = ap.parse_args()
     cap = Capture(args.out, args.delay)
     try:
         crawl_style(cap)
+        for url in Path(args.first).read_text().split() if args.first else []:
+            cap.fetch(url)
         files, topics = set(), set()
         # The final pages hold the real discussions, so save those first. New spam
         # pushes topics to later pages: moving forward repeats some, but misses none.
