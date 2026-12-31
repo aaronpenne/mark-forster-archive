@@ -1,0 +1,13 @@
+---
+layout: "default"
+title: "What's Next?"
+permalink: "/blog/category/whats-next/"
+---
+<h1>What's Next?</h1>
+{%- assign posts = site.categories["What's Next?"] %}
+<p>{{ posts | size }} posts, newest first.</p>
+<ul class="post-list dated">
+  {%- for post in posts %}
+  <li><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+  {%- endfor %}
+</ul>

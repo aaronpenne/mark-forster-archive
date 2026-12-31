@@ -6,14 +6,15 @@ An unofficial archive of [markforster.squarespace.com](http://markforster.square
 
 ## What is here
 
-- **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,031 posts we know of, with reader comments, in the look of the original site.
+- **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,031 posts we know of, with reader comments, in the look of the original site. Includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
 - **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each. Added later, and labelled so.
 
 Still being restored from a fresh capture of the original:
 
 - Comments beyond the first 50 on 29 posts
 - Links, bold text and images inside many posts
-- Both forums, TM Systems, the Final Version FAQs and the Autofocus instructions
+- Both forums
+- Downloads such as PDFs
 
 ## How it works
 
@@ -28,8 +29,10 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `index.html`, `systems.html`, `cards.html`, `_systems/` | Guide pages |
 | `_data/guide_nav.yml` | Guide menu and home page |
 | `_data/systems.yml`, `_data/system_*.yml` | Facts, rules and Mark's quotes for each system |
+| `pages/` | Standalone pages and category lists, generated |
 | `tools/capture.py` | Saves untouched copies of the original pages |
 | `tools/build_posts.py` | Rebuilds blog posts from the capture, with links and formatting |
+| `tools/build_pages.py` | Rebuilds the standalone pages and category lists |
 | `tools/build_forums.py` | Turns captured forum topics into archive pages |
 
 Other Python files in the root belong to the first crawl in 2025 and are no longer used.
@@ -42,6 +45,7 @@ jekyll serve
 pip install beautifulsoup4 lxml
 python3 tools/capture.py CAPTURE_DIR        # slow; run again to resume
 python3 tools/build_posts.py CAPTURE_DIR
+python3 tools/build_pages.py CAPTURE_DIR
 python3 tools/build_forums.py CAPTURE_DIR
 ```
 

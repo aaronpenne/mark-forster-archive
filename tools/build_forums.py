@@ -58,6 +58,9 @@ class Builder:
         self.saved = {r["url"] for r in rows if r["status"] == 200}
         self.base = baseurl()
         self.blog = blog_paths()
+        self.topics = {"/{}/post/{}".format(*f.stem.rsplit("-", 1)) for f in (REPO / "_topics").glob("*.html")}
+        self.pages = {re.search(r'^permalink: "(.*)"', f.read_text(encoding="utf-8"), re.M)[1]
+                      for f in (REPO / "pages").glob("*.html")}
         self.removed = []
 
     def page(self, url):
@@ -76,6 +79,9 @@ class Builder:
         path = re.sub(r";jsessionid=[^/?]*", "", u.path)
         if path in self.blog:
             return self.base + self.blog[path]
+        page = path if path.endswith(".html") else path.rstrip("/") + "/"
+        if page in self.pages:
+            return self.base + page
         if re.match(r"^/(fv-)?forum/post/\d+$", path) and path in self.topics:
             return f"{self.base}{path}/" + (f"#{u.fragment}" if u.fragment else "")
         return ROOT + path + (f"?{u.query}" if u.query else "")

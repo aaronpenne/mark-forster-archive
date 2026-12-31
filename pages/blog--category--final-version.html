@@ -1,0 +1,13 @@
+---
+layout: "default"
+title: "Final Version"
+permalink: "/blog/category/final-version/"
+---
+<h1>Final Version</h1>
+{%- assign posts = site.categories["Final Version"] %}
+<p>{{ posts | size }} posts, newest first.</p>
+<ul class="post-list dated">
+  {%- for post in posts %}
+  <li><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+  {%- endfor %}
+</ul>
