@@ -21,6 +21,7 @@ header a { display: inline-block; padding: 13px 0 11px; border-bottom: 2px solid
 header a:hover { text-decoration: none; border-color: var(--line); }
 .name a { color: var(--navy); font-size: 1.0625rem; font-weight: 700; }
 .name a:hover { border-color: transparent; }
+nav { margin-left: auto; }
 nav ul { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0; padding: 0; list-style: none; }
 nav a { color: var(--label); }
 nav [aria-current], nav [aria-current]:hover { border-color: var(--navy); color: var(--navy); font-weight: 600; }
@@ -104,6 +105,12 @@ footer { margin-top: 64px; padding: 20px 0; border-top: 1px solid var(--line); c
 @media (max-width: 700px) {
   html { scroll-padding-top: 16px; }
   header { position: static; }
+  header .wrap { gap: 0 16px; }
+  header a { padding: 9px 0 7px; }
+  nav { order: 1; width: 100%; }
+  nav ul { justify-content: space-between; gap: 0 8px; }
+  nav a { padding: 11px 0 9px; font-size: 0.875rem; }
+  .added-label { margin: 16px 0; font-size: 0.8125rem; }
   .situations > div, .facts > div { display: block; }
   .timeline { min-width: 0; }
   .timeline thead { display: none; }
