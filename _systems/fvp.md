@@ -2,3 +2,51 @@
 title: "The Final Version Perfected"
 system: fvp
 ---
+You work from one long list by comparing tasks. Start with the oldest, look for something you want to do more, and keep comparing. Every task gets its turn, and once you have started something you keep coming back to it until it is done. It treats small tasks and big projects alike. It is an improved form of [the Final Version](/systems/fv/), published in May 2015. In 2020 Mark compared his long-list systems and chose this as the best ([2020](/2020/08/02/which-is-the-best-system/)).
+
+## Rules
+
+1. Put a dot beside the first task on the list. Don’t do it yet.
+2. Ask, “What do I want to do more than x?”, where x is the task you have just dotted.
+3. Move down the list to the first task that fits and dot it. Ask the same question about that one, and carry on to the end.
+4. Do the last task you dotted, for as long as you like. If it isn’t finished, or it will come up again, write it at the end of the list.
+5. Go to the dotted task before it. Ask the question again, but look only at the tasks below the one you have just done. If you find one, dot it and carry on to the end as before. Then do the last dotted task.
+6. When you have done the first task, dot the next one left and start again ([2021](/2021/11/16/the-final-version-perfected-fvp-instructions-reposted/)).
+
+Follow the order carefully. The method is a way of sorting the list. If you get it wrong, you will do the tasks at the end and neglect those at the beginning ([2018](/2017/01/06/fast-fvp-an-example/#comments:~:text=The%20algorithm%20is%20a%20sorting%20algorithm)).
+
+If you can’t do the first task now, write it at the end and start from the next one. If you could but don’t feel like it, rethink it or delete it ([2022](/2021/11/16/the-final-version-perfected-fvp-instructions-reposted/#comments:~:text=If%20it%20is%20for%20some%20reason%20impossible)).
+
+## What “want” means
+
+It is left undefined on purpose. You may want to do one thing more than another for many reasons, and all of them count ([2021](/2021/11/16/the-final-version-perfected-fvp-instructions-reposted/)).
+
+By 2020 Mark had stopped using the question. He dotted whatever stood out, while keeping in mind how long it would take to get back to the earlier dots ([2020](/2020/08/02/which-is-the-best-system/#comments:~:text=Not%20at%20the%20moment%2C%20no)). He found this the best and quickest way ([2020](/2020/08/02/which-is-the-best-system/)).
+
+## Urgent tasks and changes of plan
+
+Write an urgent task at the end of the list, or move it there, and you will choose it next. If your dots are out of date, choose again ([2021](/2021/11/16/the-final-version-perfected-fvp-instructions-reposted/)). There are two ways ([2020](/2020/08/02/which-is-the-best-system/#comments:~:text=There%20are%20two%20ways%20you%20can%20do%20it)):
+
+- Remove all the dots except the first and start again from the top.
+- Move all the dotted tasks to the end of the list, without their dots, and then go through the list.
+
+## The list
+
+Start with what concerns you now and add more as it comes up. You can write a task at any size ([2021](/2021/11/16/the-final-version-perfected-fvp-instructions-reposted/)). Work on it for as long as you feel like. There is no need to set a length ([2015](/2015/05/27/a-day-with-fvp/#comments:~:text=Normally%20I%20don%27t%20bother)).
+
+If a task is due again within two days, Mark left it on the list. If it was three days away or more, he put it in his diary ([2020](/2020/08/02/which-is-the-best-system/#comments:~:text=Generally%20speaking%20I%20work%20on%20a%20two%2Dday%20rule)).
+
+On paper, keep the list on one or two sheets so that you can see all the dots at a glance. Mark wrote four columns to a page, and joined up crossed-out tasks with a vertical line so that open ones stood out ([2020](/2020/08/02/which-is-the-best-system/#comments:~:text=Let%27s%20see%20if%20I%20can%20explain%20it)).
+
+## Why it works
+
+- It keeps your interest, where going round and round a list gets dull ([2020](/2020/08/02/which-is-the-best-system/)).
+- You can’t skip old tasks for ever, because the method always works back to them ([2020](/2020/08/02/which-is-the-best-system/)).
+- It is good at things that need regular repetition. On one day in 2015 Mark did four sessions of French reading and three of push-ups ([2015](/2015/05/27/a-day-with-fvp/)).
+- Choosing by what you want makes even chores more appealing ([2021](/2021/11/16/the-final-version-perfected-fvp-instructions-reposted/)).
+
+## How it turned out
+
+The weak point is a long list. In 2016 Mark said it tends to grow beyond what you can do, and that he had found no answer except ruthless weeding ([2016](/2016/02/10/effect-on-the-brain/#comments:~:text=The%20problem%20with%20FVP)). In 2017 he added that a very long list is slow to go through, and that dots make you less flexible ([2017](/2017/10/04/thoughts-on-the-long-list-preliminary-what-system-to-use/#comments:~:text=with%20a%20very%20long%20long%20list%20it%20becomes%20very%20slow)). [Fast FVP](/systems/fast-fvp/) and [No-Question FVP](/systems/nq-fvp/) were attempts to speed it up.
+
+In 2020, after months of comparing, he came back to it. He chose it over [Simple Scanning](/systems/simple-scanning/) because it is less boring and pushes both old and started tasks forward. A long list of any kind needs time to settle, so don’t keep changing systems ([2020](/2020/08/02/which-is-the-best-system/)).
