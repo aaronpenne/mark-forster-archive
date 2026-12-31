@@ -136,7 +136,7 @@ class Builder:
             target.write_bytes(gzip.decompress((self.raw / name).read_bytes()))
 
     def link(self, href):
-        href = href.strip()
+        href = re.sub(r"^(\.\./)+", "/", href.strip())
         if "markforster" in href:
             href = re.sub(r"""[).,:;"'\]>*/]+$""", "", href)  # punctuation typed after a link
         try:
