@@ -18,7 +18,7 @@
       note: "Fix the causes: wrong work and backlogs."
 - id: resistance
   title: Resistance
-  intro: In date order. Mark changed his mind.
+  intro: These are in date order, because Mark changed his mind over the years.
   systems: [resistance-principle, random, resistance-zero]
   posts:
     - post: 2007-01-13-the-resistance-principle
@@ -90,7 +90,7 @@
       note: "Practise on small decisions."
 - id: lists
   title: Long or short lists
-  intro: In date order. Mark changed his mind.
+  intro: These are in date order, because Mark changed his mind over the years.
   systems: [five-two, simple-scanning, fvp]
   posts:
     - post: 2016-01-30-types-of-list-vi-so-which-is-best

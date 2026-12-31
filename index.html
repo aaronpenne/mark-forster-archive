@@ -3,10 +3,10 @@ layout: guide
 title: Mark Forster Archive
 ---
 <h1>Mark Forster Archive</h1>
-<p class="lead">Mark Forster’s time management blog, 2006 to 2024, with a guide to his systems.</p>
-<ul class="cards">
-  <li><a href="{{ '/blog/' | relative_url }}"><b>Original blog</b><span>{{ site.posts | size }} posts with comments, in the original style.</span></a></li>
+<p>Mark Forster wrote about time management on his blog from 2006 to 2024. This is a copy of the blog and its two forums, with a guide to the systems he invented.</p>
+<ul class="contents">
+  <li><a href="{{ '/blog/' | relative_url }}">Original blog</a>: {{ site.posts | size }} posts with comments, in the original style.</li>
   {%- for item in site.data.guide_nav %}
-  <li><a href="{{ item.url | relative_url }}"><b>{{ item.title }}</b><span>{{ item.about }}</span></a></li>
+  <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a>: {{ item.about }}</li>
   {%- endfor %}
 </ul>

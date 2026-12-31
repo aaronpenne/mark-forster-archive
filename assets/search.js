@@ -301,11 +301,11 @@
     const add = ({ entry }) => {
       const id = anchor(entry);
       const kind = id ? ['Comment', 'Forum reply'][page[2]] : ['Post', 'Forum topic', 'Page'][page[2]];
-      const date = index.day[entry] < 0 ? '' : new Date(EPOCH + index.day[entry] * 864e5).toLocaleDateString('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
+      const date = index.day[entry] < 0 ? '' : new Date(EPOCH + index.day[entry] * 864e5).toLocaleDateString('en-GB', { dateStyle: 'long', timeZone: 'UTC' });
       const author = index.authors[index.author[entry]];
       const text = element('p', { textContent: '…' });
       box.append(element('div', { className: 'hit' }, text, element('p', { className: 'source' },
-        element('a', { href: url + (id && `#${id}`), textContent: kind }), ['', author, date].filter((part, i) => part || !i).join(' · '))));
+        element('a', { href: url + (id && `#${id}`), textContent: kind }), `${author ? ` by ${author}` : ''}${date ? `, ${date}` : ''}`)));
       texts.push([text, id]);
     };
     const fill = async () => {
@@ -395,8 +395,7 @@
   });
 
   clear.addEventListener('click', () => {
-    field.year.value = field.system.value = '';
-    form.querySelector('[name=in]').checked = true;
+    field.in.value = field.year.value = field.system.value = '';
     start();
     field.q.focus();
   });
@@ -408,7 +407,8 @@
     field.year.append(...years.map(year => new Option(year)));
     field.system.append(...[...index.systems.keys()].map(name => new Option(name)));
     if (index.pages.some(p => p[2] === 1)) {
-      form.querySelector('label[hidden]').hidden = false;
+      const forum = form.querySelector('option[hidden]');
+      forum.hidden = forum.disabled = false;
       field.q.placeholder = 'Posts, comments, pages and forum';
     }
     const params = new URLSearchParams(location.search);
