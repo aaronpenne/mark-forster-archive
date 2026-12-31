@@ -21,6 +21,9 @@ a:focus-visible { outline: 2px solid #c32020; outline-offset: 2px; }
 
 .wrap { width: 100%; max-width: 1000px; margin: 0 auto; padding: 0 20px; }
 
+.archive-strip { margin: 0; padding: 6px 0; background: #fff; font-size: 12.6px; }
+.archive-strip .wrap { display: block; }
+
 .site-header { background: #bfbfbf url(contours.svg); padding: 35px 0 49px; }
 .site-header p { margin: 0; font-family: Spinnaker, Arial, sans-serif; color: #fff; }
 .site-title { font-size: clamp(36px, 7vw, 63px); line-height: 1.5; text-shadow: 1px 1px 2px #999; }

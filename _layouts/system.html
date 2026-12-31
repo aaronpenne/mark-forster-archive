@@ -1,0 +1,18 @@
+---
+layout: guide
+---
+{%- assign s = site.data.systems | where: "id", page.system | first -%}
+{%- assign family = site.data.system_families | where: "id", s.family | first -%}
+<p class="crumb"><a href="{{ '/systems/' | relative_url }}">All systems</a> / {{ family.name }}</p>
+<h1>{{ s.name | escape }}{% if s.abbr %} <small>{{ s.abbr }}</small>{% endif %}</h1>
+<p class="when">{% if s.when %}{{ s.when }}{% else %}{{ s.date | date: "%B %Y" }}{% endif %}</p>
+<p class="lead">{{ s.how | escape }}</p>
+<dl class="facts">
+  <dt>Good for</dt><dd>{{ s.good | escape }}</dd>
+  <dt>Watch out for</dt><dd>{{ s.watch | escape }}</dd>
+  <dt>In Mark’s posts</dt><dd>
+    {%- if s.links %}{% for l in s.links %}{% include source-link.html url=l.url text=l.text %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+    {%- else %}{% include source-link.html url=s.src text="Rules" %}{% endif %}</dd>
+</dl>
+<figure class="mark"><blockquote>{{ s.quote }}</blockquote><figcaption>Mark Forster{% if s.quote_about %} {{ s.quote_about }}{% endif %}, {% include source-link.html url=s.src text="original post" %}</figcaption></figure>
+{{ content }}
