@@ -1,12 +1,11 @@
 ---
 layout: guide
 title: Topic trails
-description: Short reading lists from Mark Forster’s blog on procrastination, resistance, projects, email and more.
+description: Mark Forster’s posts by subject.
 permalink: /topics/
 ---
 <h1>Topic trails</h1>
-<p class="lead">Short reading lists that take you through Mark’s posts on one subject.</p>
-<p>The posts are his. The choice of posts and the notes under them were added for this archive.</p>
+<p class="lead">Posts by subject.</p>
 <ul class="trail-list">
   {%- for trail in site.data.trails %}
   <li><a href="#{{ trail.id }}">{{ trail.title }}</a></li>
@@ -15,7 +14,9 @@ permalink: /topics/
 {%- for trail in site.data.trails %}
 <section class="trail">
   <h2 id="{{ trail.id }}">{{ trail.title }}</h2>
-  <p>{{ trail.intro | smartify }}</p>
+  {%- if trail.intro %}
+  <p>{{ trail.intro }}</p>
+  {%- endif %}
   {% include reading-list.html items=trail.posts %}
   {%- if trail.systems %}
   <p>Related systems:

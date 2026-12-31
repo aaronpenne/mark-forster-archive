@@ -1,193 +1,151 @@
 # Reading lists for the topic trails page. `post` is the file name in _posts/ without its extension.
 # A post that is not in the archive yet is left out.
-# `systems` (optional) lists ids from systems.yml.
+# `intro` and `systems` (ids from systems.yml) are optional.
 - id: procrastination
   title: Procrastination
-  intro: Ways to get moving on something you keep putting off, from a one-line trick to the deeper causes.
   systems: [first-and-last, random]
   posts:
     - post: 2008-07-30-ill-just-get-the-file-out-conquer-procrastination-for-ever
-      note: The one-line trick. Promise yourself only the first tiny step, and see what happens.
-    - post: 2008-10-15-how-to-crack-a-difficult-task
-      note: Timed bursts that start at five minutes and grow by five each time.
-    - post: 2007-10-10-panic-stations
-      note: What to do when there is so much to do that you can't start on any of it.
+      note: "Commit only to the first tiny step."
     - post: 2007-04-20-overcome-procrastination-with-checklists
-      note: Break a daunting job into steps, starting with "Write checklist".
-    - post: 2008-07-14-the-procrastination-buster-improved
-      note: Compare the oldest task with the newest and do whichever is easier. Hard tasks become the easy option.
-    - post: 2008-10-05-the-hidden-power-of-procrastination
-      note: The tasks you avoid supply the drive for the ones you do.
-    - post: 2007-10-23-procrastination-the-holistic-approach
-      note: For chronic procrastinators. Look for work that challenges you without swamping you, and clear your backlogs.
-    - post: 2016-07-10-a-thought-about-procrastination
-      note: Mark's theory that each time you pass over a task on a list, you resist it more.
+      note: "Break the job into small steps."
+    - post: 2008-10-15-how-to-crack-a-difficult-task
+      note: "Work in bursts of 5, 10, then 15 minutes."
+    - post: 2007-10-10-panic-stations
+      note: "Do the must-dos when you are overwhelmed."
     - post: 2018-11-18-problem-4-wasting-time
-      note: If you are drifting, write down any task, do it, then write down another.
+      note: "Write down one task, do it, repeat."
+    - post: 2007-10-23-procrastination-the-holistic-approach
+      note: "Fix the causes: wrong work and backlogs."
 - id: resistance
   title: Resistance
-  intro: Mark returned to this subject for over fifteen years and changed his mind along the way. Read these in date order to follow his thinking.
+  intro: In date order. He changed his mind.
   systems: [resistance-principle, random, resistance-zero]
   posts:
     - post: 2007-01-13-the-resistance-principle
-      note: Ask "What am I resisting?" and do that. He admits he never managed to keep it up for long.
+      note: "Do what you are resisting."
     - post: 2009-01-13-reducing-resistance
-      note: Going through a list slowly, again and again, wears resistance down. He suggests scoring it to see for yourself.
+      note: "Rereading a list lowers resistance."
     - post: 2010-09-30-using-resistance-as-a-guide
-      note: You resist what takes you out of your comfort zone, so the things you most resist may be what moves your life forward.
+      note: "Resistance points to what matters."
     - post: 2014-01-19-a-new-concept-reducing-resistance-by-randomness
-      note: Let a random number choose the next task, and much of the resistance goes.
-    - post: 2017-10-09-thoughts-on-the-long-list-making-everything-easy
-      note: Forcing yourself is the wrong approach. Everything on the list can be easy, given the right conditions.
+      note: "Let a random number choose the task."
+    - post: 2016-07-10-a-thought-about-procrastination
+      note: "Passing over a task raises resistance."
     - post: 2018-10-13-problem-3-resistance
-      note: What feels like resistance may be your intuition saying "not yet".
+      note: "Resistance is intuition saying “not yet”."
     - post: 2022-06-13-resistance-the-key-time-management-concept
-      note: Resistance protects you from taking on too much. He returns to the 2009 idea that scanning a list lowers resistance, the opposite of his 2016 theory in the procrastination trail.
-    - post: 2022-06-14-resistance-how-to-make-the-most-of-it-the-resistance-zero-sy
-      note: The simple system he built on that idea. Do only what you feel no resistance to at all.
+      note: "Rereading a list lowers resistance, again."
 - id: projects
   title: Projects
-  intro: Starting projects, keeping them alive, and deciding how many to have.
   systems: [spinning-plates]
   posts:
     - post: 2007-03-01-how-to-get-any-project-up-and-running
-      note: Start here. Do something on the project, first thing, every day.
+      note: "Act on it first thing, every day."
     - post: 2007-03-02-from-pipe-dream-to-project
-      note: Turn a vague idea into a project by asking "What needs to happen now?"
+      note: "Ask what needs to happen now."
     - post: 2006-08-14-little-and-often
-      note: Start with the project whose deadline is furthest away.
+      note: "Start with the most distant deadline."
     - post: 2008-03-01-dealing-with-projects-that-dont-have-a-deadline
-      note: List them, put them in order, and finish them one at a time.
-    - post: 2008-02-21-project-management
-      note: Put thinking, planning and reviewing on your list, as well as concrete actions.
-    - post: 2014-03-30-the-spinning-plates-method-of-project-control-experimental
-      note: An experimental method. Add a new project only when the existing ones are under control.
+      note: "List them, order them, do one at a time."
     - post: 2016-02-20-authorised-projects-list
-      note: A short list of approved projects that keeps the other bright ideas out.
+      note: "Keep a list of approved projects."
     - post: 2020-09-24-the-somedaymaybe-list
-      note: What to do with everything else. The last step is to tear up the list.
+      note: "Start one project today. Tear up the list."
 - id: backlogs
   title: Email and backlogs
-  intro: Clearing what has piled up, and stopping it from piling up again.
   posts:
     - post: 2009-08-31-backlog-method
-      note: The whole method in three steps, applied to an untidy office and to debt.
+      note: "Isolate it, fix the system, then clear it."
     - post: 2008-07-28-its-like-walking-across-a-muddy-field-how-to-get-rid-of-back
-      note: The longer explanation, and why a backlog slows down everything else.
+      note: "The same method, step by step."
     - post: 2013-09-18-how-to-clear-an-email-backlog
-      note: Sort by sender, then by subject, then by date, and work back from today.
-    - post: 2007-01-23-keeping-on-top
-      note: Being on top of something gives you energy for it, even if you don't enjoy it.
+      note: "Sort by sender, subject, then date."
 - id: too-much-work
-  title: Too much to do
-  intro: Mark's answer to overwork is usually to cut commitments, because working faster won't fix it.
+  title: Too much work
   posts:
     - post: 2006-10-24-can-we-really-manage-time
-      note: You can't manage time, only the tasks that come from your commitments.
+      note: "Work comes from commitments."
     - post: 2016-02-22-overcommitment-and-what-you-can-do-to-prevent-it
-      note: If more work comes in each day than goes out, you are overcommitted. How to find out where it gets in.
-    - post: 2016-02-23-overcommitment-and-the-catch-all-list
-      note: Why writing everything down can make overcommitment worse.
-    - post: 2016-02-24-overcommitment-and-no-list
-      note: How a very short list keeps your workload honest.
+      note: "Daily work in must equal daily work out."
     - post: 2008-03-11-too-much-work
-      note: How to audit your commitments and prune them.
+      note: "Audit projects, then cut some."
+    - post: 2016-02-24-overcommitment-and-no-list
+      note: "Use a short list to limit work."
     - post: 2008-02-28-friction
-      note: Interruptions and breakdowns are normal, so leave room for them.
-    - post: 2018-10-03-problem-1-too-much-work
-      note: A later, shorter statement of the same case.
-- id: choosing
-  title: Deciding what to do next
-  intro: Mark disagreed with the usual advice to do the most important thing first.
+      note: "Allow time for interruptions."
+- id: priorities
+  title: Priorities
   posts:
     - post: 2012-01-26-urgency-the-natural-way-to-prioritize
-      note: The case for urgency over importance. The next three posts continue the argument.
+      note: "Order tasks by urgency, not importance."
     - post: 2012-01-27-how-do-we-tell-how-urgent-a-task-is
-      note: Most tasks have no fixed urgency, so you have to set it.
-    - post: 2012-01-28-urgency-and-importance
-      note: Importance decides what you commit to. Urgency decides the order.
+      note: "You set the urgency of most tasks."
     - post: 2012-01-30-how-do-we-tell-how-important-a-task-is
-      note: Ask how long you are prepared to put up with things as they are.
-    - post: 2012-02-23-methods-i-dont-recommend-revisited
-      note: He rereads his own old advice on priorities and to-do lists, and says what he would change.
+      note: "Ask how long you can put up with waiting."
     - post: 2017-07-25-standing-out
-      note: What he means by a task "standing out", an idea many of his systems rely on.
+      note: "Let intuition pick the task."
     - post: 2022-02-18-pressing-the-button
-      note: An exercise for choosing quickly, without second-guessing.
+      note: "An exercise in choosing fast."
     - post: 2008-06-19-overcoming-procrastination-over-decisions
-      note: If even small decisions are hard, practise on supper with a coin.
+      note: "Practise on small decisions."
 - id: lists
-  title: Long lists or short lists
-  intro: Should you write down everything, or only the next few things? He argued both sides, so the dates matter here.
+  title: Long or short lists
+  intro: In date order. He changed his mind.
   systems: [five-two, simple-scanning, fvp]
   posts:
     - post: 2016-01-30-types-of-list-vi-so-which-is-best
-      note: He compares five kinds of list and picks the very short "no list" kind.
+      note: "Five kinds compared. He picks “no list”."
     - post: 2016-02-12-what-is-a-no-list-system
-      note: What "no list" means, with an example of each kind side by side.
-    - post: 2016-02-06-why-no-list-systems-work
-      note: Why he thinks the mind works better with a very short list.
+      note: "“No list” means five tasks or fewer."
     - post: 2017-10-06-thoughts-on-the-long-list-accepting-that-it-wont-all-get-don
-      note: Back to the long list with a new outlook. It is there to sift tasks, and you don't have to finish it.
-    - post: 2017-10-10-top-10-advantages-of-the-long-list
-      note: The case for the long list in ten points.
+      note: "A long list filters tasks. You need not finish it."
     - post: 2018-09-08-top-10-things-to-remember-when-using-the-long-list
-      note: Practical advice for making one work.
+      note: "Ten rules for a long list."
     - post: 2020-08-02-which-is-the-best-system
-      note: After comparing them again during lockdown, he chooses the long list, and Final Version Perfected as the best way to run it.
+      note: "He picks the long list, run with FVP."
 - id: goals
-  title: Goals and direction
-  intro: Working out what you want, and noticing whether you are heading there.
+  title: Goals
   posts:
     - post: 2006-08-10-vague-goals
-      note: How to begin when you only know what you don't want.
+      note: "Start from what you don't want."
     - post: 2008-08-07-what-do-you-really-want-out-of-life
-      note: Finish the same sentence ten ways every day for a week.
+      note: "Write ten wants a day for a week."
     - post: 2007-05-07-how-to-get-where-you-want-to-be
-      note: Swap a dull list of goals for a picture you can feel.
+      note: "Describe your life in three to five years."
     - post: 2007-10-18-is-this-the-way-i-want-it
-      note: One question to ask about anything from a drawer to your whole life.
+      note: "Find what isn't how you want it. Fix one thing."
     - post: 2007-04-25-the-whats-better-list
-      note: End each day by listing what was better about it.
-    - post: 2011-06-06-staying-in-pull-mode
-      note: How to tell being drawn towards a vision from just drifting.
-    - post: 2016-03-17-paying-the-price
-      note: If you won't pay the price, you don't really want it.
+      note: "List what got better each day."
     - post: 2016-06-06-ridiculous-goals
-      note: Why an absurdly large goal can work better than a sensible one.
+      note: "Set a goal far beyond your ability."
 - id: routines
-  title: Routines and persistence
-  intro: Building habits, and doing what you said you would do.
+  title: Routines
   posts:
     - post: 2016-04-23-building-good-routines
-      note: You already know how to build routines, including the bad ones.
-    - post: 2016-06-29-the-same-old-routine
-      note: His own routine for writing a daily blog post, step by step.
+      note: "Habits come from repetition, good or bad."
     - post: 2016-07-01-how-to-set-up-routines
-      note: Three ways to set up a routine.
+      note: "Three ways to build one."
+    - post: 2016-06-29-the-same-old-routine
+      note: "His 14 steps for a daily blog post."
     - post: 2006-09-28-its-not-an-option
-      note: Pick one daily thing and give yourself no choice about it.
+      note: "Make one daily task compulsory."
     - post: 2007-04-12-keeping-going
-      note: Take your breaks in the middle of a task, not at the end.
+      note: "Take breaks mid-task."
     - post: 2021-04-03-an-exercise-for-building-willpower
-      note: Do one task, then two, then three, and see how far you get.
-    - post: 2021-05-22-dealing-with-addictive-distractions
-      note: Put the distraction on your list, so that it becomes a choice.
-- id: ideas
-  title: Ideas, reading and learning
-  intro: Techniques for thinking, for getting through books, and for remembering what you learn.
+      note: "Do one task, then two, then three."
+- id: learning
+  title: Ideas and learning
   posts:
     - post: 2014-03-29-how-to-have-wonderfully-creative-ideas
-      note: Write your top five ideas afresh each day, without looking back.
+      note: "Write five ideas a day without looking back."
     - post: 2007-02-07-the-10-minute-writing-practice
-      note: Write about a problem for ten minutes without stopping.
-    - post: 2008-08-21-thinking-up-new-ideas
-      note: What to do with time you have set aside for thinking.
+      note: "Write about a problem for ten minutes."
     - post: 2017-10-11-how-to-get-a-book-read-revised
-      note: A pile, a simple rule, and more books finished.
+      note: "Keep the current book on top of the pile."
     - post: 2016-04-02-how-to-read-a-book-once-twice
-      note: Use two bookmarks to read everything twice in one go.
+      note: "Read everything twice with two bookmarks."
     - post: 2007-04-20-maximise-your-learning-power
-      note: Write down what you think you know before you read.
+      note: "Write what you know before you read."
     - post: 2018-07-03-a-simple-vocabulary-memorization-method
-      note: A paper method for learning vocabulary, revised at growing intervals.
+      note: "Review vocabulary at growing intervals."

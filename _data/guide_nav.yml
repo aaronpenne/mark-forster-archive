@@ -1,10 +1,10 @@
 # Menu and home page cards for the pages added around the original blog. Add one entry per page.
 - title: Start here
   url: /start-here/
-  about: "New to Mark Forster? Who he was, his main ideas, and five posts to read first."
+  about: "Who Mark was, his main ideas, and systems to try."
 - title: Systems
   url: /systems/
   about: "Every system in brief: which one fits your situation, how they compare, and when each one appeared."
 - title: Topic trails
   url: /topics/
-  about: "Short reading lists from the blog on procrastination, resistance, projects, email and more."
+  about: "Posts by subject."
