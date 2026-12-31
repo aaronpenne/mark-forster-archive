@@ -35,8 +35,8 @@ layout: guide
 {%- assign forum = site.data.system_forum[s.id] %}
 {%- if forum %}
 <h2 id="forum">Mark’s forum posts</h2>
-<p>His words, from the original forum. Headings added.</p>
+<p>His words, from the forum. Headings added.</p>
 <div class="group quotes">{% for p in forum %}
-<details><summary>{{ p.heading | escape }}</summary><blockquote>{{ p.text | escape }}</blockquote><p class="from"><a href="http://markforster.squarespace.com/forum/post/{{ p.topic }}#post{{ p.post }}">Forum post, {{ p.date | date: "%-d %B %Y" }}</a></p></details>
+<details><summary>{{ p.heading | escape }}</summary><blockquote>{{ p.text | escape }}</blockquote><p class="from"><a href="{{ "/forum/post/" | append: p.topic | append: "/" | relative_url }}#post{{ p.post }}">Forum post, {{ p.date | date: "%-d %B %Y" }}</a></p></details>
 {% endfor %}</div>
 {%- endif %}
