@@ -40,7 +40,7 @@ Doing the last few strictly in order gave Mark a stronger sense of purpose, and 
 
 When a deferred task comes up on your calendar, check that you still want to do it. Then put it on the list like any other task ([2017](/2017/07/19/real-autofocus/#comments:~:text=First%20I%27d%20check%20that%20I%20still%20wanted)). Don’t start a list for tasks you can’t face. It would fill up with things you will never do, which is what this method is meant to prevent ([2017](/2017/07/19/real-autofocus/#comments:~:text=I%20suspect%20all%20you%27d%20succeed%20in%20doing)).
 
-Mark tried to keep the tasks to be cleared to about ten ([2017](/forum/post/2681292/#post2681312)). Deferring is for evening out busy and quiet days. If you use it to push a pile of work into the future, you are running up a debt of time. When that happens, only do or delete until you have caught up ([2017](/forum/post/2688318/#post2688746)).
+Mark tried to keep the tasks to be cleared to about ten ([2017](/forum/post/2681292/#post2681312)). Deferring is for evening out busy and quiet days. If you use it to push a pile of work into the future, you are running up a debt of time. When that happens, only do or delete until you have caught up ([2017](/forum/post/2688318/#post2688746)). You can set a limit, such as three deferred tasks for any one day, and spread the rest over later days ([2017](/2017/07/19/real-autofocus/#comments:~:text=I%20think%20the%20easiest%20way%20to%20handle%20this)). If you often have too many to clear, you are putting too much on the list. If it has got away from you, start a fresh one and let it grow slowly ([2017](/2017/07/19/real-autofocus/#comments:~:text=I%20think%20you%20have%20probably%20put%20too%20many)).
 
 ## If you miss a day
 
@@ -54,7 +54,8 @@ If you never work on Sundays, carry on on Monday as if Sunday hadn’t happened 
 ## The list
 
 - Thinking counts as a task. So do planning, research and discussion, and that is how large goals get on the list ([2017](/2017/07/19/real-autofocus/#comments:~:text=Every%20goal%20is%20made%20up%20of%20actions.), [2017](/2017/07/19/real-autofocus/#comments:~:text=The%20thing%20I%20wasn%27t%20expecting%20about%20this)).
-- Keep a separate list for each place you work ([2017](/2017/07/19/real-autofocus/#comments:~:text=I%20can%27t%20give%20individual%20advice%20on%20how)).
+- Keep a separate list for each place you work ([2017](/2017/07/19/real-autofocus/#comments:~:text=I%20can%27t%20give%20individual%20advice%20on%20how)). Or use one list, with home tasks written from the top of the page down and work tasks from the bottom up. On days off, ignore the work side ([2017](/2017/07/19/real-autofocus/#comments:~:text=If%20I%20were%20going%20to%20do%20one%20list%20for%20both)).
+- For a group of projects, keep a separate list of them and put its name, such as “Music Projects”, on the main list. Each time you reach it, choose one project to work on ([2017](/2017/07/19/real-autofocus/#comments:~:text=Keep%20a%20separate%20list%20of%20all%20your%20music%20projects)).
 - It works on paper or on screen. In Evernote, Mark would have used one note with a marker between days ([2017](/2017/07/19/real-autofocus/#comments:~:text=Being%20an%20Evernote%20man%20I%27ve%20never%20been)).
 
 ## How it turned out

@@ -12,13 +12,13 @@ You go round ten tasks at a time until nothing more stands out, then move on to 
 4. When nothing more stands out, count the next ten and do the same.
 5. At the end of the list, delete the old markers. Go back to the beginning and count ten open tasks ([2020](/2020/03/25/ten-tasks/), [2020](/2020/03/25/ten-tasks/#comments:~:text=You%20cross%20them%20out%20and%20re%2Denter%20them)).
 
-If nothing in a group stands out, move on to the next ([2020](/2020/03/25/ten-tasks/#comments:~:text=1%29%20Correct.%202%29%20Yes%2C%20that%27s%20one%20way)). If fewer than ten are left at the end, go round those as if they were ten. Don’t recount if you add more ([2020](/2020/03/25/ten-tasks/#comments:~:text=I%20just%20circulate%20round%20the%20bit%20at)).
+If nothing in a group stands out, move on to the next ([2020](/2020/03/25/ten-tasks/#comments:~:text=2%29%20Yes%2C%20that%27s%20one%20way%20of%20doing%20it)). If fewer than ten are left at the end, go round those as if they were ten. Don’t recount if you add more ([2020](/2020/03/25/ten-tasks/#comments:~:text=I%20just%20circulate%20round%20the%20bit%20at)).
 
 ## Tips
 
 - Start short. The first time through the list is slow, and it speeds up after that. A longer list you already have will also do ([2020](/2020/03/25/ten-tasks/#comments:~:text=The%20reason%20I%20put%20the%20bit)).
 - If something needs doing now, do it now ([2020](/2020/03/25/ten-tasks/#comments:~:text=Use%20the%20%22If%20it%20needs%20doing%20now%2C)).
-- Delete tasks that no longer matter when you come across them, or keep a “weed list” task ([2020](/2020/03/25/ten-tasks/#comments:~:text=1%29%20Correct.%202%29%20Yes%2C%20that%27s%20one%20way)).
+- Delete tasks that no longer matter when you come across them, or keep a “weed list” task ([2020](/2020/03/25/ten-tasks/#comments:~:text=2%29%20Yes%2C%20that%27s%20one%20way%20of%20doing%20it)).
 
 ## Why it works
 

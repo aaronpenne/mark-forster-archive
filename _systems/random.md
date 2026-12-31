@@ -19,7 +19,7 @@ If something needs doing now, do it ([2016](/2016/07/17/more-thoughts-on-the-ran
 
 Counting crossed-out lines and sliding both favour older tasks. The emptier a page gets, the more likely its last tasks are to be chosen, so nothing stays on the list for long. Without the slide, a task a week old would have no better chance than one you added five minutes ago ([2014](/2014/01/22/random-time-management/#comments:~:text=That%20will%20result%20in%20the%20odds%20being%20equal)). Mark tested this with the numbers 1 to 20. Without the slide it took him 80 throws to get them all. With it, 20 would have been enough ([2023](/forum/post/2794005/#post2794351)).
 
-The number of lines on the page is the right setting. With a smaller number you can get stuck on a page, and with a larger one you can skip a page ([2016](/2016/07/11/random-thoughts-on-the-random-method/)). Random numbers will surprise you, because they don’t behave the way people expect ([2014](/2014/01/22/random-time-management/)).
+The number of lines on the page is the right setting. With a smaller number you can get stuck on a page, and with a larger one you can skip a page ([2016](/2016/07/11/random-thoughts-on-the-random-method/)). Mark also tried counting only open tasks, always from the top of the list. That worked reasonably well with numbers from 1 to 10, but he preferred the slide ([2014](/2014/01/22/random-time-management/#comments:~:text=I%20found%201%2D10%20worked%20reasonably%20well)). Random numbers will surprise you, because they don’t behave the way people expect ([2014](/2014/01/22/random-time-management/)).
 
 ## Why it works
 
@@ -32,11 +32,11 @@ Mark said he didn’t fully know, but suggested some reasons ([2014](/forum/post
 
 ## What to put on the list
 
-Keep it to what you can work on in a day. In 2016 Mark found it worked best with 35 to 40 tasks ([2016](/2016/07/17/more-thoughts-on-the-random-method/)).
+Keep it to what you can work on in a day. In 2016 Mark found it worked best with 35 to 40 tasks ([2016](/2016/07/17/more-thoughts-on-the-random-method/)). It suits larger tasks than his other systems do. He wrote “Read blogs” instead of a line for each blog ([2014](/2014/01/22/random-time-management/#comments:~:text=I%20find%20this%20system%20works%20best%20with%20larger%20tasks)).
 
 You need to be ready to do whatever comes up. Leave off anything you would refuse, “like a horse refusing a fence”. If you aren’t sure about something, write a task to think about it ([2016](/2016/07/15/a-simple-amendment-to-the-random-method/#comments:~:text=Assessing%20or%20processing%20something%20IS%20a%20task)). Things with an exact time belong on your schedule ([2016](/2016/07/15/a-simple-amendment-to-the-random-method/#comments:~:text=I%20was%20thinking%20more%20of%20things%20like)).
 
-To find your limit, write the date at the top of each page and see how long it takes before every task on the page is done. Then keep off anything that can’t wait that long, or shorten the list ([2021](/forum/post/2784775/#post2784889)). Mark suggested that no task should wait more than about 48 hours ([2021](/forum/post/2783454/#post2783467)).
+To find your limit, write the date at the top of each page and see how long it takes before every task on the page is done. Then keep off anything that can’t wait that long, or shorten the list ([2021](/forum/post/2784775/#post2784889)). The two things to watch are the age of your oldest task and the number of tasks on the list ([2014](/2014/01/22/random-time-management/#comments:~:text=The%20easiest%20way%20to%20monitor%20how%20well)). Mark suggested that no task should wait more than about 48 hours ([2021](/forum/post/2783454/#post2783467)).
 
 It isn’t good for something you want to do regularly. It may come up two or three times in a day and then not at all for days ([2014](/forum/post/2451220/#post2452903)).
 
@@ -54,7 +54,7 @@ Two days after “dot and do” he decided the method is best left alone. Whatev
 
 ## How it turned out
 
-In January 2014 Mark wrote down 128 tasks on his first day. After three days only six of them were left, his tax return was done, and he had nothing he felt behind on ([2014](/forum/post/2268412/#post2275530)). By the end of that year he had stopped, because he had no control over when a task would come up ([2014](/forum/post/2451220/#post2452903)). In 2017 he called the method fragile. If you keep adding difficult things, “one day resistance will hit you like a sledgehammer” ([2017](/forum/post/2690952/#post2691767)).
+In January 2014 Mark wrote down 128 tasks on his first day. After three days only six of them were left, his tax return was done, and he had nothing he felt behind on ([2014](/forum/post/2268412/#post2275530)). By the end of that year he had stopped, because he had no control over when a task would come up ([2014](/forum/post/2451220/#post2452903)). In June 2015 he still called it one of his favourites ([2015](/2014/01/22/random-time-management/#comments:~:text=still%20one%20of%20my%20favourite%20systems)). In 2017 he called the method fragile. If you keep adding difficult things, “one day resistance will hit you like a sledgehammer” ([2017](/forum/post/2690952/#post2691767)).
 
 Its success depends on the length of the list. Nothing on it should need doing sooner than the longest time a task might wait. If you can clear the list in a couple of hours, it will probably work well. If some tasks wait two weeks, you will be in trouble ([2020](/2020/11/01/just-suppose/#comments:~:text=The%20key%20requirement%20for%20the%20Randomizer)).
 

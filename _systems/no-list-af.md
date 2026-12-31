@@ -16,7 +16,7 @@ This works like [Autofocus](/systems/af1/), except that a task can only go on th
 
 Writing a task down before you do it makes you think about what to do next, instead of drifting into it ([2016](/2016/03/29/no-list-and-autofocus/#comments:~:text=Andreas%20has%20given%20an%20excellent%20answer)).
 
-You can’t save up several new tasks at once. If a meeting leaves you with four things to do, use a recurring task called “Action from meetings”, and work from your notes ([2016](/2016/03/29/no-list-and-autofocus/#comments:~:text=If%20you%20%5C_were%5C_%20going%20to%20write%20them)).
+You can’t save up several new tasks at once. If a meeting leaves you with four things to do, use a recurring task called “Action from meetings”, and work from your notes ([2016](/2016/03/29/no-list-and-autofocus/#comments:~:text=going%20to%20write%20them%20down%20on%20a%20list)).
 
 ## How it turned out
 
