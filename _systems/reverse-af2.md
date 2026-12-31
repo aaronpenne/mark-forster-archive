@@ -21,6 +21,8 @@ Mark also tried staying on a page once he had done something there. That made it
 
 ## How it turned out
 
-He first used it in February 2020, with a long list, and entered it for his Lenten Challenge, in which readers kept to one system for the whole of Lent ([2020](/2020/02/11/reverse-af2/)). He then swapped it for using no system at all, which didn’t last long. In April he went back to it and thought he would have stayed the course if he had kept it ([2020](/2020/04/27/reverse-af2/)).
+Mark said it was the first system he ever invented, long before it had a name ([2014](/forum/post/2346490/#post2348137)). In 2014 he found it good for tasks of middling urgency and difficulty, and poor for very urgent or very hard ones ([2014](/forum/post/2346490/#post2347308)). In 2016 he described a version he called the Directional Open List. You look from the beginning until you find a task, then from the end, and keep alternating, with one task each time ([2016](/forum/post/2597395/#post2597549), [2016](/forum/post/2597395/#post2597669), [2016](/forum/post/2597395/#post2597984)).
+
+He published it in February 2020, using it with a long list, and entered it for his Lenten Challenge, in which readers kept to one system for the whole of Lent ([2020](/2020/02/11/reverse-af2/)). He then swapped it for using no system at all, which didn’t last long. In April he went back to it and thought he would have stayed the course if he had kept it ([2020](/2020/04/27/reverse-af2/)).
 
 In 2022 he said that it lowers your resistance to the tasks at the beginning of the list and does nothing for the rest ([2022](/2022/06/18/resistance-zero-amendmentrecommendation/#comments:~:text=That%27s%20a%20variation%20of%20AF2%20which%20I)).

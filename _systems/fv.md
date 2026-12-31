@@ -50,7 +50,7 @@ Always starting with the first task, working little and often, and leading up to
 
 If you keep doing something unplanned instead, add it to the list, dot it, and do it without guilt ([2012](/fv-forum/post/1755866/#post1758249)).
 
-Mark also described an alternative version. It takes the hardest task first and rewards you with easier ones ([2012](/fv-forum/post/1816093/#post1818673)). It is for people whose resistance to a few tasks drains energy from everything else ([2012](/fv-forum/post/1816093/#post1820327)).
+Mark also described an alternative version. It takes the hardest task first and rewards you with easier ones ([2012](/fv-forum/post/1816093/#post1818673)). It is for people whose resistance to a few tasks drains energy from everything else ([2012](/fv-forum/post/1816093/#post1820327)). In 2022 he said he had used it quite a few times to get himself unstuck. Easy tasks can be left undone, but once you have dealt with the worst ones, resistance to everything else collapses ([2022](/fv-forum/post/2789684/#post2789691)).
 
 ## Why it works
 
@@ -59,3 +59,7 @@ In [Autofocus](/systems/af1/) and [SuperFocus](/systems/superfocus/) easy tasks 
 ## How it turned out
 
 In 2012 Mark called it the best system he had ever used ([2017](/2017/04/24/systematic-next-hour/)). In 2018 he pointed out a weakness it shares with its successor. A task that seemed a good idea half an hour ago may not seem so good when you come to it ([2018](/2018/10/13/problem-3-resistance/#comments:~:text=one%20of%20the%20problems%20with%20pre%2Dselecting%20tasks)).
+
+The main complaint was that people came to resist the first task on the list ([2021](/forum/post/2783454/#post2783471)). As the easier ones get done, each new first task is harder than the last, until you reach one you can’t face. Among Mark’s remedies were to work on it for 15 seconds, to break it into smaller pieces, or to do, defer or delete it ([2022](/fv-forum/post/2787985/#post2787988)).
+
+He still called it an excellent system in 2015, but advised new readers to start with [the Final Version Perfected](/systems/fvp/). It is easier, builds up less resistance and deals better with urgent work ([2015](/fv-forum/post/2549358/#post2549412)).

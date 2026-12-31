@@ -27,13 +27,23 @@ Keep it to what you can work on in a day. In 2016 Mark found it worked best with
 
 You need to be ready to do whatever comes up. Leave off anything you would refuse, “like a horse refusing a fence”. If you aren’t sure about something, write a task to think about it ([2016](/2016/07/15/a-simple-amendment-to-the-random-method/#comments:~:text=Assessing%20or%20processing%20something%20IS%20a%20task)). Things with an exact time belong on your schedule ([2016](/2016/07/15/a-simple-amendment-to-the-random-method/#comments:~:text=I%20was%20thinking%20more%20of%20things%20like)).
 
+To find your limit, write the date at the top of each page and see how long it takes before every task on the page is done. Then keep off anything that can’t wait that long, or shorten the list ([2021](/forum/post/2784775/#post2784889)). Mark suggested that no task should wait more than about 48 hours ([2021](/forum/post/2783454/#post2783467)).
+
+It isn’t good for something you want to do regularly. It may come up two or three times in a day and then not at all for days ([2014](/forum/post/2451220/#post2452903)).
+
 ## Urgent tasks
 
-The number generator knows nothing about your priorities. Mark tried several ways to add them. One was “dot and do”. You put a small circle beside tasks that may become pressing. At any point you can dot a task and do it, and then count on from there ([2016](/2016/07/15/a-simple-amendment-to-the-random-method/)). Another was a list for the day, which made him feel under pressure and spoiled the best thing about the method ([2016](/2016/07/14/the-random-method-with-day-list/)).
+The number generator knows nothing about your priorities. Mark tried several ways to add them. One was “dot and do”. You put a small circle beside tasks that may become pressing. At any point you can dot a task and do it, and then count on from there ([2016](/2016/07/15/a-simple-amendment-to-the-random-method/)). Another was a list for the day. In 2014 he expected this to work extremely well ([2014](/forum/post/2451220/#post2453255)), but when he tried it he felt under pressure, and it spoiled the best thing about the method ([2016](/2016/07/14/the-random-method-with-day-list/)). On the forum he suggested three more:
 
-Two days after “dot and do” he decided the method is best left alone. Whatever you use to add priorities slows down everything else ([2016](/2016/07/17/more-thoughts-on-the-random-method/)).
+- **Three sections.** Head them Must Do (five or six tasks at most), Should Do (twenty at most) and Could Do. Throw a die, always counting open tasks from the top. The Must Do tasks get done very quickly and the rest more slowly ([2014](/forum/post/2295850/#post2296809)).
+- **On the way.** Between the task you have just done and the one the number gives you, you may do anything that stands out ([2015](/forum/post/2449893/#post2465297), [2015](/forum/post/2449893/#post2466366)).
+- **Taking turns.** Go through the list once as in [Autofocus](/systems/af1/), without having to do anything on a page, then once with random numbers. In May 2014 Mark said this worked extremely well and was fast enough for all but the most urgent tasks ([2014](/forum/post/2346490/#post2349623)).
+
+Two days after “dot and do” he decided the method is best left alone. Whatever you use to add priorities slows down everything else ([2016](/2016/07/17/more-thoughts-on-the-random-method/)). He said the same in 2022: the point is to be free of your feelings about what to do next, so there is no sense in feeding them back in ([2022](/forum/post/2788177/#post2788187)).
 
 ## How it turned out
+
+In January 2014 Mark wrote down 128 tasks on his first day. After three days only six of them were left, his tax return was done, and he had nothing he felt behind on ([2014](/forum/post/2268412/#post2275530)). By the end of that year he had stopped, because he had no control over when a task would come up ([2014](/forum/post/2451220/#post2452903)). In 2017 he called the method fragile. If you keep adding difficult things, “one day resistance will hit you like a sledgehammer” ([2017](/forum/post/2690952/#post2691767)).
 
 Its success depends on the length of the list. Nothing on it should need doing sooner than the longest time a task might wait. If you can clear the list in a couple of hours, it will probably work well. If some tasks wait two weeks, you will be in trouble ([2020](/2020/11/01/just-suppose/#comments:~:text=The%20key%20requirement%20for%20the%20Randomizer)).
 

@@ -23,9 +23,11 @@ Mark gave two versions.
 
 In the 2014 version, each task should feel clearly harder than the one before. If you choose tasks that feel about the same, you will stay in your comfort zone ([2014](/forum/post/2330216/#post2331543)).
 
+In April 2014 he also tried it with urgency: do the first task that is more urgent than the benchmark. After a day it was working very well, and he was adding to the list as he went ([2014](/forum/post/2326166/#post2326166)).
+
 ## Best with a fixed list
 
-Mark recommended the first version again in March 2014 for a list you don’t add to, such as the day’s tasks. If you run out of time, what is left undone will tend to be easy and trivial. Working from the easiest task up leaves the hard, important ones ([2014](http://markforster.squarespace.com/fv-forum/post/2131923#post2320336), [2014](http://markforster.squarespace.com/fv-forum/post/2131923#post2320453)).
+Mark recommended the first version again in March 2014 for a list you don’t add to, such as the day’s tasks. If you run out of time, what is left undone will tend to be easy and trivial. Working from the easiest task up leaves the hard, important ones ([2014](/fv-forum/post/2131923/#post2320336), [2014](/fv-forum/post/2131923/#post2320453)).
 
 ## Why it works
 

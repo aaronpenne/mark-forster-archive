@@ -15,13 +15,13 @@ Mark first said to look through the list from the end. Four days later he found 
 
 ## How to choose
 
-- No resistance means none whatsoever ([2022](/2022/06/14/resistance-how-to-make-the-most-of-it-the-resistance-zero-sy/)).
+- No resistance means none whatsoever ([2022](/2022/06/14/resistance-how-to-make-the-most-of-it-the-resistance-zero-sy/)). If you hesitate over a task, you are resisting it ([2022](/forum/post/2790640/#post2790813)).
 - Go fast and don’t stop to decide. Mark said “No Resistance” to himself once at the start, and not again until the next time through ([2022](/2022/06/18/resistance-zero-amendmentrecommendation/)).
 - Always go through the whole list. It is looking at the tasks that wears the resistance down. If you skip some, it goes up ([2022](/2022/06/14/resistance-how-to-make-the-most-of-it-the-resistance-zero-sy/)).
-- There is no set number. With 100 tasks, Mark chose about five to ten each time ([2022](/2022/06/14/resistance-how-to-make-the-most-of-it-the-resistance-zero-sy/#comments:~:text=There%27s%20no%20set%20figure.%20You%20select%20the)).
+- There is no set number. With 100 tasks, Mark chose about five to ten each time ([2022](/2022/06/14/resistance-how-to-make-the-most-of-it-the-resistance-zero-sy/#comments:~:text=There%27s%20no%20set%20figure.%20You%20select%20the)). With 67, he reckoned on a minute to look through them, about five dots, and 20 to 30 minutes’ work before the next look ([2022](/forum/post/2790087/#post2790101)).
 - The first task isn’t dotted automatically, as it is in [the Final Version Perfected](/systems/fvp/). That would mean doing a task you still resist ([2022](/2022/06/15/how-yesterdays-new-system-resistance-zero-compares-with-othe/#comments:~:text=The%20first%20task%20on%20the%20list%20in)).
 
-Tasks can be any size. Mark often wrote down a whole project and used it to produce smaller tasks ([2022](/2022/06/14/resistance-how-to-make-the-most-of-it-the-resistance-zero-sy/#comments:~:text=A%20task%20is%20whatever%20you%20want)).
+Tasks can be any size. Mark often wrote down a whole project and used it to produce smaller tasks ([2022](/2022/06/14/resistance-how-to-make-the-most-of-it-the-resistance-zero-sy/#comments:~:text=A%20task%20is%20whatever%20you%20want)). Take off anything you can’t do yet and set a reminder for it. Keep to one list, or at most one for work and one for leisure ([2022](/forum/post/2790640/#post2790813)).
 
 ## Urgent tasks and changes of plan
 

@@ -31,4 +31,6 @@ The first two are kinds of rotating list, in which you go round everything you w
 
 ## How it turned out
 
+Mark called this way of putting tasks on the list a turning point. For the first time he reached the end of the day looking for things to do, instead of facing a list he could never finish ([2016](/forum/post/2599963/#post2600606)).
+
 Mark found the first two fast, effective, flexible and thorough, and couldn’t decide between them ([2016](/2016/05/09/my-current-no-list-system/), [2016](/2016/05/10/a-variation-on-my-current-no-list-system/)). None of the no-list systems he had tried was entirely satisfactory, though, and by the end of June 2016 he preferred [No-List FVP](/systems/no-list-fvp/) ([2016](/2016/06/27/and-the-winner-is/)).

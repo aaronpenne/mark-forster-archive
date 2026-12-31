@@ -36,4 +36,17 @@ One list for both is easier here than in Autofocus. You have all day to save a t
 
 By 2011 Mark counted it among his less successful methods. A long list meant looking through many pages for each task. He would still have considered it if he had to juggle a lot of urgent work ([2011](/2011/01/25/review-of-the-systems-autofocus-2/)).
 
-He came back to the idea twice. [Anchored Autofocus 2](/systems/anchored-af2/) in 2017 dealt with the scanning, which had been the main criticism ([2017](/2017/06/25/anchored-autofocus2/#comments:~:text=The%20main%20criticism%20of%20AF2)). [Reverse AF2](/systems/reverse-af2/) came later.
+He came back to the idea several times. [Anchored Autofocus 2](/systems/anchored-af2/) in 2017 dealt with the scanning, which had been the main criticism ([2017](/2017/06/25/anchored-autofocus2/#comments:~:text=The%20main%20criticism%20of%20AF2)). [Reverse AF2](/systems/reverse-af2/) came in 2020.
+
+In November 2018 he tried a one-way lock. When you choose a task on an earlier page, you start from the end of that page each time until you move to a page earlier still. From the first page you go back to the end of the list. He said it worked very well ([2018](/forum/post/2725994/#post2726509), [2018](/forum/post/2725994/#post2726532)).
+
+In June 2021 he summed it up. It is brilliant for urgent work and for keeping things going once started. Starting anything near the beginning of the list takes a conscious effort. Keep the list well trimmed and take dismissing seriously ([2021](/forum/post/2783624/#post2783720)).
+
+## The 2022 version
+
+In October 2022 Mark wrote down what he wanted from a system with one long list, and found that only Autofocus 2 met every point ([2022](/forum/post/2791408/#post2791487), [2022](/forum/post/2791408/#post2791521)). He made two changes:
+
+- Nothing is dismissed.
+- If you reach the beginning of the list without choosing anything, turn round and look back towards the end.
+
+He had turned round only once, but knowing that he could made him more willing to look right back to the beginning ([2022](/forum/post/2791408/#post2791530)). He had 61 tasks on his list, felt no resistance to it, and found it the least boring system he had tried ([2022](/forum/post/2791408/#post2791521)).

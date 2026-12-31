@@ -2,7 +2,7 @@
 title: "No-Question FVP"
 system: nq-fvp
 ---
-This is [the Final Version Perfected](/systems/fvp/) without its question. You dot whatever stands out and work back through the dots. It is quick, takes little thought, and works through the whole list even while you keep adding to it. Mark published it in April 2017. In 2022 he said it was the system he kept coming back to ([2022](/2022/04/22/some-aspects-of-nq-fvp-part-1/)).
+This is [the Final Version Perfected](/systems/fvp/) without its question. You dot whatever stands out and work back through the dots. It is quick, takes little thought, and works through the whole list even while you keep adding to it. Mark first tried it in June 2015 ([2015](/fv-forum/post/2508019/#post2509454)), and published it in April 2017. In 2022 he said it was the system he kept coming back to ([2022](/2022/04/22/some-aspects-of-nq-fvp-part-1/)).
 
 ## Rules
 
@@ -12,7 +12,7 @@ This is [the Final Version Perfected](/systems/fvp/) without its question. You d
 4. Look through the tasks below the one you have just done, dotting whatever stands out. Go right to the end. Don’t compare them with the previous dotted task.
 5. When nothing stands out, go back to the previous dotted task and do it. Then repeat step 4 ([2017](/2017/04/29/no-question-fvp/)).
 
-The dotted first task still matters. It is what draws you back towards the oldest work on the list ([2022](/2022/05/02/some-aspects-of-nq-fvp-part-3/#comments:~:text=NQ%2DFVP%20works%20pretty%20well%20with%20a%20short)).
+The dotted first task still matters. It is what draws you back towards the oldest work on the list ([2022](/2022/05/02/some-aspects-of-nq-fvp-part-3/#comments:~:text=NQ%2DFVP%20works%20pretty%20well%20with%20a%20short)). Without the question you aren’t really putting tasks in order. It is closer to [Autofocus](/systems/af1/): you dot what feels ready ([2015](/fv-forum/post/2509559/#post2510786)).
 
 ## Keep it light
 
@@ -25,6 +25,10 @@ Mark’s own lists levelled off at about 80 or 90 tasks ([2022](/2022/04/23/some
 ## Working on a few things only
 
 Cross out the tasks you want to concentrate on and write them again at the end of the list. There you can dot them and do them as many times as you need. This gives you a short list inside the long one ([2022](/2022/05/02/some-aspects-of-nq-fvp-part-3/)). If you have only an hour or two of free time a day, [The Next Hour](/systems/next-hour/) may suit you better ([2022](/2022/05/02/some-aspects-of-nq-fvp-part-3/#comments:~:text=NQ%2DFVP%20works%20pretty%20well%20with%20a%20short)).
+
+## The two ends of the list
+
+Your current work collects at the end of the list, and ideas for later at the beginning. In April 2021 Mark began to think of them as an Active List and a Ready List. He had worried that he neglected the beginning, but now saw that as an advantage, and had two very productive days ([2021](/forum/post/2782266/#post2782645)). When current work is finished you are drawn back to the beginning, where you look over your ideas and move some of them forward ([2022](/forum/post/2790686/#post2790724)).
 
 ## Where it falls short
 
@@ -39,4 +43,6 @@ He had used them for only a few hours when he wrote about them.
 
 ## How it turned out
 
-On his first day with it, in 2017, he worked on 112 tasks, the fastest he had ever moved through a list ([2017](/2017/04/29/no-question-fvp/#comments:~:text=Just%20for%20the%20record)). After four days he had done 406, with 77 still open ([2017](/2017/04/29/no-question-fvp/#comments:~:text=Total%20of%20tasks%20on%20list%20at%20end%20of%20Day%204)). In September 2018 he was using a fast form of it, stopping at each task he was ready to do, and called it the nearest he had come to the perfect system ([2018](/2018/09/08/top-10-things-to-remember-when-using-the-long-list/#comments:~:text=I%27m%20still%20on%20the%20search)). In 2022 he kept a record of which systems he used, and this was the winner “by a long way” ([2022](/2022/02/21/stabilizing-your-systems/#comments:~:text=I%20never%20could%20get%20the%20Noguchi)).
+On his first day with it, in 2017, he worked on 112 tasks, the fastest he had ever moved through a list ([2017](/2017/04/29/no-question-fvp/#comments:~:text=Just%20for%20the%20record)). After four days he had done 406, with 77 still open ([2017](/2017/04/29/no-question-fvp/#comments:~:text=Total%20of%20tasks%20on%20list%20at%20end%20of%20Day%204)). In September 2018 he was using a fast form of it, stopping at each task he was ready to do, and called it the nearest he had come to the perfect system ([2018](/2018/09/08/top-10-things-to-remember-when-using-the-long-list/#comments:~:text=I%27m%20still%20on%20the%20search)). In 2022 he kept a record of which systems he used, and this was the winner “by a long way” ([2022](/2022/02/21/stabilizing-your-systems/#comments:~:text=I%20never%20could%20get%20the%20Noguchi)). That February he did 124 tasks in 24 hours, including two long walks ([2022](/forum/post/2788232/#post2788347)). He thought he kept coming back to it because it is so good at forming small habits ([2022](/forum/post/2788909/#post2788917)).
+
+Compared with [Simple Scanning](/systems/simple-scanning/), he found it faster and more focused, and Simple Scanning more thorough ([2018](/forum/post/2718908/#post2719717)).
