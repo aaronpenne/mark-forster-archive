@@ -21,6 +21,8 @@ from urllib.parse import urlparse
 
 from bs4 import BeautifulSoup, NavigableString
 
+import capture
+
 REPO = Path(__file__).resolve().parent.parent
 ROOT = "http://markforster.squarespace.com"
 OWN = re.compile(r"^(www\.)?markforster\.(net|squarespace\.com)$")
@@ -156,8 +158,25 @@ class Builder:
             return post["date"] >= SPAM_ERA or len(SPAM.findall(title + " " + post["text"])) > 2
         return False
 
+    def complete(self, url):
+        """True once every page of a topic is saved."""
+        pages = capture.last_page(gzip.decompress(
+            (self.raw / (hashlib.sha1(url.encode()).hexdigest() + ".gz")).read_bytes()))
+        return all(f"{url}?currentPage={n}" in self.saved for n in range(2, pages + 1))
+
+    def listed(self):
+        """Topics on the saved list pages that the archive should hold, by forum."""
+        found = defaultdict(set)
+        for page in self.saved:
+            if m := re.match(r"^/((?:fv-)?forum)/\?currentPage=", page):
+                raw = gzip.decompress((self.raw / (hashlib.sha1(page.encode()).hexdigest() + ".gz")).read_bytes())
+                found[m[1]] |= {u for u, started, replies in capture.rows(raw)
+                                if started < capture.SPAM_ERA or replies}
+        return found
+
     def build(self):
-        self.topics = {u for u in self.saved if re.match(r"^/(fv-)?forum/post/\d+$", u)}
+        self.topics = {u for u in self.saved if re.match(r"^/(fv-)?forum/post/\d+$", u) and self.complete(u)}
+        self.wanted = self.listed()
         out = REPO / "_topics"
         shutil.rmtree(out, ignore_errors=True)
         out.mkdir()
@@ -193,11 +212,15 @@ class Builder:
     def lists(self, forum, topics):
         """One page of topics per year, newest first, with the latest year in front."""
         where = REPO / forum
+        waiting = len(self.wanted[forum] - self.topics)
+        note = (f"<p><i>Archive note: this forum is still being restored. "
+                f"About {waiting:,} more topics are being added. "
+                f'Until then they are on the <a href="{ROOT}/{forum}/">original site</a>.</i></p>\n') if waiting else ""
         shutil.rmtree(where, ignore_errors=True)
         years = defaultdict(list)
         for t in topics:
             years[t[0].year].append(t)
-        order = sorted(years, reverse=True)
+        order = sorted(years, reverse=True) or [""]
         for i, year in enumerate(order):
             nav = " | ".join(
                 f"<b>{y}</b>" if y == year else f'<a href="{self.base}/{forum}/{"" if j == 0 else f"{y}/"}">{y}</a>'
@@ -209,9 +232,9 @@ class Builder:
             target = where / ("index.html" if i == 0 else f"{year}/index.html")
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(
-                f'---\nlayout: default\ntitle: "{FORUMS[forum]}, topics from {year}"\nforum: {forum}\n---\n{{% raw %}}'
-                f'<h1>{FORUMS[forum]}</h1>\n<p>{len(topics):,} topics, by the year they started.</p>\n'
-                f'<p class="post-nav">{nav}</p>\n<table class="topics">\n<thead><tr><th>Topic</th><th>Replies</th>'
+                f'---\nlayout: default\ntitle: "{FORUMS[forum]}{f", topics from {year}" if year else ""}"\nforum: {forum}\n---\n{{% raw %}}'
+                f'<h1>{FORUMS[forum]}</h1>\n<p>{len(topics):,} topics, by the year they started.</p>\n{note}'
+                f'<p class="post-nav">{nav if topics else ""}</p>\n<table class="topics">\n<thead><tr><th>Topic</th><th>Replies</th>'
                 f"<th>Last post</th></tr></thead>\n<tbody>\n{table}\n</tbody>\n</table>{{% endraw %}}\n", encoding="utf-8")
 
 
