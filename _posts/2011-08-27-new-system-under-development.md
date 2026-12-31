@@ -191,7 +191,7 @@ No, I don't. But there's a difference between having a notebook with different s
 
 +JMJ+  
   
-<<Tasks and projects can be put into the system at any level.>>  
+<\<Tasks and projects can be put into the system at any level.>>  
   
 Now THIS got me excited. Are you saying that projects can be rudimentally planned, or at least the component tasks of projects can be entered into the "final system," and the system will tell the user which task to do next?
 
@@ -206,7 +206,7 @@ nuntym:
   
 I'm not quite sure what you're getting excited about here. That's been possible with all my systems.  
   
-See <http://www.markforster.net/forum/post/639259#post639277> as one example among many.  
+See <http://markforster.squarespace.com/forum/post/639259#post639277> as one example among many.  
   
 As you should know by now, I am against over-planning projects (I'm against under-planning projects too but that never seems to be a subject of discussion on this forum!).  
   
@@ -247,7 +247,7 @@ The micromanaging around contexts in GDT drove me crazy, but there are times whe
 **Author:** Scott Hutchins
 **Date:** 2011-08-29
 
-<<Scott: When I'm taking notes for anything, I put a circle in the margin for any open items.  
+<\<Scott: When I'm taking notes for anything, I put a circle in the margin for any open items.  
   
 >>  
   
@@ -363,7 +363,7 @@ This is, incidentally, how I do my projects and context-bound tasks also. Almost
   
 I love my system right now, it is really flexible yet portable. Combine that with my calendar and notes at the back of the notebook, and I have the best time management system for my own use so far.  
   
-<http://www.markforster.net/forum/post/1581007>  
+<http://markforster.squarespace.com/forum/post/1581007>  
   
 Godspeed.
 
@@ -461,7 +461,7 @@ Chris
 
 Chris L,  
   
-<<Having to manage an idea through capture, revisiting, thinking about, leaving for now, revisiting, thinking about, leaving for now ... dismissing, reviewing involves too many touch points for my liking.>>  
+<\<Having to manage an idea through capture, revisiting, thinking about, leaving for now, revisiting, thinking about, leaving for now ... dismissing, reviewing involves too many touch points for my liking.>>  
   
 My trajectory has been just the opposite: I went from scoffing at lists to making simple daily/weekly/monthly to-do lists much like the girl in the video, to diving into GTD out of what seemed like necessity ... I went through that "handle everything only once" phase too, and at one point I was convinced that GTD's multi-stage processing was \*THE\* problem, only to find that forcing myself to sort/define each item in a single gulp was an even bigger disaster.  
   
@@ -521,11 +521,11 @@ That has happened to me more than a few times actually, but I see that as an \_a
   
 -----  
   
-@Bernie: <<In any case, we are going to need two schools of thought here: incremental processing vs. pre-filtering. May each of us discover our better fit, as quickly as possible! >>  
+@Bernie: <\<In any case, we are going to need two schools of thought here: incremental processing vs. pre-filtering. May each of us discover our better fit, as quickly as possible! >>  
   
 Filtering/pre-filtering for AF systems as described by Mike and as I explained it here,  
   
-<http://www.markforster.net/forum/post/1262814#item1265787>  
+<http://markforster.squarespace.com/forum/post/1262814#item1265787>  
   
 incorporates both incremental processing AND pre-filtering. It uses the observation that if you are using a paper system, then whatever you dismiss normally isn't deleted but can always be read at a later time (unless you blot it out). Here are the steps:  
   
@@ -553,7 +553,7 @@ How long do you keep dismissed items?
 
 +JMJ+  
   
-@Alan: <<How long do you keep dismissed items? >>  
+@Alan: <\<How long do you keep dismissed items? >>  
   
 Me? Usually for a month; I found that there is no practical use to let them linger for longer than that.  
   

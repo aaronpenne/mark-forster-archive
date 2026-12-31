@@ -44,7 +44,7 @@ I’m not suggesting that you should consciously think about this while doing Fa
 - Adding further dots after the task you have just done.
 
 **Update** on Saturday, January 6, 2018 at 23:07 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments
@@ -82,7 +82,7 @@ Can you un-dot a task - i.e. Defer it?
 
 Mr. Backlog:  
   
-<<Can I check what happens after 7.2? >>  
+<\<Can I check what happens after 7.2? >>  
   
 7.2 is a special case rule because rule 6 can't apply when you have reached the end of the list. The reason is that here are no further tasks you can dot.   
   
@@ -203,7 +203,7 @@ OK that makes sense. I interpreted the rules as meaning that when you make a who
 Should instruction line 4 read:-  
 At any stage you can either work on ANY task you have just dotted or carry on down the list dotting further tasks.  
   
-<<If it's taking you a week to work through the list, then you're doing it wrong>>  
+<\<If it's taking you a week to work through the list, then you're doing it wrong>>  
   
 I think this is a work in progress issue. If no new tasks came in, it might take me 2-3 weeks to clear all the ones left. I wonder if that is typical for a lot of people? I don't expect there are many who have a 1-2 day work in progress/turnaround in all their work?  
   
@@ -345,7 +345,7 @@ Or have I lost the plot?
 **Author:** MrBacklog
 **Date:** 2018-01-07
 
-<<You can't manage tasks from an email in-box. The reason is simple. You can't see exactly what the task is from looking at the email headings>>  
+<\<You can't manage tasks from an email in-box. The reason is simple. You can't see exactly what the task is from looking at the email headings>>  
   
 I beg to differ:-  
 I don't even need to know what the task is. Having reached a zero procrastination mindset, I simply read the email, do as much as possible on it and move on to the next one. It has great speed benefits!
@@ -494,7 +494,7 @@ I find the subject line and sender are usually enough to remind me of what the e
 **Author:** MrBacklog
 **Date:** 2018-01-08
 
-<<You are dotting too many tasks. The people who liked the original FV had short chains. It's a comparison method>>.  
+<\<You are dotting too many tasks. The people who liked the original FV had short chains. It's a comparison method>>.  
   
 Yes I agree, I think it is best just to dot a few, deal with them and then move on to the next lot for review.  
 Actually what really happens in the end is that I allocate about 2-3 hours each day for email and I just blast through the oldest ones and then the newest ones. I can't get them all done, but that process keeps them all moving.  

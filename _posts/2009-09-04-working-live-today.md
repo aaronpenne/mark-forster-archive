@@ -52,7 +52,7 @@ THE LIST
 There is a brilliant file by Andreas Hofmann which gives an animated version of this demonstration. This is an absolute must for quick understanding of the system. Many thanks, Andreas, this was a huge undertaking.
 
 **Update** on Monday, September 7, 2009 at 12:35 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments
@@ -161,7 +161,7 @@ Catus Lee:
   
 Are you working in AF or AF2?   
   
-The fourth (unpublished) version. See <http://www.markforster.net/autofocus-index/>
+The fourth (unpublished) version. See <http://markforster.squarespace.com/autofocus-index/>
 
 ---
 
@@ -523,7 +523,7 @@ Mike, I'm worried that he's not eating though. Maybe today is a fasting day?
 
 Frank:  
   
-<<In Mark's comment at 10.53, he states he did not find anything to work on above-the-line...and he didn't dismiss the above-the-line tasks.>>  
+<\<In Mark's comment at 10.53, he states he did not find anything to work on above-the-line...and he didn't dismiss the above-the-line tasks.>>  
   
 Yes, but he did action several tasks above the line before that pass. So it could still be like a AF1 page. No action on first pass -> dismiss, no action on later pass -> leave backlog.   
   

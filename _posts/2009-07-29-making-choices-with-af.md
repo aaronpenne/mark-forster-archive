@@ -211,7 +211,7 @@ Give the first acceptable option a score. Go down the list giving each item a sc
 
 That is known as Colley's rule. See:  
   
-<http://www.markforster.net/blog/2007/2/5/the-resistance-principle-and-colleys-rule.html>
+[http://www.markforster.net/blog/2007/2/5/the-resistance-principle-and-colleys-rule.html]({{ site.baseurl }}/2007/02/05/the-resistance-principle-and-colleys-rule/)
 
 ---
 
@@ -227,11 +227,11 @@ I knew there was a reason to slow down when reading these archives. That post pr
 
 I remember this menu hack. I used it last week in fact.  
   
-<<Always come up with three choices.>> Good advice.  
+<\<Always come up with three choices.>> Good advice.  
   
-<<Always come up with three answers, so you're always wrong more often than you're right. It helps you be humble.>> That reasoning is cute, but flawed. It assumes most answers are wrong, when usual/y they are varying degrees of right.   
+<\<Always come up with three answers, so you're always wrong more often than you're right. It helps you be humble.>> That reasoning is cute, but flawed. It assumes most answers are wrong, when usual/y they are varying degrees of right.   
   
-<<Half the time, the first option will be average or above, so the final choice will be even better. The only time you end up with a less-than-average choice is if you get a run of bad choices at the very beginning.>> Right on!  
+<\<Half the time, the first option will be average or above, so the final choice will be even better. The only time you end up with a less-than-average choice is if you get a run of bad choices at the very beginning.>> Right on!  
   
 Now if you want truly excellent choices, I have a book on that. Partly it says:  
 1. Come up with lots of ideas without judging any.   

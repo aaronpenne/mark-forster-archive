@@ -94,9 +94,9 @@ I'm interested, however, in hearing other people's thoughts on how to "delay gra
 
 WebWiz:  
   
-<<But I've heard of a technique that might be more effective. Instead of just getting the file out, commit to working on it for just 10 minutes. Set a timer and tell yourself you can stop when it goes off>>  
+<\<But I've heard of a technique that might be more effective. Instead of just getting the file out, commit to working on it for just 10 minutes. Set a timer and tell yourself you can stop when it goes off>>  
   
-See my article "My Favourite Time Management Tool" at <http://www.markforster.net/blog/2006/9/17/my-favourite-time-management-tool.html>  
+See my article "My Favourite Time Management Tool" at [http://www.markforster.net/blog/2006/9/17/my-favourite-time-management-tool.html]({{ site.baseurl }}/2006/09/17/my-favourite-time-management-tool/)  
   
 My book "Get Everything Done and Still Have Time to Play" describes how to use the technique to maximum effect.
 

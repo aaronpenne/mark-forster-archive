@@ -208,7 +208,7 @@ Alex
   
 Narrower line rule = smaller penmanship = more letters & words written in a given space = easier to make columns. I dunno, it seems my penmanship automatically fits to whatever rule it finds itself in.  
   
-<<The notebook is a Moleskine. Don't you have them wherever "here" is? >>  
+<\<The notebook is a Moleskine. Don't you have them wherever "here" is? >>  
   
 Too expensive. And I have tried Moleskine imitations but they fall apart. Aside from those, It's hard to find other narrow-ruled notebooks.  
   

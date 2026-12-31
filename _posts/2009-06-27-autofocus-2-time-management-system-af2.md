@@ -282,7 +282,7 @@ You are absolutely right. But if you are just going to do your tasks in strict F
 **Author:** Martyn
 **Date:** 2009-06-27
 
-Mark Foster said: <<The aim of building the list up gradually is to make sure that everything on it is actually relevant and viable. >>  
+Mark Foster said: <\<The aim of building the list up gradually is to make sure that everything on it is actually relevant and viable. >>  
   
 This seems to be another difference from AF1, where you very specifically state that items added to the list should not be filtered. Are we supposed to filter new tasks before adding them to the list in AF2?
 

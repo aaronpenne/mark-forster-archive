@@ -137,7 +137,7 @@ Ah well, that's the point of pedantry isn't it? Make people think you are implyi
 **Date:** 2022-04-26
 
 Try this link:  
-<http://markforster.squarespace.com/blog/2021/11/16/the-final-version-perfected-fvp-instructions-reposted.html>
+[http://markforster.squarespace.com/blog/2021/11/16/the-final-version-perfected-fvp-instructions-reposted.html]({{ site.baseurl }}/2021/11/16/the-final-version-perfected-fvp-instructions-reposted/)
 
 ---
 

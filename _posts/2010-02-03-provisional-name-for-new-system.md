@@ -135,7 +135,7 @@ Task Tetris.
 **Author:** Andreas Hofmann
 **Date:** 2010-02-03
 
-<<My favourite is "Forward Focus", because it puts the backlog into the future. >>  
+<\<My favourite is "Forward Focus", because it puts the backlog into the future. >>  
   
 BttF - Back(log) to the Future! ;-)
 

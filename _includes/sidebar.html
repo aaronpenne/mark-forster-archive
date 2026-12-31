@@ -1,0 +1,19 @@
+<aside>
+  <section>
+    <h2>About This Archive</h2>
+    <p>Mark Forster wrote about time management here from 2006 to 2024. This is an unofficial copy of his <a href="{{ site.original_site }}/">original site</a>, kept so that his work is not lost.</p>
+  </section>
+  <section>
+    <h2>Mark’s Books</h2>
+    <p><a href="https://www.amazon.com/stores/Mark-Forster/author/B004LUA708">Find Mark’s books on Amazon</a></p>
+  </section>
+  <section>
+    <h2>Posts by Year</h2>
+    {%- assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+    <ul class="years">
+      {%- for y in years %}
+      <li><a href="{{ '/archive/' | relative_url }}#y{{ y.name }}">{{ y.name }}</a> ({{ y.items | size }})</li>
+      {%- endfor %}
+    </ul>
+  </section>
+</aside>

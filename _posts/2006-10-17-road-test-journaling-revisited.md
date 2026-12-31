@@ -46,7 +46,7 @@ For those readers who live in the USA or Canada, the international paper size A4
 3. procrastination has vanished
 
 **Update** on Thursday, March 27, 2008 at 6:51 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

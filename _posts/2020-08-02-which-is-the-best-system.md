@@ -211,7 +211,7 @@ Mark -
   
 Great to hear. I've always liked FVP. I used it for over a year at one point.  
   
-Do you use the "Fast FVP" rule? <http://markforster.squarespace.com/blog/2018/1/6/change-to-fast-fvp.html>
+Do you use the "Fast FVP" rule? [http://markforster.squarespace.com/blog/2018/1/6/change-to-fast-fvp.html]({{ site.baseurl }}/2018/01/06/change-to-fast-fvp/)
 
 ---
 

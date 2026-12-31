@@ -100,6 +100,6 @@ Spike:
   
 The rules referenced on the home page and in the top menu are the correct ones to use:  
   
-<http://www.markforster.net/blog/2011/2/10/rules-for-superfocus.html>
+[http://www.markforster.net/blog/2011/2/10/rules-for-superfocus.html]({{ site.baseurl }}/2011/02/10/rules-for-superfocus/)
 
 ---

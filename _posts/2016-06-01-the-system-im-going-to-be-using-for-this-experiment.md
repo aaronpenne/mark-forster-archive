@@ -212,7 +212,7 @@ I don't claim to have thought this through, though.
 **Date:** 2016-06-02
 
 Mark wrote:  
-<<What happens to "all the ideas and obligations and things pressing on me"?  
+<\<What happens to "all the ideas and obligations and things pressing on me"?  
   
 Well, I don't have them. I'm up-to-date with nearly everything. Everything special I need to remember is in my calendar. If I want to think about ideas, I will put "Think about x" (or sometimes just "Think") on my no-list.>>  
   

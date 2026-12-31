@@ -66,7 +66,7 @@ I will have to figure out how to incorporate this concept and make it my own; I 
 
 Bryan E - I'm in a similar boat. I'm currently focused a few projects, and generally don't carry a huge number of tasks. However then I read this comment:   
   
-<<Also using cards with one task on each could work. Just shuffle the card. Do task on the top card, move it to the bottom, do second card...occasionally shuffle again.  
+<\<Also using cards with one task on each could work. Just shuffle the card. Do task on the top card, move it to the bottom, do second card...occasionally shuffle again.  
 January 21, 2014 at 20:02 | Unregistered CommenterDaneb>>  
   
 And thought: Damn, I've got the perfect tool (arrived a couple of days ago) for this: <http://frictionless.bigcartel.com/category/index-cards>  
@@ -200,7 +200,7 @@ Sounds interesting. I'm not understanding why the crossed out items must be coun
 **Author:** Austin
 **Date:** 2014-01-25
 
-<<Sounds interesting. I'm not understanding why the crossed out items must be counted as well. Can someone explain it to me?>>  
+<\<Sounds interesting. I'm not understanding why the crossed out items must be counted as well. Can someone explain it to me?>>  
   
 Because otherwise all tasks have an equal probability. Counting the crossed-out tasks biases the system toward the tasks at the beginning of the list.
 
@@ -304,7 +304,7 @@ This is important because with equal odds for each task, it can take an unbeliev
 **Date:** 2014-01-26
 
 Seraphim:  
-<The completed tasks remain on the list. If the randomizer hits one of them, you "slide" to the next unfinished item. This increases the probability of landing on the unfinished task that immediately follows one or more completed tasks. This leads to the items remaining on older pages having a high chance of being selected.>  
+\<The completed tasks remain on the list. If the randomizer hits one of them, you "slide" to the next unfinished item. This increases the probability of landing on the unfinished task that immediately follows one or more completed tasks. This leads to the items remaining on older pages having a high chance of being selected.>  
   
 This made sense to me a bit. The slide ensures that ‘landing on a crossed off item slides you to the next active task’. Makes sense in terms of proximity. But if I’m moving FORWARD in the notebook to the next active task, doesnt that mean that items remaining on NEWER pages have a high chance of being selected?  
   
@@ -312,7 +312,7 @@ I would think the only way to ensure older tasks are biased is to slide backward
   
 Mark:  
   
-<At the moment my first active page has 9 active tasks on it. There are 32 numbers (lines) on the page, all of which will result in one of the 9 tasks being selected..  
+\<At the moment my first active page has 9 active tasks on it. There are 32 numbers (lines) on the page, all of which will result in one of the 9 tasks being selected..  
   
 My last active page has 23 active tasks on it and 29 numbers (lines). So you can see that there is considerably less chance of any specific task on the page being selected.>  
   
@@ -332,7 +332,7 @@ The only time slides create a bias is when there are more inactive tasks than op
   
 Regardless, of the 67% of active tasks, still theres more weight on the second page (newer page) with open tasks.  
   
-<If only the active lines were included in the count, then on the first page there would be 9 numbers relating to 9 tasks, and on the last page 23 numbers relating to 23 tasks. So there would be exactly the same odds for every task on all the pages.>  
+\<If only the active lines were included in the count, then on the first page there would be 9 numbers relating to 9 tasks, and on the last page 23 numbers relating to 23 tasks. So there would be exactly the same odds for every task on all the pages.>  
   
 But your chances of selecting any 9 tasks out of the 9 options on the first page is:  
 1/9\*100= 11%  

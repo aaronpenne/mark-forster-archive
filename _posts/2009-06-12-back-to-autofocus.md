@@ -64,7 +64,7 @@ Well answered!
   
 I think I wrote an article about situations like that. Yes, here it is...  
   
-<http://www.markforster.net/blog/2006/8/14/listen-to-your-heart.html>
+[http://www.markforster.net/blog/2006/8/14/listen-to-your-heart.html]({{ site.baseurl }}/2006/08/14/listen-to-your-heart/)
 
 ---
 
@@ -111,7 +111,7 @@ I continue to find Autofocus works really well. I've never sustained any system 
 
 Tenakha:  
   
-You don't need to buy a book to use the Autofocus system - indeed there is no book about it. All the instructions are on this website at <http://www.markforster.net/autofocus-system/>
+You don't need to buy a book to use the Autofocus system - indeed there is no book about it. All the instructions are on this website at <http://markforster.squarespace.com/autofocus-system/>
 
 ---
 

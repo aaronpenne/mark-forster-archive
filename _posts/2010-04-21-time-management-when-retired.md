@@ -256,7 +256,7 @@ Obviously, I'm curious about your new approach, Mark.
   
 It's interesting that you've categorized your post as "Resistance Principle" which makes me wonder if you've now got a workable system based on Colleys Rule?  
   
-<http://www.markforster.net/blog/2007/2/5/the-resistance-principle-and-colleys-rule.html>
+[http://www.markforster.net/blog/2007/2/5/the-resistance-principle-and-colleys-rule.html]({{ site.baseurl }}/2007/02/05/the-resistance-principle-and-colleys-rule/)
 
 ---
 

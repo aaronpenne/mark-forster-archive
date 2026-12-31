@@ -43,7 +43,7 @@ This "first task", of course follows one's standard routine, which in your case,
   
  ... gets me sitting in front of my computer after breakfast, with schedule checked, email checked, voicemail checked, Facebook checked, stock market valuation checked, desk tidy, I don't need a to-do list to get that far  
   
-as described at <http://markforster.squarespace.com/blog/2016/1/28/types-of-lists-iv-no-list-lists.html#comments> ?
+as described at [http://markforster.squarespace.com/blog/2016/1/28/types-of-lists-iv-no-list-lists.html#comments]({{ site.baseurl }}/2016/01/28/types-of-lists-iv-no-list-lists/) ?
 
 ---
 

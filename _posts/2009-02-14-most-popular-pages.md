@@ -10,16 +10,16 @@ These are the most popular pages on this website over the last week (number of h
 
 |  |  |  |
 | --- | --- | --- |
-| 26,610 |  | [Autofocus System](../../autofocus-system/) |
-| 11,964 |  | [Discussion Forum](../../forum/) |
-| 5,005 |  | [Home](../../) |
-| 2,446 |  | [Blog](../../blog/) |
-| 1,861 |  | [Blog - 100 Productivity Blogs](../../blog/2009/2/5/100-blogs-that-will-make-you-more-productive.html) |
-| 1,358 |  | [Discussion - This is a to-do list](../../forum/post/660002?lastPage=true) |
-| 1,307 |  | [Do It Tomorrow Review](../../do-it-tomorrow/) |
-| 1,119 |  | [Discussion - Making money out of AF?](../../forum/post/658027?lastPage=true&SSScrollPosition=0) |
-| 1,067 |  | [Discussion - Moving through the pages](../../forum/post/652153) |
-| 974 |  | [Discussion - Autofocus Flowchart](../../forum/post/655981?lastPage=true) |
+| 26,610 |  | [Autofocus System](http://markforster.squarespace.com/autofocus-system/) |
+| 11,964 |  | [Discussion Forum](http://markforster.squarespace.com/forum/) |
+| 5,005 |  | [Home](http://markforster.squarespace.com/) |
+| 2,446 |  | [Blog](http://markforster.squarespace.com/blog/) |
+| 1,861 |  | [Blog - 100 Productivity Blogs]({{ site.baseurl }}/2009/02/05/100-blogs-that-will-make-you-more-productive/) |
+| 1,358 |  | [Discussion - This is a to-do list](http://markforster.squarespace.com/forum/post/660002?lastPage=true) |
+| 1,307 |  | [Do It Tomorrow Review](http://markforster.squarespace.com/do-it-tomorrow/) |
+| 1,119 |  | [Discussion - Making money out of AF?](http://markforster.squarespace.com/forum/post/658027?lastPage=true&SSScrollPosition=0) |
+| 1,067 |  | [Discussion - Moving through the pages](http://markforster.squarespace.com/forum/post/652153) |
+| 974 |  | [Discussion - Autofocus Flowchart](http://markforster.squarespace.com/forum/post/655981?lastPage=true) |
 
 
 ## Comments

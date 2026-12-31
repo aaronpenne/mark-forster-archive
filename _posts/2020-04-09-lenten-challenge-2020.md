@@ -224,7 +224,7 @@ Sorry for the above comment. Its not exactly Simple Scanning.
   
 Am using "Real Autofocus?" from the link below :  
   
-<http://markforster.squarespace.com/blog/2017/7/19/real-autofocus.html>
+[http://markforster.squarespace.com/blog/2017/7/19/real-autofocus.html]({{ site.baseurl }}/2017/07/19/real-autofocus/)
 
 ---
 
@@ -250,7 +250,7 @@ Ian wrote:
   
 I like that idea. It reminds me of Mark's "most important" article, where he just pauses to monitor how good he is feeling several times per day. The common element is the idea of just observing what is happening, rather than trying to prescribe or change what is happening. The observation by itself can trigger the improvement without any conscious effort. I've been using the same idea with measuring my weight, and with seeing how many miles I walk in a week.   
   
-<http://markforster.squarespace.com/blog/2017/7/25/the-most-important-thing-ive-ever-written.html>
+[http://markforster.squarespace.com/blog/2017/7/25/the-most-important-thing-ive-ever-written.html]({{ site.baseurl }}/2017/07/25/the-most-important-thing-ive-ever-written/)
 
 ---
 
@@ -299,7 +299,7 @@ I'm going for Real Autofocus
 **Date:** 2020-02-10
 
 Hi Mark, Am changing from "Simple Scanning" to "Real Autofocus?" from this article :  
-<http://markforster.squarespace.com/blog/2017/7/19/real-autofocus.html>  
+[http://markforster.squarespace.com/blog/2017/7/19/real-autofocus.html]({{ site.baseurl }}/2017/07/19/real-autofocus/)  
   
 Can you update in the main blog post ?
 
@@ -519,7 +519,7 @@ vegheadjones:
   
 The main difference is that tasks remain on the "Old List" until they are completed, instead of being moved to the New List once some work has been done on them.   
   
-I'm also using the Procrastination Buster <http://markforster.squarespace.com/blog/2007/8/1/procrastination-buster.html> to process tasks in the Old List - which is proving remarkably effective.
+I'm also using the Procrastination Buster [http://markforster.squarespace.com/blog/2007/8/1/procrastination-buster.html]({{ site.baseurl }}/2007/08/01/procrastination-buster/) to process tasks in the Old List - which is proving remarkably effective.
 
 ---
 

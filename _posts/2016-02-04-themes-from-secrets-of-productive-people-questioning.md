@@ -100,7 +100,7 @@ The "Progressive Revision" method (as you call it) is used where the list needs 
   
 I think the article you were looking for is this one:  
   
-<http://markforster.squarespace.com/blog/2008/8/4/expand-your-ideas-the-easy-way.html>
+[http://markforster.squarespace.com/blog/2008/8/4/expand-your-ideas-the-easy-way.html]({{ site.baseurl }}/2008/08/04/expand-your-ideas-the-easy-way/)
 
 ---
 

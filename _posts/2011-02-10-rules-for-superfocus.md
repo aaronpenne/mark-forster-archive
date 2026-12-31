@@ -121,7 +121,7 @@ f. When there are no dismissed tasks still subject to review on any previous pag
 
 If anyone would like a printer-friendly version, this link will work:  
   
-<http://www.markforster.net/blog/2011/2/10/rules-for-superfocus.html?printerFriendly=true>  
+[http://www.markforster.net/blog/2011/2/10/rules-for-superfocus.html?printerFriendly=true]({{ site.baseurl }}/2011/02/10/rules-for-superfocus/)  
   
 [Thanks, Brian. I have now added a printer-friendly link at the bottom of ALL blog postings - MF]
 
@@ -173,7 +173,7 @@ Mark:
   
 My recommendation is to have a separate list for each location. This obviously may need to be adapted to people's individual circumstances.  
   
-There's an interesting post by Seraphim about how he overcomes this problem at <http://www.markforster.net/forum/post/1398586#post1400268>
+There's an interesting post by Seraphim about how he overcomes this problem at <http://markforster.squarespace.com/forum/post/1398586#post1400268>
 
 ---
 
@@ -345,7 +345,7 @@ The first page. I am shortly going to write an amendment to make this clear.
 **Author:** Alan Baljeu
 **Date:** 2011-02-11
 
-<<break in the continuity of tasks in Column 2>>  
+<\<break in the continuity of tasks in Column 2>>  
   
 Huh? I said to keep working to the end of the list. How is that "breaking continuity"?
 
@@ -446,7 +446,7 @@ If you feel the essay is Urgent, that suggests you stick at it longer before tak
 **Author:** Don R
 **Date:** 2011-02-12
 
-<<When you visit a page which is full (i.e. has no space left in either Column 1 or Column 2), all tasks on that page must be either actioned or dismissed.>>  
+<\<When you visit a page which is full (i.e. has no space left in either Column 1 or Column 2), all tasks on that page must be either actioned or dismissed.>>  
   
 I read "either" as column1 is full OR column2 is full. Of course this makes no sense if you know the system, but I think it could be confusing. It confused me, and I already know the system. I would reword the parenthetical phrase to: "(i.e. has no space left in Column 1 and Column 2)". That is kind of awkward still. How about: "(i.e. Column 1 and Column 2 are both full)"
 
@@ -618,7 +618,7 @@ DIT is a short book and has a lot of interesting concepts, so it may be worth re
 
 Mark Forster wrote:   
   
-<<if you are physically unable to do a task in Column 2, then just cross it out and re-enter it on the next page.>>  
+<\<if you are physically unable to do a task in Column 2, then just cross it out and re-enter it on the next page.>>  
   
 I had this question too. Thanks for clarifying.
 
@@ -631,7 +631,7 @@ Bernie:
   
 My review of the systems might help you as far as the system itself is concerned:  
   
-<http://www.markforster.net/blog/category/review-of-systems>  
+<http://markforster.squarespace.com/blog/category/review-of-systems>  
   
 The first one (in date order) is DIT.  
   

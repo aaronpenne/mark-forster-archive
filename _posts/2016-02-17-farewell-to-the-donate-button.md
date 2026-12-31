@@ -23,7 +23,7 @@ You’ll find the button in the right margin. It looks like this (and this one i
 Unfortunately the new button proved not to work properly, so I’ve removed it while I’m in the process of sorting it out.
 
 **Update** on Wednesday, February 17, 2016 at 14:43 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

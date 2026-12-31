@@ -31,7 +31,7 @@ Natural Selection Changes the Emphasis
 
 - No pressure to do any particular tasks
 
-- Relies entirely on intuition, i.e. [“standing out”](2017-07-25-standing-out.md)
+- Relies entirely on intuition, i.e. [“standing out”]({{ site.baseurl }}/2017/07/25/standing-out/)
 
 1. Only one system ticks all the above boxes and that is Simple Scanning (scanning round and round the list doing whatever stands out *without* any formal method of clearing undone tasks). This is a very annoying conclusion for me because I first started using Simple Scanning in 1997 and have spent the past twenty years trying to invent a better system. The reason I did this is because at the time I didn’t understand *what* it was the best system for.
 
@@ -527,7 +527,7 @@ Thanks Cricket. I've seen this referenced while I've been searching for a system
 **Author:** michael
 **Date:** 2017-10-16
 
-Mike Brown:re <<the monkey-mind/ego trying to 'figure things out>>  
+Mike Brown:re <\<the monkey-mind/ego trying to 'figure things out>>  
   
 Would Jung's concept of two kinds of thinking: directed thinking, and dreaming or fantasy-thinking help with "standing out"? ie putting your mind in the right state to better facilitate standing out. I saw it nicely summarised as relaxation alters perception.
 

@@ -84,7 +84,7 @@ I like the way that you start off by saying "Diets don't work" and then go on to
   
 Since you've posted this twice in two separate places, you'll find the rest of my answer at:  
   
-<http://www.markforster.net/blog/2007/2/18/dieting-update.html#comment1616218>
+[http://www.markforster.net/blog/2007/2/18/dieting-update.html#comment1616218]({{ site.baseurl }}/2007/02/18/dieting-update/)
 
 ---
 
@@ -151,7 +151,7 @@ DROP ME A LINE IN 6-12 MONTHS AND LET ME KNOW HOW YOU ARE GOING -
 **Author:** Mark Forster
 **Date:** 2008-07-16
 
-<<DROP ME A LINE IN 6-12 MONTHS AND LET ME KNOW HOW YOU ARE GOING - >>  
+<\<DROP ME A LINE IN 6-12 MONTHS AND LET ME KNOW HOW YOU ARE GOING - >>  
   
 Thank you, Olga. I will do just that.
 

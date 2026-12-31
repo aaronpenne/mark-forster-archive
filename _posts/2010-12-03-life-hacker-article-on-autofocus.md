@@ -36,7 +36,7 @@ That LifeHacket article talks about ...
 
 sabre23t:  
   
-<http://www.markforster.net/forum/post/1325521>
+<http://markforster.squarespace.com/forum/post/1325521>
 
 ---
 
@@ -106,7 +106,7 @@ My thinking is that my recurring tasks include some important ones -- like exerc
 **Date:** 2010-12-04
 
 Mark wrote:  
-<< <http://www.markforster.net/forum/post/1325521> >>  
+<< <http://markforster.squarespace.com/forum/post/1325521> >>  
 That should teach me not to skim Mark's new posts such as that "Promised AF4 Revision".   
 Wow, I'm really spoiled for choices on new AF/DWM/SF variants to try. For now I'm sticking with DWM.xls while continuing to see how other more adventurous souls fare with the new variants. ;-)
 
@@ -142,7 +142,7 @@ Hi Mike,
   
 Rules 1-10 are Mark's rules. Yes, to explain them takes a bit of writing, but to do them is really simple, I think, compared to say GTD.  
   
-<http://www.markforster.net/blog/2010/11/7/the-rules-by-which-i-ran-the-demo.html>  
+[http://www.markforster.net/blog/2010/11/7/the-rules-by-which-i-ran-the-demo.html]({{ site.baseurl }}/2010/11/07/the-rules-by-which-i-ran-the-demo/)  
   
 Rules 10.1 and 10.2 are almost the exact same as rule 10. The only thing is I'm doing this at the beginning of every week and month to feed these recurring tasks into the system.  
    
@@ -152,7 +152,7 @@ Since these are the tasks I want to do every week/month, it makes sense to me to
   
 Possibly this system has too many rules, but I don't agree. Even the original, simple Autofocus 1 system had 8 rules.  
   
-<http://www.markforster.net/autofocus-system/>  
+<http://markforster.squarespace.com/autofocus-system/>  
   
 This new ammended system of mine has 10 rules (plus 2 more that are basically identical to the last rule).  
   
@@ -278,6 +278,6 @@ Wow Christoph! There's a lot of good stuff in that page. Too much in fact to tak
 **Date:** 2010-12-27
 
 Hi Alan, and thanks for your suggestion. I opened a new top on the forum as a result:  
-<http://www.markforster.net/forum/post/1350467>
+<http://markforster.squarespace.com/forum/post/1350467>
 
 ---

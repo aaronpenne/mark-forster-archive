@@ -25,7 +25,7 @@ Perhaps you want to mention it to your readers or use it  yourself. Congratulati
 Rareş, from Boston,  MA
 
 **Update** on Monday, April 19, 2010 at 16:50 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

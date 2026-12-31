@@ -166,7 +166,7 @@ This allows tasks to die a natural death while keeping those that are alive for 
 
 Sarah Jane:  
   
-<<If I'm understancing you right you might have several dynamic lists operating on any one day? >>  
+<\<If I'm understancing you right you might have several dynamic lists operating on any one day? >>  
   
 Yes.
 
@@ -283,7 +283,7 @@ I'm trying to work out how you got that from what I wrote.>>
   
 I got that from:  
   
-<<At the end of the day before you shred your no-list, it’s worth having a look through it to check whether some of the tasks would be better off on a dynamic list. A good example of this would be communications tasks, such as Email, Comments, Facebook, Voicemail, etc. So rather than having to keep re-entering these individually on the no-list, you could have one task “Communications”.>>  
+<\<At the end of the day before you shred your no-list, it’s worth having a look through it to check whether some of the tasks would be better off on a dynamic list. A good example of this would be communications tasks, such as Email, Comments, Facebook, Voicemail, etc. So rather than having to keep re-entering these individually on the no-list, you could have one task “Communications”.>>  
   
 Then I realised that you were talking about something you would remember the following day, not something you would actually do that day. Sorry I wasn't clear.
 

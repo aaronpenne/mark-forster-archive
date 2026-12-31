@@ -112,7 +112,7 @@ This is based on Randomizer but with pages grouped for "execute"-type tasks (sim
   
 It's kind of fluid at the moment, and not much else to say yet, but I intend to stick with it for awhile and see where it goes.   
   
-<http://markforster.squarespace.com/blog/2014/1/22/random-time-management.html>
+[http://markforster.squarespace.com/blog/2014/1/22/random-time-management.html]({{ site.baseurl }}/2014/01/22/random-time-management/)
 
 ---
 
@@ -129,7 +129,7 @@ I will go with Simple Scanning.
 Longtime reader and appreciator, first time poster and lenten challenger.  
   
 I intend to do the challenge in emacs org-mode using the 3 tasks method fed by an autofocus 4 list as elucidated here:  
-<http://markforster.squarespace.com/blog/2010/11/7/the-rules-by-which-i-ran-the-demo.html>  
+[http://markforster.squarespace.com/blog/2010/11/7/the-rules-by-which-i-ran-the-demo.html]({{ site.baseurl }}/2010/11/07/the-rules-by-which-i-ran-the-demo/)  
   
 So: AF4+3T.  
   
@@ -266,7 +266,7 @@ Laby:
   
 I assume that's a question, rather than an entry. If I'm wrong, please let me know.  
   
-It refers to <http://markforster.squarespace.com/blog/2021/8/24/a-new-random-method.html>  
+It refers to [http://markforster.squarespace.com/blog/2021/8/24/a-new-random-method.html]({{ site.baseurl }}/2021/08/24/a-new-random-method/)  
   
 I changed my entry to non-random Halving just before the clock struck midnight!
 

@@ -82,7 +82,7 @@ According to the inventor of WD-40, "WD" stands for "Water Dispersal" and "40" i
 **Author:** moises
 **Date:** 2012-01-17
 
-<<An increase in external interest>>  
+<\<An increase in external interest>>  
   
 Does that mean:  
   

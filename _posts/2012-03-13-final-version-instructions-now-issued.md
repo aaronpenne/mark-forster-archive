@@ -79,7 +79,7 @@ Great, Mark! Thanks a lot… I love the simplicity of the rules and how structur
 **Author:** Alan
 **Date:** 2012-03-13
 
-I find the instructions simple and easy to follow. One question: Are the photos posted at <http://www.markforster.net/blog/2012/2/7/the-final-version-first-look.html> representative of this version, or have the rules changed since then? (There are symbols used there that don't appear to be represented in the initial instructions.)  
+I find the instructions simple and easy to follow. One question: Are the photos posted at [http://www.markforster.net/blog/2012/2/7/the-final-version-first-look.html]({{ site.baseurl }}/2012/02/07/the-final-version-first-look/) representative of this version, or have the rules changed since then? (There are symbols used there that don't appear to be represented in the initial instructions.)  
   
 [There's been no change since the photos. You can see the pre-selected tasks marked with dots. The big difference from the instructions is that in the instructions I removed the crossed-out tasks from the examples to make them easier to follow. Of course in a hand-written notebook they are still in place. The vertical line joining crossed-out tasks is of no significance - it just makes the remaining unactioned tasks stand out better.- MF]
 

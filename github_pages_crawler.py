@@ -271,119 +271,6 @@ class GitHubPagesCrawler:
 
         self.index_data.append(index_entry)
 
-    def create_github_pages_index(self):
-        """Create main index.md for GitHub Pages"""
-        logger.info("Creating GitHub Pages index...")
-
-        # Sort posts by date (newest first)
-        sorted_posts = sorted(self.index_data, key=lambda x: x["date"], reverse=True)
-
-        # Create index content
-        index_content = [
-            "---",
-            "title: Mark Forster Archive",
-            "layout: home",
-            "---",
-            "",
-            f"This archive preserves {len(self.index_data)} blog posts and their comments from Mark Forster's productivity blog.",
-            "",
-            "Mark Forster was a renowned productivity expert and author who developed several influential time management systems including Autofocus, Do It Tomorrow, and Final Version Perfected (FVP).",
-            "",
-        ]
-
-        # Add all posts in chronological order (newest first)
-        if sorted_posts:
-            for post in sorted_posts:
-                # Create GitHub Pages URL with repository name
-                # Extract date and slug from file path: _posts/YYYY-MM-DD-slug.md
-                file_path = post["file_path"]
-                filename = os.path.basename(file_path)
-
-                # Parse filename to get date and slug
-                # Format: YYYY-MM-DD-slug.md
-                if filename.endswith(".md"):
-                    filename = filename[:-3]  # Remove .md extension
-
-                parts = filename.split("-", 3)  # Split into [YYYY, MM, DD, slug]
-                if len(parts) >= 4:
-                    year_part, month_part, day_part, slug = parts
-                    # Create GitHub Pages URL: /mark-forster-archive/YYYY/MM/DD/slug/
-                    github_url = f"/mark-forster-archive/{year_part}/{month_part}/{day_part}/{slug}/"
-                else:
-                    # Fallback to relative path if filename doesn't match expected format
-                    github_url = f"/mark-forster-archive/{filename}/"
-
-                comments_text = (
-                    f" ({post['comments_count']} comments)"
-                    if post["comments_count"] > 0
-                    else ""
-                )
-
-                categories_text = ""
-                if post["categories"]:
-                    categories_text = f" - *{', '.join(post['categories'])}*"
-
-                index_content.append(
-                    f"- [{post['title']}]({github_url}){comments_text}{categories_text}"
-                )
-
-        # Write index file
-        with open("index.md", "w", encoding="utf-8") as f:
-            f.write("\n".join(index_content))
-
-        logger.info("Created index.md for GitHub Pages")
-
-    def create_config_yml(self):
-        """Create _config.yml for GitHub Pages"""
-        config_content = """# Mark Forster Archive - GitHub Pages Configuration
-
-title: Mark Forster Archive
-description: A comprehensive archive of Mark Forster's productivity blog posts and community discussions
-baseurl: ""
-url: ""
-
-# Theme
-theme: minima
-
-# Plugins
-plugins:
-  - jekyll-feed
-  - jekyll-sitemap
-
-# Build settings
-markdown: kramdown
-highlighter: rouge
-
-# Collections
-collections:
-  posts:
-    output: true
-    permalink: /:categories/:year/:month/:day/:title/
-
-# Navigation
-header_pages:
-  - index.md
-
-# Social links (optional)
-# github_username: username
-# twitter_username: username
-
-# Exclude from processing
-exclude:
-  - README.md
-  - requirements.txt
-  - "*.py"
-  - "*.log"
-  - "*.json"
-  - venv/
-  - __pycache__/
-"""
-
-        with open("_config.yml", "w") as f:
-            f.write(config_content)
-
-        logger.info("Created _config.yml for GitHub Pages")
-
     def crawl_all_posts(self):
         """Main crawling function"""
         logger.info("Starting GitHub Pages archive creation...")
@@ -421,15 +308,9 @@ exclude:
             if i < len(remaining_urls):  # Don't delay after last item
                 time.sleep(self.delay_between_requests)
 
-        # Create GitHub Pages files
-        self.create_github_pages_index()
-        self.create_config_yml()
-
         logger.info(f"\n🎉 Archive creation complete!")
         logger.info(f"📊 Processed {len(self.completed_urls)} posts")
         logger.info(f"📁 Files created in '{self.output_dir}/' directory")
-        logger.info(f"🌐 Main index: index.md")
-        logger.info(f"⚙️  GitHub Pages config: _config.yml")
 
 
 def main():

@@ -50,6 +50,6 @@ Pam:
   
 My new Autofocus system is very effective against procrastination.  
   
-See <http://www.markforster.net/autofocus-system/>
+See <http://markforster.squarespace.com/autofocus-system/>
 
 ---

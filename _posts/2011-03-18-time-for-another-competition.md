@@ -29,7 +29,7 @@ Same rules as before:
 Please note that this competition will end at midnight tonight (22 March).
 
 **Update** on Tuesday, March 22, 2011 at 14:09 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

@@ -74,11 +74,11 @@ You are quite right. Thank you for pointing it out. Now corrected.
 **Author:** avrum
 **Date:** 2016-01-24
 
-<<If you want to know what the best time management system is then look at the most successful ones for the authors themselves. Using that criterion I think Getting Things Done (GTD) would still win the prize.>>  
+<\<If you want to know what the best time management system is then look at the most successful ones for the authors themselves. Using that criterion I think Getting Things Done (GTD) would still win the prize.>>  
   
 How do you know that David Allen still uses GTD? By that measure, wouldn't Covey's Weekly Planning win? I think his son's, or at least Sean Covey, still promote the system? And that system pre-dates Allen's by a decade or so.  
   
-<<The best will naturally rise to the top because the people promoting them will have better time management than those who don’t use them.>>  
+<\<The best will naturally rise to the top because the people promoting them will have better time management than those who don’t use them.>>  
   
 Evidence of this? Because I don't see this playing out in real life i.e. amongst my successful family/friends/clients/colleagues... very few, if any, that follow any system per se.   
   

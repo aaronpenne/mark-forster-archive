@@ -50,7 +50,7 @@ DWM or DWM2 ?
 **Author:** Seraphim
 **Date:** 2017-02-14
 
-I was thinking DWM also, but then remembered how things roll off the waterfall after 30 days, which is arguably a kind of dismissal. <http://markforster.squarespace.com/blog/2010/2/1/dit2-af5-who-cares-what-its-called-this-is-what-im-working-o.html>
+I was thinking DWM also, but then remembered how things roll off the waterfall after 30 days, which is arguably a kind of dismissal. [http://markforster.squarespace.com/blog/2010/2/1/dit2-af5-who-cares-what-its-called-this-is-what-im-working-o.html]({{ site.baseurl }}/2010/02/01/dit2-af5-who-cares-what-its-called-this-is-what-im-working-o/)
 
 ---
 
@@ -100,7 +100,7 @@ DWM FTW! I've gone back to that around two weeks ago and love it.
 **Date:** 2017-02-14
 
 Hmm, maybe it's this one?  
-<http://markforster.squarespace.com/blog/2010/4/30/time-management-when-retired-update.html>
+[http://markforster.squarespace.com/blog/2010/4/30/time-management-when-retired-update.html]({{ site.baseurl }}/2010/04/30/time-management-when-retired-update/)
 
 ---
 
@@ -116,7 +116,7 @@ I'm guessing it's 'The Same Old Thing'.
 
 Hm, I don't think it can be "The Same Old Thing," because that system doesn't allow you to jump wherever you want in the list. So not every task is immediately accessible.  
   
-<http://markforster.squarespace.com/blog/2016/12/27/how-to-do-the-same-old-thing.html>
+[http://markforster.squarespace.com/blog/2016/12/27/how-to-do-the-same-old-thing.html]({{ site.baseurl }}/2016/12/27/how-to-do-the-same-old-thing/)
 
 ---
 
@@ -126,7 +126,7 @@ Hm, I don't think it can be "The Same Old Thing," because that system doesn't al
 ASEM! (Ace 'em!)  
   
 Another Simple and Effective Method  
-<http://markforster.squarespace.com/blog/2013/5/20/another-simple-and-effective-method.html>
+[http://markforster.squarespace.com/blog/2013/5/20/another-simple-and-effective-method.html]({{ site.baseurl }}/2013/05/20/another-simple-and-effective-method/)
 
 ---
 
@@ -136,7 +136,7 @@ Another Simple and Effective Method
 And this is the alternative, resistance-guided version:  
   
 A Simple and Powerful Method  
-<http://markforster.squarespace.com/blog/2013/6/9/a-simple-and-powerful-method.html>
+[http://markforster.squarespace.com/blog/2013/6/9/a-simple-and-powerful-method.html]({{ site.baseurl }}/2013/06/09/a-simple-and-powerful-method/)
 
 ---
 
@@ -284,7 +284,7 @@ Is it your notebook idea? I always liked this concept.
 **Author:** Seraphim
 **Date:** 2017-02-15
 
-The Simplest Time Management System ( <http://markforster.squarespace.com/blog/2008/11/17/the-simplest-time-management-method.html> ) doesn't meet all the criteria -- such as the "all tasks immediately accessible" requirement -- but it was still fun to read the post and the comments in the days immediately preceding the launch of the original Autofocus. :-)  
+The Simplest Time Management System ( [http://markforster.squarespace.com/blog/2008/11/17/the-simplest-time-management-method.html]({{ site.baseurl }}/2008/11/17/the-simplest-time-management-method/) ) doesn't meet all the criteria -- such as the "all tasks immediately accessible" requirement -- but it was still fun to read the post and the comments in the days immediately preceding the launch of the original Autofocus. :-)  
   
 One of the nicest things about these hunting exercises is revisiting so many wonderful posts and discussions from years past. :-)
 

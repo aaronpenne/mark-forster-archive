@@ -154,7 +154,7 @@ Is there some way you can ease off the action, and increase the filtering a few 
 
 Hi Mark:   
   
-<As I said, it's \_all\_ getting done.>  
+\<As I said, it's \_all\_ getting done.>  
   
 What is 'all' ?
 
@@ -176,7 +176,7 @@ Everything I put on my list.
 
 mark  
   
-<<But if I didn't finish it then it will get further action pdq>>  
+<\<But if I didn't finish it then it will get further action pdq>>  
   
 what's pdq??
 

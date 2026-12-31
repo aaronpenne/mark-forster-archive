@@ -19,13 +19,13 @@ These four steps sound as if they are far too simple. But they are not. Keeping 
 | --- |
 |  |
 
-1. [Define the goal enough to recognise it when you get there.](/blog/2006/8/21/getting-to-your-goals-step-one.html)
+1. [Define the goal enough to recognise it when you get there.]({{ site.baseurl }}/2006/08/21/getting-to-your-goals-step-one/)
 
-2. [Know where you are now](/blog/2006/8/28/getting-to-your-goals-step-two.html)
+2. [Know where you are now]({{ site.baseurl }}/2006/08/28/getting-to-your-goals-step-two/)
 
-3. [Move in the direction you want to go in](/blog/2006/9/11/getting-to-your-goals-step-three.html)
+3. [Move in the direction you want to go in]({{ site.baseurl }}/2006/09/11/getting-to-your-goals-step-three/)
 
-4. [Repeat Steps 2 and 3 until you reach the goal](/blog/2006/9/18/getting-to-your-goals-step-four.html)
+4. [Repeat Steps 2 and 3 until you reach the goal]({{ site.baseurl }}/2006/09/18/getting-to-your-goals-step-four/)
 
 
 ## Comments

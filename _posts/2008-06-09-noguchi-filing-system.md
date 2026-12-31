@@ -207,10 +207,10 @@ Yes it has been a long thread, and I'm delighted to have contributed. The photos
 
 Laurence's photos can be found at:  
   
-<http://www.markforster.net/storage/1%20Noguchi%20-%20side%20view%20version%202.JPG>  
-<http://www.markforster.net/storage/2%20Upper%20shelf%20-%20first%20three%20roles.JPG>  
-<http://www.markforster.net/storage/3%20Upper%20shelf%20-%20further%20three%20roles.JPG>  
-<http://www.markforster.net/storage/4%20Lower%20shelf%20-%20final%20roles%20and%20spare%20wallets.JPG>
+<http://markforster.squarespace.com/storage/1%20Noguchi%20-%20side%20view%20version%202.JPG>  
+<http://markforster.squarespace.com/storage/2%20Upper%20shelf%20-%20first%20three%20roles.JPG>  
+<http://markforster.squarespace.com/storage/3%20Upper%20shelf%20-%20further%20three%20roles.JPG>  
+<http://markforster.squarespace.com/storage/4%20Lower%20shelf%20-%20final%20roles%20and%20spare%20wallets.JPG>
 
 ---
 

@@ -73,7 +73,7 @@ Eighteen years of thinking of nothing else.
 
 Mark:  
   
-<<Eighteen years of thinking of nothing else.>>  
+<\<Eighteen years of thinking of nothing else.>>  
   
 Ah, that's the trick!
 

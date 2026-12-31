@@ -271,7 +271,7 @@ Alan Baljeu:
   
 Yes, though the implementation of it is different from what you suggest. It's the system to be found here which is based on the halving principle - though I didn't actually give the system that name at the time:  
   
-<http://markforster.squarespace.com/blog/2013/5/20/another-simple-and-effective-method.html>
+[http://markforster.squarespace.com/blog/2013/5/20/another-simple-and-effective-method.html]({{ site.baseurl }}/2013/05/20/another-simple-and-effective-method/)
 
 ---
 

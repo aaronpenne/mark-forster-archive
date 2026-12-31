@@ -54,7 +54,7 @@ Would you recommend this rather than the Current Initiative (that you suggested 
 Maybe thinking "urgency" in terms of Covey/Eisenhower quadrants could help?  
   
 In a response to a comment by Rich, Mark wrote  
-<<If your policy is to wash the dishes between every meal then it's urgent.  
+<\<If your policy is to wash the dishes between every meal then it's urgent.  
 (...)  
 You're confusing urgency with importance. What the consequences are of not doing something is irrelevant to its urgency.>>  
   
@@ -76,7 +76,7 @@ I can see how something like 'daily tasks' would go into column 2 as you do it e
 
 Marke wrote in the discussion forum :  
   
-<<Basically I only regard something as "urgent" if I need or want to do it within the time I'm on the current page.  
+<\<Basically I only regard something as "urgent" if I need or want to do it within the time I'm on the current page.  
   
 I don't put things in Column 2 just because I need to do them today. >>  
   

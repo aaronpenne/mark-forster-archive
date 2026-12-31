@@ -227,7 +227,7 @@ Very often the task can only be done tomorrow. So in this case it's better to de
 
 Mark:  
   
-<No system is a substitute for using your brain. If you deliberately (and it would have to be deliberately) bury your number one priority for the day, then you have only yourself to blame.>  
+\<No system is a substitute for using your brain. If you deliberately (and it would have to be deliberately) bury your number one priority for the day, then you have only yourself to blame.>  
   
 Sorry, I probably didn't use a very good example. What I find happens with the version of no-list I've been using is that my day is typically filled with two large ongoing projects, and a bunch of smaller things that need doing throughout the day. One of the projects is a "have to do" -- mind-numbing proof-reading of hundreds of pages, while the second project is most definitely a "want to do" -- high value for me personally, but with no deadline.  
   

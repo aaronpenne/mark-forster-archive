@@ -8,16 +8,16 @@ layout: post
 
 I have been uploading some of the past articles from my newsletter archive. The latest are:
 
-- [My Favourite Time Management Tool](/blog/2006/9/17/my-favourite-time-management-tool.html)
+- [My Favourite Time Management Tool]({{ site.baseurl }}/2006/09/17/my-favourite-time-management-tool/)
 
-- [Plus or Minus?](/blog/2006/9/9/plus-or-minus.html)
+- [Plus or Minus?]({{ site.baseurl }}/2006/09/09/plus-or-minus/)
 
-- [Space Invaders](/blog/2006/9/7/space-invaders.html)
+- [Space Invaders]({{ site.baseurl }}/2006/09/07/space-invaders/)
 
-- [Structure](/blog/2006/9/7/structure.html)
+- [Structure]({{ site.baseurl }}/2006/09/07/structure/)
 
-- [The 30-Day Challenge](/blog/2006/9/7/the-30-day-challenge.html)
+- [The 30-Day Challenge]({{ site.baseurl }}/2006/09/07/the-30-day-challenge/)
 
-- [The Way I Want It?](/blog/2006/9/17/the-way-i-want-it.html)
+- [The Way I Want It?]({{ site.baseurl }}/2006/09/17/the-way-i-want-it/)
 
-- [Three Types of Urgent](/blog/2006/9/9/three-types-of-urgent.html)
+- [Three Types of Urgent]({{ site.baseurl }}/2006/09/09/three-types-of-urgent/)

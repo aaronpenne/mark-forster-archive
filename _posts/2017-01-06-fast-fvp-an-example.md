@@ -142,7 +142,7 @@ Based on the "(1) Ready? (2) More?" ordering, I got the impression the Fast FVP 
 (c) If not, ask "want to do more than x?" If yes, dot the item.  
 (d) Keep scanning to the end of the list. Take action on the last dotted item. Repeat from (a), starting the scan from the task you just acted upon.  
   
-I had missed this text, or didn't see how to reconcile it with the "(1) ready? (2) more?" ordering: <<All I had to do was to change the algorithm so that whenever a task is dotted which I am ready to do right now I stop scanning and do it.>>  
+I had missed this text, or didn't see how to reconcile it with the "(1) ready? (2) more?" ordering: <\<All I had to do was to change the algorithm so that whenever a task is dotted which I am ready to do right now I stop scanning and do it.>>  
   
 Anyway, thanks for the clarification!   
   

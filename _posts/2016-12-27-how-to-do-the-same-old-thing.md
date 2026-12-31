@@ -126,7 +126,7 @@ c. If scanning takes you past the end of the list, wrap around counting to inclu
 2. Do that task. Cross it out. Rewrite at end if you intend to repeat later.  
 3. Go to 1, continuing from the task you finished.  
   
-Reminds me of that old post, <http://markforster.squarespace.com/blog/2008/11/17/the-simplest-time-management-method.html> , which method morphed into Autofocus. Just this '10' is new.
+Reminds me of that old post, [http://markforster.squarespace.com/blog/2008/11/17/the-simplest-time-management-method.html]({{ site.baseurl }}/2008/11/17/the-simplest-time-management-method/) , which method morphed into Autofocus. Just this '10' is new.
 
 ---
 

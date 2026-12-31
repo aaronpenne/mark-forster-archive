@@ -149,7 +149,7 @@ Chris
 **Author:** nuntym
 **Date:** 2016-03-06
 
-Mark: <<And if it needs lists, who cares as long as it works? >>  
+Mark: <\<And if it needs lists, who cares as long as it works? >>  
   
 Exactly! To be honest the "manly man" method does not work that well for me; no matter how often I do it to lessen the clutter it does always make a mess at first, which in the end feels too much effort. I think I will try your method because, yeah, in the beginning it will take up to step 6 to work but afterwards you will have a checklist that you just go through.
 
@@ -210,7 +210,7 @@ At the extremely wimpy end of the spectrum, you can set a rule that whenever you
 **Author:** nuntym
 **Date:** 2016-03-07
 
-Mark: I read some of the summaries and reviews of the book suggested by Lora and it seems that it categorizes things by <how much joy each thing gives you>. It is a very interesting concept, I'd buy it if my backlog of books to read was not so full.  
+Mark: I read some of the summaries and reviews of the book suggested by Lora and it seems that it categorizes things by \<how much joy each thing gives you>. It is a very interesting concept, I'd buy it if my backlog of books to read was not so full.  
   
 Thanks Lora!
 
@@ -230,7 +230,7 @@ I also recommend doing the sort all in one go, \*not\* little-and-often. Pick a 
 
 nuntym:  
   
-<< it seems that it categorizes things by <how much joy each thing gives you> >>  
+<< it seems that it categorizes things by \<how much joy each thing gives you> >>  
   
 My tax records must be in a class all by themselves then!
 

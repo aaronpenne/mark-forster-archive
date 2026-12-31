@@ -40,7 +40,7 @@ Thanks Mark! Great food for thought. I spent about an hour writing and reflectin
   
 The Randomizer system is very effective at getting things done, and also causes resistance to melt away - just like the fairy godmother!   
   
-<http://markforster.squarespace.com/blog/2014/1/22/random-time-management.html>  
+[http://markforster.squarespace.com/blog/2014/1/22/random-time-management.html]({{ site.baseurl }}/2014/01/22/random-time-management/)  
   
 But with Randomizer, I would eventually start resisting the system itself. Presumably that would never happen under the fairy godmother's regime!  
   
@@ -154,7 +154,7 @@ I found the exercises in Mark's "Dreams" very helpful with that.
 
 Mark:  
   
-<<It sounds like driving a route using Google Maps. You tell it where you want to go and it takes you there turning by turning. And if you miss a direction it immediately adjusts and takes you from where you actually are.>>  
+<\<It sounds like driving a route using Google Maps. You tell it where you want to go and it takes you there turning by turning. And if you miss a direction it immediately adjusts and takes you from where you actually are.>>  
   
 I would love a system that was smart enough to give me turn by turn directions for the day!   
   
@@ -240,30 +240,30 @@ Thanks for the interesting concept, Mark.
   
 Here are my answers:  
   
-<Would you still need some sort of time management system?>  
+\<Would you still need some sort of time management system?>  
   
 Yes, I definitely would.  
   
   
-<If so, what would such a time management system look like?  
+\<If so, what would such a time management system look like?  
  For me, procrastination and resistance are the major driving factors that make me seek out a time management system that can cajole and coax me into doing something I don't want to do. If there was no reluctance or resistance to doing any task, I would still need a system that helps me to choose what to do and in what order, and that acts as a reminder of my commitments to myself and other people, core day-to-day things to keep me functioning well in all areas of life, and ideas that I want to capture for further exploration.   
   
   
-<Would you take on more work or less work?>  
+\<Would you take on more work or less work?>  
 I certainly wouldn't take on more at the moment - I have so many backlogs that need to be cleared.  
   
   
-<Would you stay in the same work or move to something different?>  
+\<Would you stay in the same work or move to something different?>  
 I'm retired so I have plenty of choice of what to do.  
   
-<Would you have more or less leisure time?>  
+\<Would you have more or less leisure time?>  
 I would have more leisure time, once I'd cleared the backlogs. That leisure would be more fulfilling because it wouldn't have the backdrop of anxiety/guilt brought about by my usual procrastination.  
   
-<Would having no resistance result in your having more or less focus?>  
+\<Would having no resistance result in your having more or less focus?>  
 Probably more focus because I wouldn't have the backdrop of anxiety/guilt as above.  
   
   
-<Would your lack of resistance tempt you to take on work which is beyond your skills?>  
+\<Would your lack of resistance tempt you to take on work which is beyond your skills?>  
 Not likely, but it could possibly help me to extend my skills.
 
 ---
@@ -360,7 +360,7 @@ I agree, deleting the selected task is no problem and does not generate resistan
 
 When I made the mind exercise, all I can think of as the answer would be, "Then I would do what is most urgent." I think Mark Forster hit it in the head when he noted that urgency is the most natural way to prioritize tasks, if we define urgency as that of a task should be started immediately, instead of to be finished immediately.  
   
-<http://markforster.squarespace.com/blog/2012/1/26/urgency-the-natural-way-to-prioritize.html>  
+[http://markforster.squarespace.com/blog/2012/1/26/urgency-the-natural-way-to-prioritize.html]({{ site.baseurl }}/2012/01/26/urgency-the-natural-way-to-prioritize/)  
   
 Now let me point out something interesting: why is it that when you use a system that removes urgency from the equation, Randomizer, resistance also disappears? Could it be that urgency and resistance are related?
 

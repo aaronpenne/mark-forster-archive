@@ -16,7 +16,7 @@ You can now access the archive for the Final Version newsletter by using the “
 **Author:** blauebirke
 **Date:** 2012-05-11
 
-The link points to <http://www.markforster.net/blog/2012/5/11/null> which doesn't work.
+The link points to <http://markforster.squarespace.com/blog/2012/5/11/null> which doesn't work.
 
 ---
 

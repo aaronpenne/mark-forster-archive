@@ -52,7 +52,7 @@ Low/No Resistance System
 
 I wonder how yesterday's system compares to using Simple Scanning when accompanied by the attitude that "resistance doesn't exist," "everything is easy," "do what stands out for as long as you feel like doing it and no longer," following the advice here:  
   
-<http://markforster.squarespace.com/blog/2018/10/13/problem-3-resistance.html>  
+[http://markforster.squarespace.com/blog/2018/10/13/problem-3-resistance.html]({{ site.baseurl }}/2018/10/13/problem-3-resistance/)  
   
 Much as I am interested in the new system, it seems like the above did provide one solution to the resistance problem.  
   

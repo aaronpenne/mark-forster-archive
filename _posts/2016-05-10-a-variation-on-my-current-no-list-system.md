@@ -369,7 +369,7 @@ As a naturally untidy person I find that the only way I can keep things tidy is 
 
 Mark  
   
-<<You can't switch from Follow-Up mode to New Entry mode at a whim. You have to deal with all the tasks in Follow-Up mode before you can go back to New Entry mode. >>  
+<\<You can't switch from Follow-Up mode to New Entry mode at a whim. You have to deal with all the tasks in Follow-Up mode before you can go back to New Entry mode. >>  
   
 Ah yes - I see that now. Thanks for the clarification! I suppose that provision applies to both your methods. ie: "Whenever you're in Follow-Up Mode, you must run through all the open tasks prior to the last crossed out task before leaving Follow-Up Mode."  
   

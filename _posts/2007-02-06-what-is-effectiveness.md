@@ -79,7 +79,7 @@ Mark, what did you have in mind by a life structure that makes it easier to do t
 
 Alan:  
   
-<http://markforster.squarespace.com/blog/2006/9/7/structure.html>
+[http://markforster.squarespace.com/blog/2006/9/7/structure.html]({{ site.baseurl }}/2006/09/07/structure/)
 
 ---
 

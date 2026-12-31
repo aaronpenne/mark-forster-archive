@@ -98,7 +98,7 @@ Not sure if this is what Aaron is asking, but I've become curious too.
   
 I do feel like not all Mark's advice is to make everything easy - for example with the school timetable advice you sort of need to "force" yourself to start at the scheduled times and to end at the set times. I think Mark has suggested for long-term projects that'll need significant action most days, to schedule a time for it, implying also some kind of "forcing" onself.  
   
-<http://markforster.squarespace.com/blog/2020/3/25/working-from-home.html>  
+[http://markforster.squarespace.com/blog/2020/3/25/working-from-home.html]({{ site.baseurl }}/2020/03/25/working-from-home/)  
 <http://markforster.squarespace.com/final-version-faqs/projects-and-commitments/how-do-i-handle-a-long-term-project-like-writing-a-book.html>  
   
 Although I understand Mark personally doesn't like following rigid schedules :)
@@ -145,7 +145,7 @@ Once you've overridden your propensity to game yourself, what are you going to u
 **Author:** Aaron Hsu
 **Date:** 2022-01-19
 
-<<If you were to find a perfect system, what would you use it for?>>  
+<\<If you were to find a perfect system, what would you use it for?>>  
   
 Assuming that the perfect time management system wouldn't let me actually do anything any faster (limitation of my brain power) and wouldn't let me add more time to the world, then I'm not sure much would change in terms of my overall priorities. The perfect system isn't changing how I have to get from where I am to where I want to be, or making that any easier, it's just making it easier to spend my time towards the things that I want more easily.   
   
@@ -160,7 +160,7 @@ There are things that I've put off right now because I need to get other things 
 
 Mark:  
   
-<<what you would use the perfect system \*for\*.>>  
+<\<what you would use the perfect system \*for\*.>>  
   
 I don't feel comfortable sharing details, but you've got me thinking... about what \*exactly\* you're trying to get at with the question as well as the simple meaning of the question (and my answers).
 
@@ -234,7 +234,7 @@ I feel a blog post coming on!
 
 Brent:  
   
-<<is making YouTube videos about my hobby of exploring and discovering sketching and painting outside with the hope of helping others "explore and discover" a hobby of their own.>>  
+<\<is making YouTube videos about my hobby of exploring and discovering sketching and painting outside with the hope of helping others "explore and discover" a hobby of their own.>>  
   
 After years (and years) of trying to learn to draw, the habit finally took hold in 2004. Would love to see your YouTube videos.
 
@@ -268,7 +268,7 @@ Although that must of course be part of any answer, I was a bit surprised that n
   
 No, that's fair as far as my comment is concerned. I did write about "efficiency" mostly. That seemed a bit narrow to me, even as I wrote it.  
   
-<<For me time management is and always has been about opening up new fields.>>  
+<\<For me time management is and always has been about opening up new fields.>>  
   
 Yes, this seems important--and key in many of your systems. Creating and exploring possibilities, personal growth, etc. I love the open-mindedness and optimism you have shown in your writing over the years.
 

@@ -13,4 +13,4 @@ If you are dealing with a fairly simple personal or work goal you can just estim
 
 May all your dreams come true!
 
-I want to elaborate a bit on the last [couple of articles](/blog/2006/10/21/the-real-reality-check.html) I have written about how to motivate yourself through figures. The most obvious figure you can use is money. Monetary goals can be extremely effective because they have the great advantage of being objectively measurable. Other objectively measurable goals include weight, speed and strength.
+I want to elaborate a bit on the last [couple of articles]({{ site.baseurl }}/2006/10/21/the-real-reality-check/) I have written about how to motivate yourself through figures. The most obvious figure you can use is money. Monetary goals can be extremely effective because they have the great advantage of being objectively measurable. Other objectively measurable goals include weight, speed and strength.

@@ -49,7 +49,7 @@ Remember this is intended to be an exercise, not a time management system!
 
 Damn it Mark, that's ingenious. There are elements of focus, well defined next actions, mental strengthening, closed lists, task freshness, mindfulness and gamification.   
   
-<<Remember this is intended to be an exercise, not a time management system! >>  
+<\<Remember this is intended to be an exercise, not a time management system! >>  
   
 Er, but what if this were a rule. I really like this idea.
 
@@ -100,7 +100,7 @@ There are times when 1 is the best number to pick.
 
 Alan:   
   
-<<it seems to me you may forget things>>  
+<\<it seems to me you may forget things>>  
   
 I don't think so. So long as I capture everything (on the back of the same index card I'm working from), then everything is one in place.   
   
@@ -112,7 +112,7 @@ Following the ladder methodology (above), I'd be amazed if I reach beyond 7 - 8 
   
 If successful (we'll see i a few days), this approach might be more than viable. We'll see.   
   
-<<There are times when 1 is the best number to pick>>  
+<\<There are times when 1 is the best number to pick>>  
   
 One task at a time would strengthen a different muscle. I'm looking to run with Mark's idea, which would touch on mindfulness, mind training, focus and other goodness.   
   
@@ -139,7 +139,7 @@ Please don't forget that this is supposed to be an \_exercise\_. You are leaping
 **Author:** avrum
 **Date:** 2012-01-24
 
-<<only posted it yesterday for goodness sake. >>  
+<\<only posted it yesterday for goodness sake. >>  
   
 It's not my fault if you hit gold.
 
@@ -218,7 +218,7 @@ I think I made a mistake when I wrote this exercise. I should have insisted that
 **Author:** Avrum
 **Date:** 2012-01-29
 
-<<That would have prevented people from treating it as a time management system - which it is not! >>  
+<\<That would have prevented people from treating it as a time management system - which it is not! >>  
   
 Mark - people are tweaking, creating, debunking and reworking your systems all the time. I really don't understand your reaction to my treatment of this exercise. Out of respect for you (and your work) I will no longer post comments about this exercise.
 

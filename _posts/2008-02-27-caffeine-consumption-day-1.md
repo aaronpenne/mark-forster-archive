@@ -16,4 +16,4 @@ Urgh! Nearly 4 o’clock and I’ve still got another nine cups of tea to go.
 The things I put myself through for my readers!
 
 **Update** on Wednesday, February 27, 2008 at 15:45 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster

@@ -34,4 +34,4 @@ Kind regards
 Alister
 
 **Update** on Wednesday, October 24, 2007 at 8:37 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster

@@ -13,7 +13,7 @@ Most things are still on hold for the moment, but one thing I have caught up wit
 If anyone has applied for membership but has not heard from me yet, please contact me again.
 
 **Update** on Thursday, February 17, 2011 at 12:24 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

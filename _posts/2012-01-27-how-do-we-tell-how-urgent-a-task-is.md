@@ -97,17 +97,17 @@ I'd speculate that we choose what we believe would make us happiest at the time,
 **Author:** avrum
 **Date:** 2012-01-28
 
-<<we choose what we believe would make us happiest at the time, given our mood>>  
+<\<we choose what we believe would make us happiest at the time, given our mood>>  
   
 I would agree, but I'd remove "make us happiest". Most people I know:   
   
-<<choose what (they) believe would make them (insert desired outcome), given their mood>>  
+<\<choose what (they) believe would make them (insert desired outcome), given their mood>>  
   
 Awash with feelings, we choose what gives us the most pleasure. Mmmmmm brownies. Which is a serious problem for heroin addicts, parents who are sleep deprived, unfulfilled cubicle workers, and most couples today.   
   
 I think Mark is alluding to a solution by encouraging principled thinking:  
   
-<<The answer to that will depend on whether we have a policy>>  
+<\<The answer to that will depend on whether we have a policy>>  
   
 S. Covey's 7 Habits tackles this within the 1st 3 Habits (The habits of Self Mastery):   
 1) Be Proactive 2) Begin with the End in Mind 3) Put First Things First  

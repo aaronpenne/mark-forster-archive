@@ -23,9 +23,9 @@ You can now use the alarm function on the task box to bring the note link up whe
 **Author:** Will Ross
 **Date:** 2006-12-20
 
-One Note 2007 does something similar. If you flag a line as a task (<ctrl> +<shift> + 1) it creates a task for today with a link to the note in it's body.  
+One Note 2007 does something similar. If you flag a line as a task (\<ctrl> +\<shift> + 1) it creates a task for today with a link to the note in it's body.  
   
-Of course you would usually use <ctrl>+<shift>+2 to get a task for tomorrow!   
+Of course you would usually use \<ctrl>+\<shift>+2 to get a task for tomorrow!   
   
 The task status is linked to the flag in OneNote, so checking off either as complete will complete the other.
 

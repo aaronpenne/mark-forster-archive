@@ -261,7 +261,7 @@ Alan:
   
 This would be normal. As I understood it, Mark's whole insight was that we resist doing something AND resist not doing that thing at the same time. E.g. Writing a report: You resist doing it because it sucks and it's hard work. But you resist not doing it as well. Inside you there's strong resistance to letting it drag out, having it hang over your head, or to other negative consequences of the report not getting done:  
   
-<http://markforster.squarespace.com/blog/2021/1/19/a-new-question-examples.html>  
+[http://markforster.squarespace.com/blog/2021/1/19/a-new-question-examples.html]({{ site.baseurl }}/2021/01/19/a-new-question-examples/)  
   
 As I interpret it, the question is an attempt to short-circuit the resistance we feel to doing something by getting us to focus instead on the resistance we feel to not doing it. In my experience, this resistance to not doing is a powerful motive force if untapped. I recall that Mark said the key word in the question is "resisting"--"What am I RESISTING not doing?"--and I have found that emphasis to work the best.  
   

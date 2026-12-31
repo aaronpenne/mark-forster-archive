@@ -103,7 +103,7 @@ Great system. Just not for me I guess.
 
 Mark,  
   
-<<You might like to have a look at my two latest posts on how to increase will power.>>  
+<\<You might like to have a look at my two latest posts on how to increase will power.>>  
   
 I did, very interesting. I actually tried it out and got to a score of 3. I also did a lot of other things that were urgent or came up and had to be done.  
   

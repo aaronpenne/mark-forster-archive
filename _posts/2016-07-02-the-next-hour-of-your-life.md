@@ -43,7 +43,7 @@ If I’d been presented with a list 49 items long at the beginning of the day I 
 **Author:** avrum
 **Date:** 2016-07-02
 
-<<Nosferatu  
+<\<Nosferatu  
 Go to Bed>>  
   
 The man slays Nosferatu, and then goes to bed.   

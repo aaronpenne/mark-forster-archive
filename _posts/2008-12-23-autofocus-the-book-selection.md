@@ -28,7 +28,7 @@ A little clue?
 **Author:** Frank
 **Date:** 2008-12-23
 
-It sounds like the only thing this new system can't do is make me a cup of tea...hmmm...then again... <grin>  
+It sounds like the only thing this new system can't do is make me a cup of tea...hmmm...then again... \<grin>  
   
 I found Mark's comment below his last blog posting "New Developments: Testers Wanted" very interesting..."I'm interested in how people actually react to the new system, which includes whether they combine it with something else, or even give up almost immediately."  
   
@@ -260,7 +260,7 @@ Thanks for giving us something fun to look forward to, and Happy New Year.
 
 And for that reason, maybe AFTM might be a better choice of acronym.  
   
-Certainly in the UK, a group focused around ATM discussions might attract an unhealthy interest from the fraud police. <grin>
+Certainly in the UK, a group focused around ATM discussions might attract an unhealthy interest from the fraud police. \<grin>
 
 ---
 

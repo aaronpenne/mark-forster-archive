@@ -121,7 +121,7 @@ That's a very good summary.
 **Author:** wairererose
 **Date:** 2011-02-11
 
-<<<Robert:  
+<<\<Robert:  
   
 << I now have learned about the importance of writing tasks thoughtfully.>>  
   

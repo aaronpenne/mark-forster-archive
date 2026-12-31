@@ -66,7 +66,7 @@ Thank you for pointing that out. I failed to notice that the strike-outs didn't 
 
 Apparently not the only thing that vanished. This was here when you made your previous blog post, but no longer:  
   
-<http://markforster.net/blog/2008/8/5/predicting-your-day-follow-up.html>  
+[http://markforster.net/blog/2008/8/5/predicting-your-day-follow-up.html]({{ site.baseurl }}/2008/08/05/predicting-your-day-follow-up/)  
   
 You may want to do an audit.  
   

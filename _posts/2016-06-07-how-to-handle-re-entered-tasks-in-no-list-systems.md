@@ -116,13 +116,13 @@ I also use this first thing in the morning when adding day-specific reminders to
 
 Ubi:  
   
-<<Rules 2 & 3 above let you delete "email" or another reentered task, without skipping. You would need to remember to add it again at the later time you want to do it. I don't think adding a previously-deleted task is against the rules. Skipping over reentered tasks might result in a long list, which goes against the 'no-list' philosophy.>>  
+<\<Rules 2 & 3 above let you delete "email" or another reentered task, without skipping. You would need to remember to add it again at the later time you want to do it. I don't think adding a previously-deleted task is against the rules. Skipping over reentered tasks might result in a long list, which goes against the 'no-list' philosophy.>>  
   
 Yes, of course you could do that -- but then you need some way of remembering to put them back onto the list. Forgetting to do these repetitive tasks has been my main problem...which is why I've found that Mark's more flexible no-list approach works well for these kinds of things.  
   
 Mark:  
   
-<<You could just put "Wrist?" and "Email?" on your list. Then the task is to check whether it's time for the action.>>  
+<\<You could just put "Wrist?" and "Email?" on your list. Then the task is to check whether it's time for the action.>>  
   
 Yes, that's basically what I've been doing. I like your suggestion of adding question marks -- I'm going to start doing that.  
   
@@ -132,7 +132,7 @@ Indeed!
   
 Michael:  
   
-<<Note that I'm checking to see if the task is ready, not if I'm ready. In other words, if I don't "feel" like doing it, but could, then the task is deleted without further thought.>>  
+<\<Note that I'm checking to see if the task is ready, not if I'm ready. In other words, if I don't "feel" like doing it, but could, then the task is deleted without further thought.>>  
   
 That's a very good distinction.  
   
@@ -376,7 +376,7 @@ ubi -
   
 << And you always add & do one task before cycling back, regardless of how many unfinished ones remain, right? >>  
   
-Yes, and Mark's 5/9 method requires the same—see <http://markforster.squarespace.com/blog/2016/5/9/my-current-no-list-system.html#comment21570322>   
+Yes, and Mark's 5/9 method requires the same—see [http://markforster.squarespace.com/blog/2016/5/9/my-current-no-list-system.html#comment21570322]({{ site.baseurl }}/2016/05/09/my-current-no-list-system/)   
   
   
 I ran through your example, and got the same results, so it appears this algorithm is not identical to Mark's as I had supposed. :-(  
@@ -529,10 +529,10 @@ Shamil's method has the virtue of an ordered log of what was done, but otherwise
 
 ubi:  
   
-<<In the other methods, a recurring task cannot 'hang on' the (no)list all day.>>  
+<\<In the other methods, a recurring task cannot 'hang on' the (no)list all day.>>  
   
 That's why I am connecting crossed out tasks into blocks to make it easier to identify unfinished, recurring tasks. And my (no)list looks very similar to the picture on this link (scroll down)  
-<http://markforster.squarespace.com/blog/2011/2/10/rules-for-superfocus.html>  
+[http://markforster.squarespace.com/blog/2011/2/10/rules-for-superfocus.html]({{ site.baseurl }}/2011/02/10/rules-for-superfocus/)  
   
 Working this way I have a stimulus to fill the gaps, by dropping unfinished/recurring tasks down.
 
@@ -543,10 +543,10 @@ Working this way I have a stimulus to fill the gaps, by dropping unfinished/recu
 
 ubi:  
   
-<<In the other methods, a recurring task cannot 'hang on' the (no)list all day.>>  
+<\<In the other methods, a recurring task cannot 'hang on' the (no)list all day.>>  
   
 That's why I am join crossed out tasks into blocks to make it easier to identify unfinished, recurring tasks. And my (no)list similar in appearance to the picture on this link (scroll down)  
-<http://markforster.squarespace.com/blog/2011/2/10/rules-for-superfocus.html>  
+[http://markforster.squarespace.com/blog/2011/2/10/rules-for-superfocus.html]({{ site.baseurl }}/2011/02/10/rules-for-superfocus/)  
   
 Working this way I have a psychological stimulus to drop unfinished/recurring tasks down the (no)list.
 

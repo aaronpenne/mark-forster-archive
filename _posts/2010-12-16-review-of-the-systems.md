@@ -42,7 +42,7 @@ What I want to do over the next few weeks is to review these systems by writing 
 Oops, I forgot one: the Predictive To Do List, which rather sank without trace but actually works surprisingly well. I’ve added it to the list.
 
 **Update** on Saturday, December 18, 2010 at 18:34 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments
@@ -178,7 +178,7 @@ God bless!
 
 For me, the best system is PINGPONG-AF. I use it daily for over a year now, and it works so well that I feel no urge to change anything at all.  
   
-For those interested, I explained my tweak under <http://www.markforster.net/forum/post/988459>
+For those interested, I explained my tweak under <http://markforster.squarespace.com/forum/post/988459>
 
 ---
 

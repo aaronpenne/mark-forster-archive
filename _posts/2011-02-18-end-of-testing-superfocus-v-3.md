@@ -268,7 +268,7 @@ There are several ways you can do this:
   
 3) You put the limited task (as in 2 above) in Column 2 as an "Urgent" task.once a day (or whatever time interval you prefer). The effect of this is similar to 2 except that you \*have\* to do the task at the selected time interval.  
   
-More at <http://www.markforster.net/blog/2011/2/9/handling-various-tasks-in-superfocus.html>
+More at [http://www.markforster.net/blog/2011/2/9/handling-various-tasks-in-superfocus.html]({{ site.baseurl }}/2011/02/09/handling-various-tasks-in-superfocus/)
 
 ---
 
@@ -325,7 +325,7 @@ With a Column 2 task, you cross it out and re-enter it in Column 2 of the next p
 
 John,  
   
-<<when you do some work on a C2 task, do you put a line through it and re-enter it at the bottom of your C2 list, or just leave it open?>>  
+<\<when you do some work on a C2 task, do you put a line through it and re-enter it at the bottom of your C2 list, or just leave it open?>>  
   
 When you take some action on a task in Col2, you cross it off and re-enter it in Col2 of the NEXT (if it's not complete). If it is done for now, and it is recurring you can put it at the end of Col1 on the last page instead.
 
@@ -354,7 +354,7 @@ Ian:
   
 << where are the rules for SuperFocus v. 3? >>  
   
-<http://www.markforster.net/blog/2011/2/10/rules-for-superfocus.html>
+[http://www.markforster.net/blog/2011/2/10/rules-for-superfocus.html]({{ site.baseurl }}/2011/02/10/rules-for-superfocus/)
 
 ---
 

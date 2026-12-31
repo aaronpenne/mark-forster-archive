@@ -125,7 +125,7 @@ I like the new system, for me it works much better than GIRKIR. I‘m on day 8 a
 **Date:** 2021-04-24
 
 Mark:  
-<After 9 days, are you finding that the length of the list is still manageable?>  
+\<After 9 days, are you finding that the length of the list is still manageable?>  
   
 The list was quite manageable after 9 days but I don't know how it would have ended up long-term. About half-way through I sometimes forgot to go back to the beginning of the list once I'd reached the line, and kept scanning through to the end of the list, but that's operator error - I enjoyed using the system.  
   
@@ -177,7 +177,7 @@ NB I treat a task as “done” when I have worked on it as far as possible or f
 
 Margaret1  
   
-<<About half-way through I sometimes forgot to go back to the beginning of the list once I'd reached the line>>  
+<\<About half-way through I sometimes forgot to go back to the beginning of the list once I'd reached the line>>  
   
 Maybe, instead of a line, write a task named something like “go back to top” and mark it complete and reschedule at the bottom of the list like a recurring task. It happens to be the solution I devised as not being able to draw a line on my electronic system and it works well for me.
 

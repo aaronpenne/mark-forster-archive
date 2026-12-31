@@ -1,40 +1,34 @@
-# Mark Forster Archive - GitHub Pages Configuration
+title: Get Everything Done
+subtitle: All about time management and personal organisation
+description: An unofficial archive of Mark Forster's blog on time management, with its reader comments
+url: "https://aaronpenne.github.io"
+baseurl: "/mark-forster-archive"
+original_site: "http://markforster.squarespace.com"
+timezone: Europe/London
 
-title: Mark Forster Archive
-description: A comprehensive archive of Mark Forster's productivity blog posts and community discussions
-baseurl: ""
-url: ""
-
-# Theme
-theme: minima
-
-# Plugins
+markdown: kramdown
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
   - jekyll-sitemap
 
-# Build settings
-markdown: kramdown
-highlighter: rouge
+# Categories are left out on purpose: index and README links rely on date and title only.
+permalink: /:year/:month/:day/:title/
 
-# Collections
-collections:
-  posts:
-    output: true
-    permalink: /:categories/:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
 
-# Navigation
-header_pages:
-  - index.md
-
-# Social links (optional)
-# github_username: username
-# twitter_username: username
-
-# Exclude from processing
 exclude:
   - README.md
+  - PLAN.md
   - requirements.txt
+  - source
+  - test_output/
+  - tools/
   - "*.py"
   - "*.log"
   - "*.json"

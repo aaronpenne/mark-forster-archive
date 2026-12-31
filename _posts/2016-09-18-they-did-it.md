@@ -15,7 +15,7 @@ DONATE HERE
 Amount raised now £1,423.23 !!
 
 **Update** on Tuesday, September 20, 2016 at 14:33 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

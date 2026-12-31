@@ -589,7 +589,7 @@ You will observe that if it's not possible to do the recording task, then you ha
 
 Mark:  
   
-<<The biggest practical difference to Superfocus is that you don't have to work on all the unfinished tasks every time you come to them - except when there's only one left.>>  
+<\<The biggest practical difference to Superfocus is that you don't have to work on all the unfinished tasks every time you come to them - except when there's only one left.>>  
   
 This was part of what I called the "timing problem" in SuperFocus, and I felt it could be addressed by somehow decoupling the two lists—while, of course, still leaving them connected. Your new UTMS takes an excellent shot at that. Well done!
 
@@ -600,7 +600,7 @@ This was part of what I called the "timing problem" in SuperFocus, and I felt it
 
 Mark:  
   
-<<The biggest practical difference to Superfocus is that you don't have to work on all the unfinished tasks every time you come to them - except when there's only one left.>>  
+<\<The biggest practical difference to Superfocus is that you don't have to work on all the unfinished tasks every time you come to them - except when there's only one left.>>  
   
 This was part of what I called the "timing problem" in SuperFocus, and I felt it could be addressed by somehow decoupling the two lists—while, of course, still leaving them connected. Your new UTMS takes an excellent shot at that. Well done!
 
@@ -630,7 +630,7 @@ Questions:
 
 Hi mark   
   
-Re: your comment above <The new system also has an effect on the New List. Because the high-resistance tasks remain in the Old List, the New List is composed of relatively easy tasks. This means that a pass through the New List is both quicker and more comprehensive than in AF4.>  
+Re: your comment above \<The new system also has an effect on the New List. Because the high-resistance tasks remain in the Old List, the New List is composed of relatively easy tasks. This means that a pass through the New List is both quicker and more comprehensive than in AF4.>  
   
 Why are the tasks on the new list relatively easy? I might add a new task that when I get to work on it is a ' heavy' task and therefore is re entered on the new list. A next pass through the new list will likely make me hit this heavy item ( as it should) but doesn't necessarily mean the new list will be faster, other than it is likely in the early days to be shorter ... Or am I misinterpreting?  
   
@@ -659,7 +659,7 @@ You are correct in thinking that some new hard tasks will get entered in the New
 **Author:** CarstenN
 **Date:** 2013-06-18
 
-Grik: <Also in respect of new list and e-entering a unfinnished task on the end of new list. Is the intent to hit this re entered task during the same pass as this will now be the 'end of the list' ( ie stuck in loop until done) or is the idea to work toward the endpoint of the list as-was before the new re entered task ?>  
+Grik: \<Also in respect of new list and e-entering a unfinnished task on the end of new list. Is the intent to hit this re entered task during the same pass as this will now be the 'end of the list' ( ie stuck in loop until done) or is the idea to work toward the endpoint of the list as-was before the new re entered task ?>  
   
 Any answer on "...or is the idea to work toward the endpoint of the list as-was before the new re entered task ?"  
   

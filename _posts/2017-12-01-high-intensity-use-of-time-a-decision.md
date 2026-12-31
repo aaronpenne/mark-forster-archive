@@ -124,7 +124,7 @@ Then perhaps you could explain how RAF takes advantage of clumping.
 **Author:** nuntym
 **Date:** 2017-12-01
 
-Mark: <<Then perhaps you could explain how RAF takes advantage of clumping.>>  
+Mark: <\<Then perhaps you could explain how RAF takes advantage of clumping.>>  
   
 For those who do not know, "clumping" is the phenomenon first mentioned by Mark Forster in   
   

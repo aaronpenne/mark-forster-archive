@@ -22,7 +22,7 @@ It’s just been announced that Stikkit is being discontinued on December 19th.
 |  |
 
 **Update** on Friday, December 12, 2008 at 11:05 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments
@@ -106,9 +106,9 @@ Mark
 **Author:** Bart
 **Date:** 2007-03-13
 
-Thanks for the reviews! I did a little research myself and found this interesting open source project <a href="<http://www.seonote.info/">www.seonote.info</a>>  
+Thanks for the reviews! I did a little research myself and found this interesting open source project <a href="http://www.seonote.info/">www.seonote.info</a>>  
 I currently use it and like it a lot.  
-This one also seemed very interesting: <a href=" <http://www.neomem.org/">> www.neomem.org </a>  
+This one also seemed very interesting: <a href="http://www.neomem.org/">> www.neomem.org </a>  
   
 Bart
 

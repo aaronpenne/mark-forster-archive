@@ -68,7 +68,7 @@ Seems like a benefit would be getting to action sooner, although a drawback is t
 
 Ryan,  
   
-That sounds like a lot like Simple Scanning (see <http://markforster.squarespace.com/blog/2017/12/2/simple-scanning-the-rules.html> ), almost the same except Simple Scanning doesn't start at the beginning each time, but with where you left off. I think that would have the disadvantage compared to Zero Resistance of not lowering the resistance of the part of the list you didn't reach before taking action. (I can relate to that impulse though: I've also sometimes run into a task in FVP where I wanted to take action even more than finishing the scan). I assume scanning the whole list also helps you repeat certain actions more frequently/consistently since it always includes the end of the list.
+That sounds like a lot like Simple Scanning (see [http://markforster.squarespace.com/blog/2017/12/2/simple-scanning-the-rules.html]({{ site.baseurl }}/2017/12/02/simple-scanning-the-rules/) ), almost the same except Simple Scanning doesn't start at the beginning each time, but with where you left off. I think that would have the disadvantage compared to Zero Resistance of not lowering the resistance of the part of the list you didn't reach before taking action. (I can relate to that impulse though: I've also sometimes run into a task in FVP where I wanted to take action even more than finishing the scan). I assume scanning the whole list also helps you repeat certain actions more frequently/consistently since it always includes the end of the list.
 
 ---
 

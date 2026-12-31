@@ -57,7 +57,7 @@ TIP: Don’t completely erase the old estimated completion dates when you revise
 My thinking on this subject has changed. See my posting Dealing With Projects That Don’t Have Deadlines.
 
 **Update** on Sunday, July 20, 2008 at 12:26 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

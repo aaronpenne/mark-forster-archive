@@ -318,6 +318,6 @@ Thanks Mark - counting down the days ..........
 **Author:** Mark Forster
 **Date:** 2009-01-03
 
-to bung [British informal] put or throw (something) somewhere in a careless or casual way: <<fill out the reply-paid card and bung it in the post.>> Oxford Dictionary of English.
+to bung [British informal] put or throw (something) somewhere in a careless or casual way: <\<fill out the reply-paid card and bung it in the post.>> Oxford Dictionary of English.
 
 ---

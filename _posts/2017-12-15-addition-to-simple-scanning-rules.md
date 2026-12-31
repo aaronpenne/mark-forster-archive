@@ -7,7 +7,7 @@ original_url: "http://markforster.squarespace.com/blog/2017/12/15/addition-to-si
 layout: post
 ---
 
-I’ve added a couple of suggestions to the rules for [Simple Scanning](2017-12-02-simple-scanning-the-rules.md):
+I’ve added a couple of suggestions to the rules for [Simple Scanning]({{ site.baseurl }}/2017/12/02/simple-scanning-the-rules/):
 
 - Draw a line across the page at the beginning of each day. This helps to remind you whether you’ve done a daily task that day and enables you to see how long any task has been on the list.
 - When re-entering a task, do it in the following order: 1) Re-write the task at the end of the list 2) Cross out the old one. This will prevent you from failing to remember to re-enter a task, and also from losing your place.

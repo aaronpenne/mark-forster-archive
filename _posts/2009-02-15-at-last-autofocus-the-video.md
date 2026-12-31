@@ -384,7 +384,7 @@ Thank you for your time.
 
 Keith:  
   
-1. You might find this interview with me useful <http://www.markforster.net/blog/2010/2/1/video-interview-with-mark-forster.html>  
+1. You might find this interview with me useful [http://www.markforster.net/blog/2010/2/1/video-interview-with-mark-forster.html]({{ site.baseurl }}/2010/02/01/video-interview-with-mark-forster/)  
   
 2. You can do it either way.  
   

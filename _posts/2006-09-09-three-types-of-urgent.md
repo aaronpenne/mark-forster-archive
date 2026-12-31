@@ -65,7 +65,7 @@ I'm still not used to scanning the entire list rapidly and often.
 **Date:** 2010-08-29
 
 Cricket wrote:  
-<<<My plan is to keep a calendar of "tickler" items and every week look ahead 4weeks (or so). >>>  
+<<\<My plan is to keep a calendar of "tickler" items and every week look ahead 4weeks (or so). >>>  
   
 This is basically what DWM does automatically.  
   
@@ -94,7 +94,7 @@ Seraphim, If you enter at task at Today+30, when do you see it again? I'd not se
 
 Hi Cricket,  
   
-<<<If you enter at task at Today+30, when do you see it again? I'd not see it until that day.>>>  
+<<\<If you enter at task at Today+30, when do you see it again? I'd not see it until that day.>>>  
   
 I don't think you are following the DWM rules correctly. You might want to read them again more closely.  
   

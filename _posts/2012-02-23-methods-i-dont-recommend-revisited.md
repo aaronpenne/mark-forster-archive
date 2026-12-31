@@ -116,7 +116,7 @@ You can download an e-book on this approach at <http://www.infoq.com/minibooks/k
 **Author:** Mauricio
 **Date:** 2012-02-24
 
-<<However perhaps it needs adding that Importance is the right way to decide what your commitments should be in the first place. You commit to what is important to you, your work and your life.>>  
+<\<However perhaps it needs adding that Importance is the right way to decide what your commitments should be in the first place. You commit to what is important to you, your work and your life.>>  
   
 Hey Mark, does you have a mini-system to determine which commitments we should take or not?  
   
@@ -212,17 +212,17 @@ Note that you work on the term paper even though you don't have to start it for 
 Mark,  
   
 (from an earlier post of yours)  
-<<One point - the system has changed a lot since my earliest drafts, so things I've said in the past about it may not necessarily still be valid.>>  
+<\<One point - the system has changed a lot since my earliest drafts, so things I've said in the past about it may not necessarily still be valid.>>  
   
 In light of all you have recently revealed and the resulting speculations from readers, perhaps you could revisit some of your earlier descriptions and comment on what has changed in FV. This could be a ready source of several more blog posts! ;)  
   
 The following links seem to be the most relevant:  
   
-<http://www.markforster.net/blog/2011/9/12/key-principles-of-the-new-system-i-the-time-equation.html>  
+[http://www.markforster.net/blog/2011/9/12/key-principles-of-the-new-system-i-the-time-equation.html]({{ site.baseurl }}/2011/09/12/key-principles-of-the-new-system-i-the-time-equation/)  
   
-<http://www.markforster.net/blog/2011/9/19/key-principles-of-the-new-system-ii-universal-capture.html>  
+[http://www.markforster.net/blog/2011/9/19/key-principles-of-the-new-system-ii-universal-capture.html]({{ site.baseurl }}/2011/09/19/key-principles-of-the-new-system-ii-universal-capture/)  
   
-<http://www.markforster.net/blog/2011/12/14/key-principles-of-the-new-system-iii-getting-stuff-done.html>
+[http://www.markforster.net/blog/2011/12/14/key-principles-of-the-new-system-iii-getting-stuff-done.html]({{ site.baseurl }}/2011/12/14/key-principles-of-the-new-system-iii-getting-stuff-done/)
 
 ---
 
@@ -248,7 +248,7 @@ The classic student scheduling algorithm is to do tasks at random until the urge
 **Date:** 2012-02-24
 
 Richard,  
-<<The classic student scheduling algorithm is to do tasks at random until the urgency ratio for some task reaches a threshold value greater than or equal to 1, at which point that task takes over and the student also seeks to increase the denominator of the ratio by not sleeping.>>  
+<\<The classic student scheduling algorithm is to do tasks at random until the urgency ratio for some task reaches a threshold value greater than or equal to 1, at which point that task takes over and the student also seeks to increase the denominator of the ratio by not sleeping.>>  
   
 As a student, I must have majored in that!
 
@@ -275,7 +275,7 @@ I like to cycle my priorities. In essence, if I write something down, I will do 
 **Author:** Laurent
 **Date:** 2012-08-20
 
-<<Note that you work on the term paper even though you don't have to start it for six weeks because there are no further more urgent tasks. Going out with the gang has no urgency during the day. It is only urgent in the evening. >>  
+<\<Note that you work on the term paper even though you don't have to start it for six weeks because there are no further more urgent tasks. Going out with the gang has no urgency during the day. It is only urgent in the evening. >>  
   
 More than that, you can't start "go out with the gang" before the evening, when it gets a "do now" urgency.
 

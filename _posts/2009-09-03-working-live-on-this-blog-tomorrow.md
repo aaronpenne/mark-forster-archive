@@ -103,7 +103,7 @@ MarkfromFlorida:
   
 An index to the various versions is here:  
   
-<http://www.markforster.net/autofocus-index/>
+<http://markforster.squarespace.com/autofocus-index/>
 
 ---
 
@@ -226,7 +226,7 @@ Thanks for that explanation Mark. Can't afford to miss it, so I will following y
 **Author:** Richard
 **Date:** 2009-09-04
 
-<<If you do follow it you should pick up the basics of the system - perhaps even all of it as it is pretty simple!>>  
+<\<If you do follow it you should pick up the basics of the system - perhaps even all of it as it is pretty simple!>>  
   
 That sounds great. I've been using Autofocus with great success since the first version and the current V3 is (by now) the best version. If V4 provides further enhancements I can't wait to implement it in my daily workflow.
 

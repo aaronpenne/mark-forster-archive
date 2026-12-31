@@ -16,7 +16,7 @@ I experienced no resistance, got everything of importance done (and everything o
 By the time I went to bed less than four hours after posting the above I had done a further 30 tasks with 59 remaining on the list.
 
 **Update** on Sunday, November 5, 2017 at 0:26 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

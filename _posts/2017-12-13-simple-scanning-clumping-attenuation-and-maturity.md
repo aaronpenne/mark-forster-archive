@@ -123,7 +123,7 @@ Chris
 
 Nanda:  
   
-<<May i know what application do you use for Your Simple Scanning?>>  
+<\<May i know what application do you use for Your Simple Scanning?>>  
   
 I work all day in a text editor called Vim, so I use that for my "to-do.txt" file too. I use Vim for writing computer programs. It takes quite a while to learn, but is incredibly effective once you know it (basically it has keyboard shortcuts for everything), and since I basically live it in for my work it's easy for me to use for simple scanning too.  
   
@@ -136,7 +136,7 @@ I work all day in a text editor called Vim, so I use that for my "to-do.txt" fil
 
 Chris Cooper:  
   
-<<Why do you prefer a blank space to having struck-through (or otherwise marked) text?>>  
+<\<Why do you prefer a blank space to having struck-through (or otherwise marked) text?>>  
   
 I guess strike-through or other markings would work as well, but I'd find that distracting. I think it takes longer to find uncompleted tasks if you have to search through a pile of struck-through items, though you may not find it too bad. Personally, I don't really care about the text of the completed items, so I replace them with a blank line.  
   

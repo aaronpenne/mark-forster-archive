@@ -79,7 +79,7 @@ Could it be that several of that "Next Pass Mark-Up" items would build a short c
 **Author:** Avrum
 **Date:** 2010-02-10
 
-<<Feels like it takes the "Autofocus" out of the system.>>  
+<\<Feels like it takes the "Autofocus" out of the system.>>  
   
 Actually, without Mark's suggestion, I abandon the system all together and focus on the "special treatment" task. For example, yesterday I spoke to a group of 20 somethings about marriage. The last thing on my mind, yesterday AM, was working a list! However, with the The Current Initiative in place, I no longer have to worry about lingering anxiety about the 'special treatment" project looming in the background.   
   
@@ -147,7 +147,7 @@ Current Initiative
 Check diary for upcoming deadlines and appointments  
 E-mail  
 DWM   
-<lunch>  
+\<lunch>  
 Email  
 DWM  
 Backup  

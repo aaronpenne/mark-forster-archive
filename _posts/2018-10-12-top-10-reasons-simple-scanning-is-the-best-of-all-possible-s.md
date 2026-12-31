@@ -105,7 +105,7 @@ I don't know Mark, I like the feeling of "closed lists" of AF1 more than the lar
 **Author:** avrum
 **Date:** 2018-10-13
 
-I think Mark hits on some important insights about Simple Scanning here: <http://markforster.squarespace.com/blog/2017/12/13/simple-scanning-clumping-attenuation-and-maturity.html>  
+I think Mark hits on some important insights about Simple Scanning here: [http://markforster.squarespace.com/blog/2017/12/13/simple-scanning-clumping-attenuation-and-maturity.html]({{ site.baseurl }}/2017/12/13/simple-scanning-clumping-attenuation-and-maturity/)  
   
 “Routines are the basis of all good work.” <— something Scott Adams (creator of Dilbert) recommends in his talks/books ie Systems over goals
 
@@ -335,11 +335,11 @@ Not within the meaning of the act, no. In Simple Scanning you should work on som
 
 Thank you Mark and all others for your comments. I have had a little more success with the list today. I still have some questions. Forgive me if you'd already answered these on other blogs.   
   
-<<Distraction is a sign that you're not doing the right thing, or not doing the right thing any longer. Move on.>>  
+<\<Distraction is a sign that you're not doing the right thing, or not doing the right thing any longer. Move on.>>  
   
 The distraction comes in wanting to do one of the "personal item"--which constitutes the majority of my list--at work. Sure I can do it, but that's not what I'm being paid to do. (Writing this response while at work...case in point).   
   
-<<That question makes me wonder whether you're doing the system right. There should be no problem doing a large task multiple times during one pass of the list. You keep re-entering it and then picking it up again.>>  
+<\<That question makes me wonder whether you're doing the system right. There should be no problem doing a large task multiple times during one pass of the list. You keep re-entering it and then picking it up again.>>  
   
 True, except in one situation for me, which occurs often: I'll often work on the last item of the list because it is something that I just wrote down seconds before and want to now do right now.   
   
@@ -434,7 +434,7 @@ I think FOBO must be my middle name. I blame Alan Lakein and his Lakein question
   
 Luckliy there is Colley's rule:  
   
-<http://markforster.squarespace.com/blog/2007/2/5/the-resistance-principle-and-colleys-rule.html>  
+[http://markforster.squarespace.com/blog/2007/2/5/the-resistance-principle-and-colleys-rule.html]({{ site.baseurl }}/2007/02/05/the-resistance-principle-and-colleys-rule/)  
   
 Ironically this led Mark to create FV, not simple scanning, if I remember rightly.
 
@@ -508,7 +508,7 @@ And suddenly stopped, because SS is going on smoothly!
 Found it...  
 Searching the entire sentence helped :)  
   
-<http://markforster.squarespace.com/blog/2016/3/25/catch-all-revisited.html#comment21542690>
+[http://markforster.squarespace.com/blog/2016/3/25/catch-all-revisited.html#comment21542690]({{ site.baseurl }}/2016/03/25/catch-all-revisited/)
 
 ---
 

@@ -28,7 +28,7 @@ The above idea is working well, but I found initially that I had so many draft p
 As a visitor to the site, you won’t be able to see this category if you look in the Blog Archive because you can see only published postings. The Blog Archive does not show empty categories.
 
 **Update** on Wednesday, January 9, 2008 at 10:49 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

@@ -566,7 +566,7 @@ This sounds like a straightforward binary choice for each of the tasks.
   
 Neither choice will have disastrous results as you can reverse it easily, although putting a deleted task back on the list may take time while leaving a task on the list unactioned is against the spirit of GIRKIR (though the GIRKIR police have other priorities at the moment)..  
   
-I note that you said that spending even a little bit of time on the tasks would feel like time taken away from other things. So if you want a slightly quicker solution than Seraphim's try <http://markforster.squarespace.com/blog/2008/6/19/overcoming-procrastination-over-decisions.html>
+I note that you said that spending even a little bit of time on the tasks would feel like time taken away from other things. So if you want a slightly quicker solution than Seraphim's try [http://markforster.squarespace.com/blog/2008/6/19/overcoming-procrastination-over-decisions.html]({{ site.baseurl }}/2008/06/19/overcoming-procrastination-over-decisions/)
 
 ---
 

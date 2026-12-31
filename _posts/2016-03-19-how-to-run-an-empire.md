@@ -57,7 +57,7 @@ Mark,
   
 You seem to have touched a nerve!  
   
-<Stalks off... for now>  
+\<Stalks off... for now>  
   
 :0)
 

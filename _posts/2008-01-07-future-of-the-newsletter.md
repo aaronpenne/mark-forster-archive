@@ -14,4 +14,4 @@ Please read the alternatives and comment on my discussion forum. So that all the
 The result of this consultation was published on January 9th.
 
 **Update** on Wednesday, January 9, 2008 at 10:04 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster

@@ -34,7 +34,7 @@ I’ll be doing some further work this evening, though not a lot as we have frie
 - It does not use any form of pre-selection
 
 **Update** on Monday, July 3, 2017 at 18:22 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

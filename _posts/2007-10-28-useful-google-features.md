@@ -23,13 +23,13 @@ Clock. Type “time” (again without the quotation marks) into the search box a
 
 Didn't know about the time command - neat! Generally I use Firefox's Smart Keywords feature to speed up my research. For example,  
   
-'wp <xx>' looks up an entry on Wikipedia  
-'am <xx>' "" Amazon books  
-'li <xx>' "" LinkedIn  
+'wp \<xx>' looks up an entry on Wikipedia  
+'am \<xx>' "" Amazon books  
+'li \<xx>' "" LinkedIn  
 ...  
   
 I listed a few more in   
-<a href="<http://ideamatt.blogspot.com/2006/08/few-thoughts-on-vacations-gtd-used.html">this> post</a>, FYI (scroll to <b>Productivity tip: Firefox smart keywords</b>).
+<a href="http://ideamatt.blogspot.com/2006/08/few-thoughts-on-vacations-gtd-used.html">this> post</a>, FYI (scroll to <b>Productivity tip: Firefox smart keywords</b>).
 
 ---
 

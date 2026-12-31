@@ -157,13 +157,13 @@ Thanks, Mike. I'll check it out!
 **Author:** Eats Wombats
 **Date:** 2008-10-05
 
-<a href="<http://ttj.wombatdiet.net">TiddlyTimeJournal</a>> has inspired a derivative that may be of interest to some: <a href="<http://sideminder.tiddlyspot.com>SideMinder</a>.> It runs in a FireFox sidebar and adds a to do list and reminder function. TiddlyTimeJournal is worth a look first. It's simpler and doesn't run in a sidebar.   
+<a href="http://ttj.wombatdiet.net">TiddlyTimeJournal</a>> has inspired a derivative that may be of interest to some: <a href="http://sideminder.tiddlyspot.com>SideMinder</a>.> It runs in a FireFox sidebar and adds a to do list and reminder function. TiddlyTimeJournal is worth a look first. It's simpler and doesn't run in a sidebar.   
   
 Both will run in any browser but the clock graphic is FireFox specific at the moment.  
   
 Had a look / listen to InstantBoss. Fine except for the atrocious noises! Would be nice to add this functionality to a browser based tracker.  
   
-For what it's worth Gnome 2.24 (included with Ubuntu 8.10 and may other versions of Linux) has an activity timer built in. Check the Release Notes <a href="<http://library.gnome.org/misc/release-notes/2.24/#rnusers.hamster">here</a>.>
+For what it's worth Gnome 2.24 (included with Ubuntu 8.10 and may other versions of Linux) has an activity timer built in. Check the Release Notes <a href="http://library.gnome.org/misc/release-notes/2.24/#rnusers.hamster">here</a>.>
 
 ---
 

@@ -26,7 +26,7 @@ Finished! Time for a glass of Poit Dhubh to celebrate.
 I’ll post a follow-up tomorrow sometime.
 
 **Update** on Monday, June 8, 2015 at 23:33 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

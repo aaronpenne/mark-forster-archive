@@ -97,7 +97,7 @@ Yeah, that is what worries me. Some of the later AF versions had all kinds of ru
 
 OhNiners:  
   
-<<Some of the later AF versions had all kinds of rules, multiple pages, etc. >>  
+<\<Some of the later AF versions had all kinds of rules, multiple pages, etc. >>  
   
 Simplicity is good, but only in so far as it gets the job done better.
 

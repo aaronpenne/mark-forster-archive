@@ -89,13 +89,13 @@ avrum:
   
 You might find this post of mine from 2008 fits what you are doing:  
   
-<http://markforster.squarespace.com/blog/2008/8/3/predicting-your-day.html>  
+[http://markforster.squarespace.com/blog/2008/8/3/predicting-your-day.html]({{ site.baseurl }}/2008/08/03/predicting-your-day/)  
   
 It has a couple of follow ups:  
   
-<http://markforster.squarespace.com/blog/2008/8/5/predicting-your-day-follow-up.html>  
+[http://markforster.squarespace.com/blog/2008/8/5/predicting-your-day-follow-up.html]({{ site.baseurl }}/2008/08/05/predicting-your-day-follow-up/)  
   
-<http://markforster.squarespace.com/blog/2008/8/9/predicting-the-day-follow-up-ii.html>  
+[http://markforster.squarespace.com/blog/2008/8/9/predicting-the-day-follow-up-ii.html]({{ site.baseurl }}/2008/08/09/predicting-the-day-follow-up-ii/)  
   
 It worked very well for me but I think I then got distracted by other things such as developing Autofocus.
 
@@ -120,7 +120,7 @@ I never found I could get through the list fast enough. I always had certain tas
 **Author:** Belacqua
 **Date:** 2021-05-11
 
-Mark Forster: <Autofocus feels quite unlike any other system. There’s an immediate sense of calm and control.>  
+Mark Forster: \<Autofocus feels quite unlike any other system. There’s an immediate sense of calm and control.>  
   
 100% agree with this. There's something relaxing about the system that makes it stand out. I think that previously you described it as "restful."  
   

@@ -352,7 +352,7 @@ Joe.
 
 Joe:  
   
-<<do you have any tips on when you should take a break from the list, e.g. on Sundays or any other day you feel like taking a rest?>>  
+<\<do you have any tips on when you should take a break from the list, e.g. on Sundays or any other day you feel like taking a rest?>>  
   
 Well, I have to confess that I use mine all the time. It helps of course that I'm retired and therefore don't have any bosses breathing down my neck. My list contains a huge variety of things, including Amazon Prime videos, books to read, exercise and so on, as well as more work-like things. That means that I can select tasks that are suitable for the time and day with ease.
 

@@ -70,7 +70,7 @@ I have put a Latest Articles entry on the sidebar in the Navigation section. Tha
 **Date:** 2008-02-28
 
 P.P.P.S.  
-The URL to enter into your feed reader for the Latest Articles Only feed is <http://www.markforster.net/blog/rss.xml?categoryId=168181>
+The URL to enter into your feed reader for the Latest Articles Only feed is <http://markforster.squarespace.com/blog/rss.xml?categoryId=168181>
 
 ---
 

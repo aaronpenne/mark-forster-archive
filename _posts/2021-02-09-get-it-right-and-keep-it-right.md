@@ -134,7 +134,7 @@ They're not intended to be subjective.
   
 This is definitely one of the things I go for whenever I start a list from scratch, so this system is very interesting to me and I'll be trying it right away. Like you said, it's similar to Spinning Plates, so I do something like that a lot, or a short cycle like 5T, but I like it to keep things on it that need to be kept up, and not removed from the list. So this sounds ideal!  
   
-I seem to recall there was another system that let you add one task at a time, but only when you start on it. Ah yes, one of my favorites. May 9, 2016: <http://markforster.squarespace.com/blog/2016/5/9/my-current-no-list-system.html> and its follow-up: <http://markforster.squarespace.com/blog/2016/5/10/a-variation-on-my-current-no-list-system.html>  
+I seem to recall there was another system that let you add one task at a time, but only when you start on it. Ah yes, one of my favorites. May 9, 2016: [http://markforster.squarespace.com/blog/2016/5/9/my-current-no-list-system.html]({{ site.baseurl }}/2016/05/09/my-current-no-list-system/) and its follow-up: [http://markforster.squarespace.com/blog/2016/5/10/a-variation-on-my-current-no-list-system.html]({{ site.baseurl }}/2016/05/10/a-variation-on-my-current-no-list-system/)  
   
 Looks like there are even more similarities with the May 10th additions, except that it's a no-list (start a new list each day).
 

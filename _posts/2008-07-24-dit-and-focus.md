@@ -47,7 +47,7 @@ Yes, it looked promising for a while, but didn't work out.
 **Author:** Alan Baljeu
 **Date:** 2010-11-17
 
-<<my aim is not to get through all my work but to monitor continually the validity of what that work should be.>>  
+<\<my aim is not to get through all my work but to monitor continually the validity of what that work should be.>>  
   
 Did you succeed in that?
 

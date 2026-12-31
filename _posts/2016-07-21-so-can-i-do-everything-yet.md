@@ -45,7 +45,7 @@ A few clues:
 
 Very time sensitive? Then it must be The Next Hour of Your Life (July 2) system.  
   
-<http://markforster.squarespace.com/blog/2016/7/2/the-next-hour-of-your-life.html>
+[http://markforster.squarespace.com/blog/2016/7/2/the-next-hour-of-your-life.html]({{ site.baseurl }}/2016/07/02/the-next-hour-of-your-life/)
 
 ---
 

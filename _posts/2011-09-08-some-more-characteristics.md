@@ -93,7 +93,7 @@ Robert
 **Author:** Bernie
 **Date:** 2011-09-09
 
-<<It will be later rather than sooner ...>>  
+<\<It will be later rather than sooner ...>>  
   
 Well, I know how to get around that one. Next Q&A, I'll be asking my Future Self to spill the beans.
 

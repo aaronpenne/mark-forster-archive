@@ -57,7 +57,7 @@ Why is she laughing throughout? I thought it a bit annoying, as if she couldn't 
 **Date:** 2012-03-22
 
 JT,  
-<<Why is she laughing throughout?>>  
+<\<Why is she laughing throughout?>>  
   
 I found it to-die-for cute but decided not to mention it at the time. As a former 20-something midnight hacker myself, I'm glad to see our tech startups haven't lost their personality.
 

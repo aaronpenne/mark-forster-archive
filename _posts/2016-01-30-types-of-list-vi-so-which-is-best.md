@@ -49,15 +49,15 @@ Tomorrow:
 
 What do we need in a “No list” list system?
 
-- [*Daily Open List*](2016-01-27-types-of-lists-iii-the-daily-open-list.md). Lacks the focus of the daily and weekly lists. Can also result in only trivia being processed.
+- [*Daily Open List*]({{ site.baseurl }}/2016/01/27/types-of-lists-iii-the-daily-open-list/). Lacks the focus of the daily and weekly lists. Can also result in only trivia being processed.
 
-- [*“Catch all”*](2016-01-25-types-of-lists-i-the-catch-all-list.md). Positively encourages lack of focus. Also highly unmotivating due to the weight of undone stuff.
+- [*“Catch all”*]({{ site.baseurl }}/2016/01/25/types-of-lists-i-the-catch-all-list/). Positively encourages lack of focus. Also highly unmotivating due to the weight of undone stuff.
 
-- [*Daily and Weekly Lists*](2016-01-26-types-of-lists-ii-daily-and-weekly-lists.md). Encourage a greater degree of focus. But still a tendency to leave a lot of work undone, often the most challenging.
+- [*Daily and Weekly Lists*]({{ site.baseurl }}/2016/01/26/types-of-lists-ii-daily-and-weekly-lists/). Encourage a greater degree of focus. But still a tendency to leave a lot of work undone, often the most challenging.
 
-- [*No list at all*](2016-01-29-types-of-list-v-using-no-list-at-all.md). Done properly this relies on well-thought out systems and routines. If these have been optimized, using no list at all can provide a good degree of focus.
+- [*No list at all*]({{ site.baseurl }}/2016/01/29/types-of-list-v-using-no-list-at-all/). Done properly this relies on well-thought out systems and routines. If these have been optimized, using no list at all can provide a good degree of focus.
 
-- *“[No list” List](2016-01-28-types-of-lists-iv-no-list-lists.md)*. Facilitates the provision of systems and routines. Keeps focus firmly on what can be done during a day. Provides record of what has been done to base future days on.
+- *“[No list” List]({{ site.baseurl }}/2016/01/28/types-of-lists-iv-no-list-lists/)*. Facilitates the provision of systems and routines. Keeps focus firmly on what can be done during a day. Provides record of what has been done to base future days on.
 
 
 ## Comments

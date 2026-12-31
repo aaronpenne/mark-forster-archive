@@ -353,7 +353,7 @@ Thanks very much for your response. Forgive me, but I have no clue what DWM is!
 
 Mark - DWM is one of Mark Forster's time management systems, described here:  
   
-<http://www.markforster.net/blog/2010/2/1/dit2-af5-who-cares-what-its-called-this-is-what-im-working-o.html>  
+[http://www.markforster.net/blog/2010/2/1/dit2-af5-who-cares-what-its-called-this-is-what-im-working-o.html]({{ site.baseurl }}/2010/02/01/dit2-af5-who-cares-what-its-called-this-is-what-im-working-o/)  
   
 I used it for a year after I couldn't get Autofocus to work for me.  
   

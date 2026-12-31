@@ -33,7 +33,7 @@ Keep Your Life MovingThe top 10 tips for keeping out of the rut
 
 “Forget hard and fast rules and commandments of time management - how about some flexible principles which allow for the reality of interruptions, harness the fact that most of us work better with a cut-off point approaching, and let you modify your approach depending on your job situation, your current workload or even your daily mood? “Kevin Burch, The Confidence Coach
 
-Here’s a selection of the best classic articles from literally hundreds on this website. You can explore further by going to the [Blog Archive](/blog-archive/) or by using the search box at the top of the margin.
+Here’s a selection of the best classic articles from literally hundreds on this website. You can explore further by going to the [Blog Archive](http://markforster.squarespace.com/blog-archive/) or by using the search box at the top of the margin.
 
 
 ## Comments
@@ -50,18 +50,18 @@ One of my favorite articles from the blog is called "The Way I Want It?", from S
 **Author:** Don R
 **Date:** 2016-04-15
 
-Link to article Eugenia mentioned: <http://markforster.squarespace.com/blog/2006/9/17/the-way-i-want-it.html>
+Link to article Eugenia mentioned: [http://markforster.squarespace.com/blog/2006/9/17/the-way-i-want-it.html]({{ site.baseurl }}/2006/09/17/the-way-i-want-it/)
 
 ---
 
 **Author:** Mark Forster
 **Date:** 2016-04-16
 
-<http://markforster.squarespace.com/blog/2006/9/17/the-way-i-want-it.html>  
+[http://markforster.squarespace.com/blog/2006/9/17/the-way-i-want-it.html]({{ site.baseurl }}/2006/09/17/the-way-i-want-it/)  
   
 See also:  
   
-<http://markforster.squarespace.com/blog/is-this-the-way-i-want-it.html>
+[http://markforster.squarespace.com/blog/is-this-the-way-i-want-it.html]({{ site.baseurl }}/2007/10/18/is-this-the-way-i-want-it/)
 
 ---
 

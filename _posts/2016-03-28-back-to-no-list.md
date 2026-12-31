@@ -104,8 +104,8 @@ Can I ask how you manage several (say 5) projects at one time with a no list sys
 
 Wayne and all:  
   
-<http://markforster.squarespace.com/blog/2016/2/13/dynamic-lists.html>  
-<http://markforster.squarespace.com/blog/2016/2/1/types-of-lists-viii-the-dynamic-list.html>  
+[http://markforster.squarespace.com/blog/2016/2/13/dynamic-lists.html]({{ site.baseurl }}/2016/02/13/dynamic-lists/)  
+[http://markforster.squarespace.com/blog/2016/2/1/types-of-lists-viii-the-dynamic-list.html]({{ site.baseurl }}/2016/02/01/types-of-lists-viii-the-dynamic-list/)  
 <http://markforster.squarespace.com/forum/post/2576087>
 
 ---

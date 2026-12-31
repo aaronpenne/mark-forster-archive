@@ -407,7 +407,7 @@ Well after a long trial, I'm about to give up on this intermittent 24-hour-fasti
   
 In some ways, I feel like I've failed, but I guess it's just that this method has failed for me. It must be true that my body really does go into hibernation/starvation mode to maintain my weight; I know I feel colder during the fasting periods. I will weigh myself at the end of my 59th & last fast Saturday morning, and start a trial of the No S diet -  
   
-<http://markforster.squarespace.com/blog/2006/10/19/no-s-diet-update.html>  
+[http://markforster.squarespace.com/blog/2006/10/19/no-s-diet-update.html]({{ site.baseurl }}/2006/10/19/no-s-diet-update/)  
   
 <http://nosdiet.com>  
   

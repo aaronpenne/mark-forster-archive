@@ -129,11 +129,11 @@ Brace:
   
 If you are already acquainted with AF1:  
   
-<http://www.markforster.net/blog/2011/2/7/superfocus-instructions-third-revision.html>  
+[http://www.markforster.net/blog/2011/2/7/superfocus-instructions-third-revision.html]({{ site.baseurl }}/2011/02/07/superfocus-instructions-third-revision/)  
   
 If you are not already acquainted with AF1:  
   
-<http://www.markforster.net/blog/2011/2/10/rules-for-superfocus.html>
+[http://www.markforster.net/blog/2011/2/10/rules-for-superfocus.html]({{ site.baseurl }}/2011/02/10/rules-for-superfocus/)
 
 ---
 

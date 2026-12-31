@@ -23,7 +23,7 @@ As regular readers of this blog will know, I use a simple method to find my file
   
 
 **Update** on Thursday, October 2, 2008 at 16:35 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

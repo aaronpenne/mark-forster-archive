@@ -94,7 +94,7 @@ Interesting idea. Going to try it. Just when I thought you've uncovered nearly e
 
 Trying it today...  
   
-Mark did you try the "skiing" method I laid out on Dec 6? <http://markforster.squarespace.com/blog/2020/11/30/experimenting-with-a-new-system-day-2-disaster.html#comments>  
+Mark did you try the "skiing" method I laid out on Dec 6? [http://markforster.squarespace.com/blog/2020/11/30/experimenting-with-a-new-system-day-2-disaster.html#comments]({{ site.baseurl }}/2020/11/30/experimenting-with-a-new-system-day-2-disaster/)  
   
 I've been working it since 12/2 and really like it. I am curious enough to try this AF2 S(squared), but may slip back into ski mode tomorrow.
 
@@ -138,7 +138,7 @@ Does a task need to done on the either list when moving from New List to the Old
   
 My reading of the rules is that you don't have to, but then I was confused when I read the last paragraph where you say:   
   
-<<One last point. If no task stands out from the Old List you should consider either deleting the remaining tasks or moving them to the end of the New List>>
+<\<One last point. If no task stands out from the Old List you should consider either deleting the remaining tasks or moving them to the end of the New List>>
 
 ---
 

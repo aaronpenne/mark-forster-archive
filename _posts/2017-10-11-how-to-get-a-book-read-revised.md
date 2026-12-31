@@ -107,7 +107,7 @@ Robin:
   
 I was just about to point that out myself!  
   
-<http://markforster.squarespace.com/blog/2009/6/27/autofocus-2-time-management-system-af2.html?SSScrollPosition=114>
+[http://markforster.squarespace.com/blog/2009/6/27/autofocus-2-time-management-system-af2.html?SSScrollPosition=114]({{ site.baseurl }}/2009/06/27/autofocus-2-time-management-system-af2/)
 
 ---
 

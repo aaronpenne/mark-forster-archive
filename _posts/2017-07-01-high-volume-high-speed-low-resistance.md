@@ -84,7 +84,7 @@ At 3.25 p.m. today the distribution of tasks on the pages shown above was as fol
 2. The pages are only being recorded for test puposes. The system does not use pages - it is just one long list and therefore ideally suited for electronic implementation.
 
 **Update** on Sunday, July 2, 2017 at 15:25 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

@@ -553,7 +553,7 @@ Looking at Leon's response at 14:51, my understanding is that eventually there w
 **Author:** Avrum
 **Date:** 2010-02-01
 
-<<All active pages are treated as if they were one long list >>  
+<\<All active pages are treated as if they were one long list >>  
   
 How does the new system, in any way, take on the spirit of DIT i.e. Knowing that you've completed a full day of work?
 

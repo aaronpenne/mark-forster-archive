@@ -37,7 +37,7 @@ So far I have seven full pages, which total 231 tasks of which 77 remain undone.
 - just as effective (or possibly even more effective)
 
 **Update** on Thursday, June 24, 2021 at 15:47 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments
