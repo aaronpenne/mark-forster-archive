@@ -29,7 +29,7 @@ Other Python files in the root belong to the first crawl in 2025 and are no long
 
 ```bash
 gem install jekyll -v 3.10.0
-gem install minima kramdown-parser-gfm jekyll-feed jekyll-seo-tag jekyll-sitemap webrick
+gem install kramdown-parser-gfm jekyll-feed jekyll-seo-tag jekyll-sitemap webrick
 jekyll serve
 
 pip install beautifulsoup4 lxml
