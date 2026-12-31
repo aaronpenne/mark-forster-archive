@@ -75,7 +75,7 @@ class Capture:
             status, ctype, final, body = self.request(ROOT + url)
             if status == 429 or b"429 Too Many Requests" in body[:1500]:
                 pause = 60 * 2 ** min(attempt, 2)
-                self.delay = min(self.delay + 1, 12)
+                self.delay = min(self.delay + 0.5, 8)
                 self.calm = 0
                 print(f"throttled, waiting {pause}s, then {self.delay:.1f}s apart", flush=True)
                 time.sleep(pause)
@@ -99,7 +99,7 @@ class Capture:
             f.write(json.dumps(row) + "\n")
         self.done[url] = row
         self.calm += 1
-        if self.calm % 40 == 0:
+        if self.calm % 20 == 0:
             self.delay = max(self.delay - 0.5, self.fastest)
         return body if status == 200 else b""
 
