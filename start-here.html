@@ -9,7 +9,9 @@ permalink: /start-here/
 
 <h2>Who he was</h2>
 <p>Mark Forster was a British writer on time management and a former life coach. He began working out his own methods because he wanted to leave his job and coach full time, and <a href="{{ '/2016/02/28/get-everything-done-and-still-have-time-to-play/' | relative_url }}">the books he read didn’t help him enough</a>. His own books include <i>Get Everything Done and Still Have Time to Play</i>, <i>How to Make Your Dreams Come True</i>, <i>Do It Tomorrow</i> and <i>Secrets of Productive People</i>.</p>
-<p>From 2006 he used his blog to invent and test time management systems in public, with readers trying them alongside him and arguing in the comments. He died in October 2025.</p>
+<p>From 2006 he used his blog to invent and test time management systems in public, with readers trying them alongside him and arguing in the comments. He died on 12 October 2025.
+{%- assign news = site.posts | where: 'path', '_posts/2025-10-14-rest-in-peace-mark-forster.html' | first %}
+{%- if news %} You can read <a href="{{ news.url | relative_url }}">his son’s announcement</a> on the blog.{% endif %}</p>
 
 <h2>His main ideas</h2>
 {% include reading-list.html items=site.data.start_here.core %}

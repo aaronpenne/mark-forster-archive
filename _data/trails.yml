@@ -1,4 +1,5 @@
-# Reading lists for the topic trails page. `post` is the file name in _posts/ without ".md".
+# Reading lists for the topic trails page. `post` is the file name in _posts/ without its extension.
+# A post that is not in the archive yet is left out.
 # `systems` (optional) lists ids from systems.yml.
 - id: procrastination
   title: Procrastination
@@ -11,6 +12,8 @@
       note: Timed bursts that start at five minutes and grow by five each time.
     - post: 2007-10-10-panic-stations
       note: What to do when there is so much to do that you can't start on any of it.
+    - post: 2007-04-20-overcome-procrastination-with-checklists
+      note: Break a daunting job into steps, starting with "Write checklist".
     - post: 2008-07-14-the-procrastination-buster-improved
       note: Compare the oldest task with the newest and do whichever is easier. Hard tasks become the easy option.
     - post: 2008-10-05-the-hidden-power-of-procrastination
@@ -19,6 +22,8 @@
       note: For chronic procrastinators. Look for work that challenges you without swamping you, and clear your backlogs.
     - post: 2016-07-10-a-thought-about-procrastination
       note: Mark's theory that each time you pass over a task on a list, you resist it more.
+    - post: 2018-11-18-problem-4-wasting-time
+      note: If you are drifting, write down any task, do it, then write down another.
 - id: resistance
   title: Resistance
   intro: Mark returned to this subject for over fifteen years and changed his mind along the way. Read these in date order to follow his thinking.
@@ -26,6 +31,10 @@
   posts:
     - post: 2007-01-13-the-resistance-principle
       note: Ask "What am I resisting?" and do that. He admits he never managed to keep it up for long.
+    - post: 2009-01-13-reducing-resistance
+      note: Going through a list slowly, again and again, wears resistance down. He suggests scoring it to see for yourself.
+    - post: 2010-09-30-using-resistance-as-a-guide
+      note: You resist what takes you out of your comfort zone, so the things you most resist may be what moves your life forward.
     - post: 2014-01-19-a-new-concept-reducing-resistance-by-randomness
       note: Let a random number choose the next task, and much of the resistance goes.
     - post: 2017-10-09-thoughts-on-the-long-list-making-everything-easy
@@ -33,7 +42,7 @@
     - post: 2018-10-13-problem-3-resistance
       note: What feels like resistance may be your intuition saying "not yet".
     - post: 2022-06-13-resistance-the-key-time-management-concept
-      note: Resistance protects you from taking on too much. Here he says that scanning a list lowers resistance, the opposite of his 2016 theory in the procrastination trail.
+      note: Resistance protects you from taking on too much. He returns to the 2009 idea that scanning a list lowers resistance, the opposite of his 2016 theory in the procrastination trail.
     - post: 2022-06-14-resistance-how-to-make-the-most-of-it-the-resistance-zero-sy
       note: The simple system he built on that idea. Do only what you feel no resistance to at all.
 - id: projects

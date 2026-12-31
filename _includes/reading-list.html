@@ -1,7 +1,12 @@
 <ol class="reading-list">
   {%- for item in include.items %}
-  {%- assign path = item.post | prepend: '_posts/' | append: '.md' %}
-  {%- assign post = site.posts | where: 'path', path | first %}
+  {%- assign path = item.post | prepend: '_posts/' %}
+  {%- assign md = path | append: '.md' %}
+  {%- assign html = path | append: '.html' %}
+  {%- assign post = site.posts | where: 'path', md | first %}
+  {%- unless post %}{% assign post = site.posts | where: 'path', html | first %}{% endunless %}
+  {%- if post %}
   <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %Y" }}</time><br>{{ item.note | smartify }}</li>
+  {%- endif %}
   {%- endfor %}
 </ol>
