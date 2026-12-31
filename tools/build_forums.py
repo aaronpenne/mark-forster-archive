@@ -17,7 +17,7 @@ import sys
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, quote, unquote, urlparse
 
 from bs4 import BeautifulSoup, NavigableString
 
@@ -29,6 +29,19 @@ OWN = re.compile(r"^(www\.)?markforster\.(net|squarespace\.com)$")
 FORUMS = {"forum": "General Forum", "fv-forum": "FV and FVP Forum"}
 KEEP = {"a", "br", "b", "i", "em", "strong", "p", "ul", "ol", "li", "blockquote", "u", "s", "sub", "sup",
         "h2", "h3", "h4", "h5", "h6", "hr", "pre", "code", "table", "tbody", "thead", "tr", "td", "th"}
+# Category numbers used in the original's oldest links.
+CATEGORIES = {
+    "166609": "getting-going-again", "168784": "caffeine", "75353": "getting-to-your-goals", "75905": "dieting",
+    "76372": "brainbuilder-roadtest", "77921": "journalling-road-test", "81951": "note-taking-software",
+    "89062": "fitness", "90409": "resistance-principle", "92107": "advertisement-income",
+}
+# Front pages, by original address.
+FRONTS = {"": "/blog/", "blog": "/blog/", "blog-archive": "/archive/", "forum": "/forum/", "fv-forum": "/fv-forum/"}
+# Posts Mark renamed, which left links to the old address broken on the original.
+RENAMED = {
+    "the-final-version-perfected-fvp.html": "the-final-version-perfected-fvp-instructions-reposted.html",
+    "the-revised-autofocus-system.html": "the-revised-autofocus-system-autofocus-3.html",
+}
 SPAM_ERA = datetime(2025, 3, 1)
 SPAM = re.compile(
     r"\b(viagra|cialis|tramadol|sildenafil|tadalafil|zopiclone?|modafinil|armodafinil|xanax|ambien"
@@ -71,9 +84,17 @@ class Builder:
         self.raw = Path(capture) / "raw"
         rows = map(json.loads, (Path(capture) / "manifest.jsonl").read_text().splitlines())
         self.saved = {r["url"] for r in rows if r["status"] == 200}
+        self.files = {unquote(u): u for u in self.saved if u.startswith(("/storage/", "/picture/"))}
         self.base = baseurl()
         self.blog = blog_paths()
+        self.slugs = defaultdict(list)
+        for path, address in self.blog.items():
+            self.slugs[path.rsplit("/", 1)[1]].append(address)
         self.topics = {"/{}/post/{}".format(*f.stem.rsplit("-", 1)) for f in (REPO / "_topics").glob("*.html")}
+        self.replies = {}
+        for f in (REPO / "_topics").glob("*.html"):
+            for n in re.findall(r'<div class="comment[^>]* id="post(\d+)"', f.read_text(encoding="utf-8")):
+                self.replies[n] = "/{}/post/{}/#post{}".format(*f.stem.rsplit("-", 1), n)
         self.pages = {re.search(r'^permalink: "(.*)"', f.read_text(encoding="utf-8"), re.M)[1]
                       for f in (REPO / "pages").glob("*.html")}
         self.removed = []
@@ -82,25 +103,69 @@ class Builder:
         name = hashlib.sha1(url.encode()).hexdigest() + ".gz"
         return BeautifulSoup(gzip.decompress((self.raw / name).read_bytes()), "lxml")
 
+    def file(self, href):
+        """Archive address of an image or download, if it was saved."""
+        u = urlparse(href.strip())
+        path = unquote(u.path).rstrip(",")
+        if (not u.netloc or OWN.match(u.netloc)) and path in self.files:
+            return self.base + quote(path)
+
+    def display(self, href):
+        """Archive address for the original's old /display/ links."""
+        u = urlparse(href)
+        q = {k: v[0] for k, v in parse_qs(u.query).items()}
+        if "/display/ShowImage" in href:
+            image = re.search(r"imageUrl=([^&']+)", href)
+            return self.file(unquote(image[1])) if image else None
+        if u.netloc and not OWN.match(u.netloc):
+            return None
+        if u.path == "/display/Search":
+            return f"{self.base}/search/?q={quote(q.get('searchQuery', ''))}"
+        if u.path == "/display/ShowJournal":
+            category = CATEGORIES.get(q.get("categoryId"))
+            return f"{self.base}/blog/category/{category}/" if category else f"{self.base}/blog/"
+        if u.path == "/display/ShowPost":
+            return self.link(f"/forum/post/{q.get('postId')}")
+
+    def copy_files(self):
+        """Put every saved image and download at its original address."""
+        for path, url in self.files.items():
+            target = REPO / path.lstrip("/")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            name = hashlib.sha1(url.encode()).hexdigest() + ".gz"
+            target.write_bytes(gzip.decompress((self.raw / name).read_bytes()))
+
     def link(self, href):
+        href = href.strip()
+        if "markforster" in href:
+            href = re.sub(r"""[).,:;"'\]>*/]+$""", "", href)  # punctuation typed after a link
         try:
             u = urlparse(href)
         except ValueError:
             return None
+        if saved := self.file(href) or self.display(href):
+            return saved
         if re.search(r"[<>\s]", href.strip()):
             return None
         if u.scheme not in ("", "http", "https", "mailto") or (not u.scheme and not href.startswith("/")):
             return None
         if u.scheme and not OWN.match(u.netloc):
             return href
-        path = re.sub(r";jsessionid=[^/?]*", "", u.path)
+        path = re.sub(r"\.html/$", ".html", re.sub(r";jsessionid=[^/?]*", "", u.path))
+        if path.strip("/") in FRONTS:
+            return self.base + FRONTS[path.strip("/")]
         if path in self.blog:
             return self.base + self.blog[path]
+        name = path.rsplit("/", 1)[-1]
+        if path.startswith("/blog/") and len(moved := self.slugs.get(RENAMED.get(name, name), ())) == 1:
+            return self.base + moved[0]  # the original changed the post's date and broke its links
         page = path if path.endswith(".html") else path.rstrip("/") + "/"
         if page in self.pages:
             return self.base + page
         if re.match(r"^/(fv-)?forum/post/\d+$", path) and path in self.topics:
             return f"{self.base}{path}/" + (f"#{u.fragment}" if u.fragment else "")
+        if "forum/post/" in path and (number := path.rsplit("/", 1)[1]) in self.replies:
+            return self.base + self.replies[number]
         return ROOT + path + (f"?{u.query}" if u.query else "")
 
     def clean(self, el):
@@ -116,8 +181,10 @@ class Builder:
                 out.append(f"<{node.name}>")
             elif node.name == "img" and "inline-icon" not in node.get("class", []):
                 src = node.get("src", "")
-                src = src if urlparse(src).netloc else ROOT + src
-                out.append(f'<img src="{html.escape(src)}" alt="{html.escape(node.get("alt", ""))}">')
+                if re.search(r"file:|rs6\.net|update_client_images", src):
+                    continue  # a path on the writer's own computer, a tracker, or a broken advert
+                src = self.file(src) or (src if urlparse(src).netloc else ROOT + src)
+                out.append(f'<img src="{html.escape(src)}" alt="{html.escape(node.get("alt", ""))}" loading="lazy">')
             elif node.name in ("iframe", "embed"):
                 if src := self.link(node.get("src", "")):
                     out.append(f'<a href="{html.escape(src)}">Embedded media</a>')
@@ -195,8 +262,8 @@ class Builder:
         return found
 
     def build(self):
-        self.topics = {u for u in self.saved if re.match(r"^/(fv-)?forum/post/\d+$", u) and self.complete(u)}
         self.wanted = self.listed()
+        self.topics = {u for u in set().union(*self.wanted.values()) & self.saved if self.complete(u)}
         out = REPO / "_topics"
         shutil.rmtree(out, ignore_errors=True)
         out.mkdir()
