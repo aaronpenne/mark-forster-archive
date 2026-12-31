@@ -25,7 +25,8 @@ REPO = Path(__file__).resolve().parent.parent
 ROOT = "http://markforster.squarespace.com"
 OWN = re.compile(r"^(www\.)?markforster\.(net|squarespace\.com)$")
 FORUMS = {"forum": "General Forum", "fv-forum": "FV and FVP Forum"}
-KEEP = {"a", "br", "b", "i", "em", "strong", "p", "ul", "ol", "li", "blockquote", "u"}
+KEEP = {"a", "br", "b", "i", "em", "strong", "p", "ul", "ol", "li", "blockquote", "u", "s", "sub", "sup",
+        "h2", "h3", "h4", "h5", "h6", "hr", "pre", "code", "table", "tbody", "thead", "tr", "td", "th"}
 SPAM_ERA = datetime(2025, 3, 1)
 SPAM = re.compile(
     r"\b(viagra|cialis|tramadol|sildenafil|tadalafil|zopiclone?|modafinil|armodafinil|xanax|ambien"
@@ -42,7 +43,7 @@ def baseurl():
 def blog_paths():
     """Original blog path -> address in the archive."""
     found = {}
-    for f in (REPO / "_posts").glob("*.md"):
+    for f in (REPO / "_posts").iterdir():
         head = f.read_text(encoding="utf-8").split("\n---\n")[0]
         url = re.search(r'^original_url: "(.*)"', head, re.M)[1]
         day = re.search(r"^date: (\d{4})-(\d\d)-(\d\d)", head, re.M)
@@ -82,14 +83,23 @@ class Builder:
     def clean(self, el):
         """Keep simple formatting and links; show anything else as its text."""
         out = []
-        for node in el.children:
+        for node in el.children if el else []:
             if isinstance(node, NavigableString):
                 if type(node) is NavigableString:
                     out.append(html.escape(str(node), quote=False))
             elif node.name in ("script", "style"):
                 continue
-            elif node.name == "br":
-                out.append("<br>")
+            elif node.name in ("br", "hr"):
+                out.append(f"<{node.name}>")
+            elif node.name == "img" and "inline-icon" not in node.get("class", []):
+                src = node.get("src", "")
+                src = src if urlparse(src).netloc else ROOT + src
+                out.append(f'<img src="{html.escape(src)}" alt="{html.escape(node.get("alt", ""))}">')
+            elif node.name in ("iframe", "embed"):
+                if src := self.link(node.get("src", "")):
+                    out.append(f'<a href="{html.escape(src)}">Embedded media</a>')
+            elif node.name == "div" and node.find_parent(class_="body"):
+                out.append(f"<div>{self.clean(node)}</div>")
             elif node.name == "a" and (href := self.link(node.get("href", ""))):
                 out.append(f'<a href="{html.escape(href)}">{self.clean(node)}</a>')
             elif node.name in KEEP and node.name != "a":
@@ -118,10 +128,25 @@ class Builder:
                 }
         return title, list(seen.values())
 
+    @staticmethod
+    def stamp(p):
+        return f'{p["date"]:%B} {p["date"].day}, {p["date"].year} at {p["date"].hour}:{p["date"]:%M}'
+
+    def opening(self, title, p):
+        return (f'<article id="{p["id"]}">\n<h1>{html.escape(title)}</h1>\n'
+                f'<p class="meta"><time datetime="{p["date"]:%Y-%m-%d}">{self.stamp(p)}</time>'
+                f' | <b class="author">{html.escape(p["author"])}</b></p>\n'
+                f'<div class="body"><p>{p["html"]}</p></div>\n</article>')
+
+    def reply(self, p):
+        mark = " by-mark" if p["author"] == "Mark Forster" else ""
+        return (f'<div class="comment{mark}" id="{p["id"]}"><div class="body"><p>{p["html"]}</p></div>'
+                f'<p class="signature">{self.stamp(p)} | <b>{html.escape(p["author"])}</b></p></div>')
+
     def is_spam(self, title, post):
         if SPAM.search(title) or SPAM.search(post["text"]) or SPAM.search(post["author"]):
             return post["date"] >= SPAM_ERA or len(SPAM.findall(title + " " + post["text"])) > 2
-        return post["date"] >= SPAM_ERA and "http" in post["html"]
+        return False
 
     def build(self):
         self.topics = {u for u in self.saved if re.match(r"^/(fv-)?forum/post/\d+$", u)}
@@ -146,11 +171,7 @@ class Builder:
             meta = {"title": title or "Untitled", "forum": forum, "forum_title": FORUMS[forum],
                     "started": first["date"].strftime("%Y-%m-%d"), "author": first["author"],
                     "permalink": f"{url}/", "original_url": ROOT + url}
-            body = "\n".join(
-                f'<div class="comment{" by-mark" if p["author"] == "Mark Forster" else ""}" id="{p["id"]}">'
-                f'<div class="body"><p>{p["html"]}</p></div><p class="signature">'
-                f'{p["date"]:%B} {p["date"].day}, {p["date"].year} at {p["date"].hour}:{p["date"]:%M} | '
-                f'<b>{html.escape(p["author"])}</b></p></div>' for p in good)
+            body = "\n".join([self.opening(meta["title"], first), *map(self.reply, good[1:])])
             head = "\n".join(f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in meta.items())
             (out / f"{forum}-{number}.html").write_text(
                 f"---\n{head}\n---\n{{% raw %}}{body.replace('{% endraw %}', '')}{{% endraw %}}\n", encoding="utf-8")

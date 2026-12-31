@@ -6,11 +6,11 @@ An unofficial archive of [markforster.squarespace.com](http://markforster.square
 
 ## What is here
 
-All 1,029 blog posts listed in June 2025, with reader comments, in the look of the original site.
+All 1,031 blog posts we know of, with reader comments, in the look of the original site.
 
 Still being restored from a fresh capture of the original:
 
-- The text of 63 posts, and comments beyond the first 50 on 29 posts
+- Comments beyond the first 50 on 29 posts
 - Links, bold text and images inside many posts
 - Both forums, TM Systems, the Final Version FAQs and the Autofocus instructions
 
@@ -23,6 +23,7 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `_posts/` | Blog posts and comments |
 | `_layouts/`, `_includes/`, `assets/` | Page templates and styling |
 | `tools/capture.py` | Saves untouched copies of the original pages |
+| `tools/build_posts.py` | Rebuilds blog posts from the capture, with links and formatting |
 | `tools/build_forums.py` | Turns captured forum topics into archive pages |
 
 Other Python files in the root belong to the first crawl in 2025 and are no longer used.
@@ -34,6 +35,7 @@ jekyll serve
 
 pip install beautifulsoup4 lxml
 python3 tools/capture.py CAPTURE_DIR        # slow; run again to resume
+python3 tools/build_posts.py CAPTURE_DIR
 python3 tools/build_forums.py CAPTURE_DIR
 ```
 

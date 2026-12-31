@@ -236,7 +236,8 @@ def main():
     try:
         crawl_style(cap)
         for url in Path(args.first).read_text().split() if args.first else []:
-            cap.fetch(url)
+            for n in range(2, last_page(cap.fetch(url)) + 1):
+                cap.fetch(f"{url}?currentPage={n}")
         files, topics = set(), set()
         # The final pages hold the real discussions, so save those first. New spam
         # pushes topics to later pages: moving forward repeats some, but misses none.
