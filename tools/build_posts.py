@@ -69,7 +69,7 @@ class PostBuilder(Builder):
             good = []
             for c in comments:
                 if self.is_spam("", c):
-                    self.removed.append((url, c["id"], c["date"].date(), c["author"], "", c["text"][:120]))
+                    self.removed.append((url, c["id"], c["date"].date()))
                 else:
                     good.append(c)
             title = entry.select_one("h2.title").get_text(" ", strip=True)
