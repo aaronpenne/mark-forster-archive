@@ -18,7 +18,7 @@ import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import unquote, urljoin, urlparse
+from urllib.parse import quote, unquote, urljoin, urlparse
 
 from bs4 import BeautifulSoup
 
@@ -104,7 +104,7 @@ class Capture:
         proxy = os.environ.get("HTTPS_PROXY")
         if proxy:
             cmd += ["--proxytunnel", "-x", proxy]
-        out = subprocess.run(cmd + [url], capture_output=True).stdout
+        out = subprocess.run(cmd + [quote(url, safe="%/:?&=#+,;@!$'()*~")], capture_output=True).stdout
         body, _, tail = out.rpartition(b"\n")
         status, ctype, final, wait = (tail.decode(errors="replace").split("\t") + [""] * 4)[:4]
         return int(status or 0), ctype, final, wait, body

@@ -12,7 +12,7 @@ import sys
 
 from build_forums import REPO, ROOT, Builder
 
-SKIP = re.compile(r"^/$|\?|^/(blog|blog-archive|contact|registration|forum|fv-forum|testy|display|layout|universal)\b|\.\w+$(?<!\.html)")
+SKIP = re.compile(r"^/$|\?|^/(blog|blog-archive|contact|newsletter-subscribe-page|registration|forum|fv-forum|testy|display|layout|universal)\b|\.\w+$(?<!\.html)")
 
 
 class PageBuilder(Builder):

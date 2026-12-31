@@ -5,7 +5,8 @@
 
 Each captured post replaces its file in _posts/. A post is only rebuilt once
 every page of its comments is saved, and never if that would lose text or
-comments the archive already has; those are reported instead.
+comments the archive already has; those are reported instead. Images and
+downloads are copied to their original addresses.
 """
 import html
 import json
@@ -27,7 +28,9 @@ def when(text):
 
 
 def words(markup):
-    return len(re.sub(r"<[^>]+>|[*_\\>#\[\]-]|\(http[^)]*\)", " ", markup).split())
+    """Count words a reader sees, in HTML or in the old Markdown."""
+    text = re.sub(r"<[^>]+>|!\[[^\]]*\]\([^)]*\)|\]\([^)]*\)|^\s*\d+\\?\.\s|\{\{.*?\}\}", " ", markup, flags=re.M)
+    return len(re.findall(r"[^\W_]+", html.unescape(text)))
 
 
 class PostBuilder(Builder):
@@ -111,4 +114,6 @@ class PostBuilder(Builder):
 
 
 if __name__ == "__main__":
-    PostBuilder(sys.argv[1]).build()
+    builder = PostBuilder(sys.argv[1])
+    builder.build()
+    builder.copy_files()
