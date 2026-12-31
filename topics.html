@@ -1,0 +1,19 @@
+---
+layout: default
+title: Topic trails
+permalink: /topics/
+---
+<h1>Topic trails</h1>
+<p>Short reading lists that take you through Mark’s posts on one subject. The choice of posts and the notes beside them are ours. The posts are his.</p>
+<ul>
+  {%- for trail in site.data.trails %}
+  <li><a href="#{{ trail.id }}">{{ trail.title }}</a></li>
+  {%- endfor %}
+</ul>
+{%- for trail in site.data.trails %}
+<section class="trail">
+  <h2 id="{{ trail.id }}">{{ trail.title }}</h2>
+  <p>{{ trail.intro | smartify }}</p>
+  {% include reading-list.html items=trail.posts %}
+</section>
+{%- endfor %}

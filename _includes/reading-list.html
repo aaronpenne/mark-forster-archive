@@ -1,0 +1,7 @@
+<ol class="reading-list">
+  {%- for item in include.items %}
+  {%- assign path = item.post | prepend: '_posts/' | append: '.md' %}
+  {%- assign post = site.posts | where: 'path', path | first %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %Y" }}</time><br>{{ item.note | smartify }}</li>
+  {%- endfor %}
+</ol>
