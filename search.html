@@ -1,0 +1,25 @@
+---
+layout: guide
+title: Search
+description: Search every post and comment in the archive of Mark Forster’s blog. Spelling mistakes are fine.
+permalink: /search/
+---
+<h1>Search</h1>
+<form class="search" id="search" role="search" data-root="{{ '/' | relative_url }}">
+  <div class="search-row">
+    <input type="search" name="q" aria-label="Search the archive" placeholder="Search the archive" autocomplete="off">
+    <button>Search</button>
+  </div>
+  <div class="search-row">
+    <label>In <select name="in"><option value="">Everything</option><option value="posts">Posts</option><option value="comments">Comments</option><option value="forum">Forum</option></select></label>
+    <label>Year <select name="year"><option value="">Any</option></select></label>
+    <label>System <select name="system"><option value="">Any</option></select></label>
+    <label>Order <select name="sort"><option value="">Best match</option><option value="new">Newest</option><option value="old">Oldest</option></select></label>
+    <label><input type="checkbox" name="mark" value="1"> Only Mark’s own words</label>
+  </div>
+</form>
+<noscript><p>Search needs JavaScript. The <a href="{{ '/archive/' | relative_url }}">archive page</a> lists every post.</p></noscript>
+<p id="search-status" role="status"></p>
+<div id="search-results"></div>
+<p><button id="search-more" hidden>Show more</button></p>
+<script src="{{ '/assets/search.js' | relative_url }}" defer></script>

@@ -8,7 +8,7 @@ An unofficial archive of Mark Forster's productivity blog, preserving his influe
 
 The site has two parts:
 
-- **The guide**, at the front, was written for this archive. [Systems](https://aaronpenne.github.io/mark-forster-archive/systems/) says which system fits which situation, compares them and shows when each appeared.
+- **The guide**, at the front, was written for this archive. [Systems](https://aaronpenne.github.io/mark-forster-archive/systems/) says which system fits which situation, compares them and shows when each appeared. [Search](https://aaronpenne.github.io/mark-forster-archive/search/) covers every post and comment, forgives spelling mistakes and filters by year, system or Mark's own words.
 - **[The original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)** is the copy of Mark's site.
 
 ## 📚 Key Topics & Systems
@@ -55,6 +55,8 @@ _data/systems.yml        Facts about each system
 _data/guide_nav.yml      The guide's menu and home page cards
 index.html, systems.html The guide's home page and systems index
 _systems/                One page per system
+search.html, assets/search.js  The search page
+assets/search/           Search index, made by tools/build_search.py
 tools/capture.py         Saves untouched copies of the original pages
 ```
 
@@ -71,6 +73,13 @@ jekyll serve
 
 # Build for production
 jekyll build
+```
+
+### Updating Search
+Rebuild the index after posts, comments, forum pages or `_data/systems.yml` change, and commit the result:
+```bash
+pip install PyYAML
+jekyll build && python3 tools/build_search.py
 ```
 
 ### Content Format

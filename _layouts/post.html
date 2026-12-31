@@ -31,7 +31,7 @@ layout: default
   {%- assign name = who[0] | strip -%}
   {%- assign full = head | append: '</p>' -%}
   {%- assign text = block | remove_first: full | strip %}
-  <div class="comment{% if name == 'Mark Forster' %} by-mark{% endif %}">
+  <div class="comment{% if name == 'Mark Forster' %} by-mark{% endif %}" id="c{{ forloop.index }}">
     <div class="body">{{ text }}</div>
     <p class="signature">{{ who[1] | strip | date: "%B %-d, %Y" }} | <b>{{ name }}</b></p>
   </div>

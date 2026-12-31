@@ -41,6 +41,6 @@ exclude:
   - tools/
   - "*.py"
   - "*.log"
-  - "*.json"
+  - blog_post_urls.json
   - venv/
   - __pycache__/

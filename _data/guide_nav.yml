@@ -2,3 +2,6 @@
 - title: Systems
   url: /systems/
   about: "Every system in brief: which one fits your situation, how they compare, and when each one appeared."
+- title: Search
+  url: /search/
+  about: "Find anything in the posts and comments, even with a spelling mistake. Filter by year, system or Mark’s own words."
