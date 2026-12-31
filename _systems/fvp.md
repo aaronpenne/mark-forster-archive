@@ -19,9 +19,15 @@ If you can’t do the first task now, write it at the end and start from the nex
 
 ## What “want” means
 
-It is left undefined on purpose. You may want to do one thing more than another for many reasons, and all of them count ([2021](/2021/11/16/the-final-version-perfected-fvp-instructions-reposted/)).
+It is left undefined on purpose. You may want to do one thing more than another for many reasons, and all of them count ([2021](/2021/11/16/the-final-version-perfected-fvp-instructions-reposted/)). Don’t treat it as a decision each time. Mark compared it to tossing a coin: the dotted task is the result, and you keep to it unless you really want to change it ([2015](/fv-forum/post/2530058/#post2530771)). If the question gives you trouble, answer “nothing” and do the tasks in the order they are written, making an exception only when you really want to ([2015](/fv-forum/post/2530058/#post2530579)).
 
-Mark tried other questions in 2015, such as “What am I resisting less than x?” and “What should be done before x?” ([2015](/fv-forum/post/2532623/#post2532841), [2015](/fv-forum/post/2533337/#post2533337)). By October he preferred the one from the Final Version, “What do I want to do before x?”, and in 2018 it was still his choice ([2015](/fv-forum/post/2549358/#post2549412), [2018](/forum/post/2721471/#post2721556)).
+It helps to know your top three or four priorities, in order. They are there to guide your choices, not to sort tasks by ([2015](/fv-forum/post/2518514/#post2518853)).
+
+Mark tried other questions in 2015, such as “What am I resisting less than x?” and “What should be done before x?” ([2015](/fv-forum/post/2532623/#post2532841), [2015](/fv-forum/post/2533337/#post2533337)). By October he preferred the one from the Final Version, “What do I want to do before x?”, and in 2018 it was still his choice ([2015](/fv-forum/post/2549358/#post2549412), [2018](/forum/post/2721471/#post2721556)). He suggested other questions for particular needs:
+
+- **Several deadlines at once.** “What is more urgent than x?” Judge urgency by when you need to start, not when you need to finish ([2018](/forum/post/2715250/#post2715327)).
+- **Tasks you have been avoiding.** “What am I resisting more than x?” ([2020](/forum/post/2764273/#post2764278))
+- **Small things you have neglected.** “What’s easier than x?” After one day with it in 2015, Mark had done many jobs that build up without regular attention ([2015](/fv-forum/post/2544780/#post2545088)).
 
 By 2020 Mark had stopped using the question. He dotted whatever stood out, while keeping in mind how long it would take to get back to the earlier dots ([2020](/2020/08/02/which-is-the-best-system/#comments:~:text=Not%20at%20the%20moment%2C%20no)). He found this the best and quickest way ([2020](/2020/08/02/which-is-the-best-system/)).
 
@@ -46,8 +52,9 @@ On paper, keep the list on one or two sheets so that you can see all the dots at
 - **Skip what you know.** If you are sure that nothing further down will stand out, or you want to finish the dotted tasks first, you needn’t look to the end ([2015](/fv-forum/post/2509559/#post2516799), [2015](/fv-forum/post/2509559/#post2517294)).
 - **For a meeting or any fixed time,** write everything to do with it at the end of the list, in any order. You will stay there until it is done ([2015](/fv-forum/post/2532623/#post2533442)).
 - **Check the oldest tasks.** If they are unimportant, they are where they should be. If they matter and you are resisting them, choose fewer tasks each time and weed the list ([2015](/fv-forum/post/2514204/#post2524199)).
+- **Check the day.** In the morning, write down the four or five things you most want to achieve. In the evening, see whether you did them ([2015](/fv-forum/post/2506545/#post2506675)).
 
-Most of the choosing happens near the end of the list, where your daily tasks, current projects and new work are. The beginning becomes a store that you visit when a big project is finished ([2015](/forum/post/2549535/#post2549619)). If you have more on the list than you can do, some of it will never get done. This differs from [Autofocus](/systems/af1/), which makes you do, dismiss or delete every task ([2015](/fv-forum/post/2514204/#post2524199)).
+Most of the choosing happens near the end of the list, where your daily tasks, current projects and new work are. The beginning becomes a store that you visit when a big project is finished ([2015](/forum/post/2549535/#post2549619)). If you have more on the list than you can do, some of it will never get done. Look over the early pages now and then, and weed them, because deciding against a task frees energy ([2015](/fv-forum/post/2519051/#post2528534)). This differs from [Autofocus](/systems/af1/), which makes you do, dismiss or delete every task ([2015](/fv-forum/post/2514204/#post2524199)).
 
 ## Why it works
 
@@ -61,5 +68,7 @@ Most of the choosing happens near the end of the list, where your daily tasks, c
 The weak point is a long list. In 2016 Mark said it tends to grow beyond what you can do, and that he had found no answer except ruthless weeding ([2016](/2016/02/10/effect-on-the-brain/#comments:~:text=The%20problem%20with%20FVP)). In 2017 he added that a very long list is slow to go through, and that dots make you less flexible ([2017](/2017/10/04/thoughts-on-the-long-list-preliminary-what-system-to-use/#comments:~:text=with%20a%20very%20long%20long%20list%20it%20becomes%20very%20slow)). [Fast FVP](/systems/fast-fvp/) and [No-Question FVP](/systems/nq-fvp/) were attempts to speed it up.
 
 In December 2015 Mark tried it in reverse. You dot one “current initiative”, look from the end of the list towards the beginning, and do the dotted tasks on the way back. When you have worked on the current initiative, write it again at the end with a dot, until it is finished. It soon finished projects that had hung around for months ([2015](/fv-forum/post/2563635/#post2563635)). He thought it an excellent system but moved on to something else ([2016](/fv-forum/post/2568360/#post2568942)).
+
+In January 2016 he tested a way to keep the list to one day’s work. You add one new task at a time and do it next, and each evening you delete whatever you haven’t worked on since the day before. A deleted task can come back as a new one ([2016](/fv-forum/post/2568360/#post2568360), [2016](/fv-forum/post/2568360/#post2571110)). He soon stopped, and then said that perhaps he should have kept going a bit longer ([2016](/fv-forum/post/2568360/#post2569048)).
 
 In 2020, after months of comparing, he came back to it. He chose it over [Simple Scanning](/systems/simple-scanning/) because it is less boring and pushes both old and started tasks forward. A long list of any kind needs time to settle, so don’t keep changing systems ([2020](/2020/08/02/which-is-the-best-system/)).

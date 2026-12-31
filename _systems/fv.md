@@ -20,11 +20,11 @@ If you can’t do the first task now, for example because of the time of day or 
 
 Keep the whole question, including the “before”. If it slips into “What do I want to do now?” your chains will be too long ([2012](/fv-forum/post/1789968/#post1790481)). Don’t ask it of every task either. Move quickly down the list until something catches your eye ([2012](/fv-forum/post/1759452/#post1760206)).
 
-Mark tried “What is more urgent than x?” and “What needs to be done before x?” and found that neither lasted ([2012](/fv-forum/post/1770903/#post1772756)).
+Mark tried “What is more urgent than x?” and “What needs to be done before x?” and found that neither lasted ([2012](/fv-forum/post/1770903/#post1772756)). In April 2014 he thought that “need” matters more than “want”, and that the way to judge it is by urgency, which is also the quickest to answer ([2014](/fv-forum/post/2333972/#post2334156)).
 
 ## Length of the chain
 
-Fewer is better. Aim for about five tasks, or an hour’s work ([2017](/2017/04/24/systematic-next-hour/#comments:~:text=1.%20FV%20has%20always%20been%20intended)). You should get through at least three chains a day ([2012](/fv-forum/post/1838603/#post1838668)).
+Fewer is better. Aim for about five tasks, or an hour’s work ([2017](/2017/04/24/systematic-next-hour/#comments:~:text=1.%20FV%20has%20always%20been%20intended)). You should get through at least three chains a day ([2012](/fv-forum/post/1838603/#post1838668)). You can adjust two things to suit your work: how many tasks you dot, and how long you spend on each. Mark kept both fairly low ([2022](/forum/post/2787836/#post2788037)).
 
 The end of the day doesn’t matter. Carry on with the same chain in the morning, unless you have been away so long that it no longer makes sense ([2012](/fv-forum/post/1789968/#post1790481)). Mark usually looked down the list from the last dotted task first thing, to see if anything needed adding ([2012](/fv-forum/post/1758312/#post1764686)).
 
@@ -63,3 +63,5 @@ In 2012 Mark called it the best system he had ever used ([2017](/2017/04/24/syst
 The main complaint was that people came to resist the first task on the list ([2021](/forum/post/2783454/#post2783471)). As the easier ones get done, each new first task is harder than the last, until you reach one you can’t face. Among Mark’s remedies were to work on it for 15 seconds, to break it into smaller pieces, or to do, defer or delete it ([2022](/fv-forum/post/2787985/#post2787988)).
 
 He still called it an excellent system in 2015, but advised new readers to start with [the Final Version Perfected](/systems/fvp/). It is easier, builds up less resistance and deals better with urgent work ([2015](/fv-forum/post/2549358/#post2549412)).
+
+He came back to it later. In January 2022 he described the nearest he could get to an ideal long list, and saw that it was the Final Version with one addition. You dot three to five tasks after the first, and when you come to the first task you do, defer or delete it ([2022](/forum/post/2787836/#post2788009)). In August 2024 he was using the Final Version himself, and recommended it to someone with far too many project ideas ([2024](/forum/post/2798488/#post2798551)).
