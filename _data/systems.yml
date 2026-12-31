@@ -97,7 +97,7 @@
   family: autofocus
   how: "One long list. Work back from the end until a task stands out. The oldest tasks are dismissed if ignored for a day."
   good: "Many urgent tasks"
-  watch: "Neglects old and difficult tasks"
+  watch: "Neglects old and hard tasks"
   quote: "However if I was put into a situation where I had to juggle a lot of urgent tasks, I would certainly consider it as a method of keeping them under control."
   src: /2011/01/25/review-of-the-systems-autofocus-2/
   links:
@@ -128,7 +128,7 @@
   date: 2009-09-05
   family: autofocus
   how: "Draw a line under the list. Circle the old part until nothing stands out, then pass once through the new part."
-  good: "Urgent and difficult tasks on one list"
+  good: "Urgent and hard tasks on one list"
   watch: "Hard tasks can wait a long time in the new part"
   quote: "AF4 is probably the most generally effective of the four Autofocus systems."
   src: /2011/01/25/review-of-the-systems-autofocus-4/
@@ -258,7 +258,7 @@
   aka: ["ASEM", "Halving"]
   date: 2013-05-20
   family: long
-  how: "Do any task. The gap splits the list in two. Do one task from each part, and so on."
+  how: "Do any task. It splits the list in two. Do one task from each part. Keep splitting."
   good: "Long lists"
   watch: "Hard tasks are left once the easy ones are done"
   quote: "It can cope with a large amount of work. In fact the bigger the list, the better it works."
@@ -288,7 +288,7 @@
   date: 2013-06-13
   family: autofocus
   how: "AF4, but unfinished tasks stay in the old list until done."
-  good: "Finishing difficult tasks"
+  good: "Finishing hard tasks"
   watch: "Eleven rules"
   quote: "It ensures that the difficult tasks - the ones that you tend to procrastinate over - get done, done quickly and done well."
   src: /2013/06/13/the-ultimate-time-management-system/
@@ -305,7 +305,7 @@
   date: 2013-10-29
   family: long
   how: "Choose between the first and last tasks. After the last, work backwards until you do the first."
-  good: "Reaching difficult tasks"
+  good: "Reaching hard tasks"
   watch: "List only what you can do now"
   quote: "you will fairly quickly reach even the most difficult task."
   src: /2013/10/29/the-georgette-heyer-task-management-system/
@@ -368,7 +368,7 @@
   when: "2015, book"
   family: short
   how: "Write five tasks. Work round them until two are left. Add three more."
-  good: "Difficult tasks"
+  good: "Hard tasks"
   watch: "No master list"
   quote: "This is pretty much a brute force method for getting difficult tasks done."
   quote_about: "on the 2/1 Hammer"
@@ -397,7 +397,7 @@
   date: 2016-04-13
   family: short
   how: "Write down a task and do it at once. Re-enter it if there is more to do today. Start a new list each day."
-  good: "Seeing what you really do"
+  good: "Seeing what you do each day"
   watch: "Mark tried several versions"
   quote: "The effect of writing it down before you do it is to make you think about what you are going to do next rather than drift into it."
   src: /2016/04/13/no-list-types-ii-entry-by-doing/
