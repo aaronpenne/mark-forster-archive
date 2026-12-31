@@ -105,6 +105,29 @@ footer { margin-top: 64px; padding: 20px 0; border-top: 1px solid var(--line); c
   .timeline td:has(ul)::before { content: attr(data-family); display: block; margin-top: 8px; color: var(--secondary); }
 }
 
+.search, .result { max-width: 680px; }
+.search input[type="search"], .menus select { width: 100%; min-height: 44px; border: 0; border-radius: 10px; background: var(--fill); color: inherit; font: inherit; }
+.search input[type="search"] { padding: 0 14px; }
+.scope { display: flex; margin: 12px 0; padding: 2px; border-radius: 9px; background: var(--fill); font-size: 0.9375rem; }
+.scope label { flex: 1; display: block; min-height: 0; margin: 0; text-align: center; }
+.scope label[hidden] { display: none; }
+.scope input { position: absolute; opacity: 0; }
+.scope span { display: block; padding: 9px 2px; border-radius: 7px; cursor: pointer; }
+.scope :checked + span { background: var(--bg); font-weight: 600; box-shadow: 0 1px 3px rgb(0 0 0 / 0.2); }
+.scope :focus-visible + span { outline: 3px solid var(--link); }
+.menus { display: flex; gap: 8px; }
+.menus select { flex: 1; min-width: 0; padding: 0 6px; font-size: 0.9375rem; }
+.result { padding: 14px 0; border-top: 1px solid var(--line); overflow-wrap: break-word; }
+.result h2 { margin: 0 0 2px; font-size: 1.0625rem; font-weight: 600; }
+.result p { margin: 0; }
+.hit + .hit { margin-top: 12px; }
+.source, #search-status { color: var(--secondary); font-size: 0.9375rem; }
+.result button { padding: 0; background: none; color: var(--link); font-size: 0.9375rem; font-weight: 400; }
+mark { border-radius: 3px; background: #ffe58a; color: #000; }
+@media (prefers-color-scheme: dark) {
+  .scope :checked + span { background: #636366; }
+}
+
 /* A page with rule cards prints only the cards: the ticked ones, or all of them if none is ticked. */
 @media print {
   @page { margin: 12mm; }
