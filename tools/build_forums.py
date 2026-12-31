@@ -37,6 +37,13 @@ SPAM = re.compile(
     r"|escorts?|togel|slot gacor|replica watches|ordonnance|senza ricetta|sin receta|rezeptfrei)\b"
     r"|WA 08\d\d", re.I)
 
+# Only applied to posts since the spam began: investment scams, and posts that are nothing but a link.
+LATE_SPAM = re.compile(r"(stolen|lost|recover\w*)\W+(my |your |their )?(crypto|bitcoin|funds)|pocket option", re.I)
+
+
+def only_link(text):
+    return "http" in text and not re.sub(r"<[^>]*>|https?://\S+|\W", "", text)
+
 
 def baseurl():
     return re.search(r'^baseurl: "(.*)"', (REPO / "_config.yml").read_text(), re.M)[1]
@@ -154,6 +161,8 @@ class Builder:
                 f'<p class="signature">{self.stamp(p)} | <b>{html.escape(p["author"])}</b></p></div>')
 
     def is_spam(self, title, post):
+        if post["date"] >= SPAM_ERA and (LATE_SPAM.search(post["text"]) or only_link(post["text"])):
+            return True
         if SPAM.search(title) or SPAM.search(post["text"]) or SPAM.search(post["author"]):
             return post["date"] >= SPAM_ERA or len(SPAM.findall(title + " " + post["text"])) > 2
         return False
