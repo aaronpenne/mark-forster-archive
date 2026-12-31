@@ -72,6 +72,8 @@ class Builder:
             u = urlparse(href)
         except ValueError:
             return None
+        if re.search(r"[<>\s]", href.strip()):
+            return None
         if u.scheme not in ("", "http", "https", "mailto") or (not u.scheme and not href.startswith("/")):
             return None
         if u.scheme and not OWN.match(u.netloc):

@@ -19,6 +19,8 @@
     <ul class="wrap">
       <li><a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a></li>
       <li><a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>Archive</a></li>
+      <li><a href="{{ '/fv-forum/' | relative_url }}"{% if page.forum == 'fv-forum' %} aria-current="page"{% endif %}>FV/FVP Forum</a></li>
+      <li><a href="{{ '/forum/' | relative_url }}"{% if page.forum == 'forum' %} aria-current="page"{% endif %}>General Forum</a></li>
       <li><a href="{{ '/final-version-faqs/' | relative_url }}"{% if page.url contains '/final-version-faqs/' %} aria-current="page"{% endif %}>Final Version FAQs</a></li>
       <li><a href="{{ '/tm-systems/' | relative_url }}"{% if page.url == '/tm-systems/' %} aria-current="page"{% endif %}>TM Systems</a></li>
     </ul>
