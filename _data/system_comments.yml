@@ -8,7 +8,7 @@ resistance-principle:
     date: 2020-11-05
 
 dit:
-  - topic: "The balance that makes it work"
+  - topic: "Work done must equal work coming in"
     text: "\"The average amount of work done each day must equal the average amount of work that comes in each day\". So it doesn't matter if you are here all day one day and away for half the next. You must still be able to catch up with your work within a few days - five days is about right.\nNote that this does not mean that you can permanently lag behind for five days - it means that you must succeed in getting completely up-to-date within five days.\nIf you can't, then you must face up to the reality that you have more work coming in than you can deal with, and cut back your commitments."
     post: /2008/07/24/dit-and-focus/
     date: 2013-10-06
@@ -86,7 +86,7 @@ af1:
     post: /2018/09/08/top-10-things-to-remember-when-using-the-long-list/
     date: 2018-09-10
     later: true
-  - topic: "2021: dismissal is the easy way out"
+  - topic: "2021: dismissal makes Autofocus easier"
     text: "Dismissal is not intended to be tough. It's actually a let out, which makes Autofocus less tough than Simple Scanning, not more.\nIn Simple Scanning (if you're like me) you will end up with some tasks which simply never move. You are therefore faced with a choice of either a) forcing yourself to do them, b) leaving them on the list as a constant reproach to your lack of willpower, or c) deleting them. None of these are pleasant alternatives.\nAutofocus gives you a much easier way to do it. The task (with its page) is automatically removed from the active list, but kept in reserve so you can at any time decide to reinstate it."
     post: /2021/05/10/revisiting-autofocus/
     date: 2021-05-11
@@ -134,7 +134,7 @@ af3:
     text: "My concern is simply that people don't make the system so complicated that they start resisting it, or spend more time on the system than they do on the work!"
     post: /2009/07/28/the-revised-autofocus-system-autofocus-3/
     date: 2009-07-29
-  - topic: "The oldest tasks go on notice"
+  - topic: "Reviewing the oldest tasks"
     text: "The idea is to put the oldest task(s) on the list under notice for review. If you then do them that day - fine. If not they are removed from the active list and can only be put back on it after being formally reviewed."
     post: /2009/07/28/the-revised-autofocus-system-autofocus-3/
     date: 2009-07-31
@@ -480,7 +480,7 @@ bounce:
     text: "I will scan until I have penetrated well into where the next group of tasks is situated. That means that I don't have to scan all the way to the end of the list when I reverse direction."
     post: /2017/02/15/this-one/
     date: 2017-02-17
-  - topic: "Turning points"
+  - topic: "Small tasks as turning points"
     text: "I always make sure I have some really small tasks on the list whose main function is to act as turning points in just those circumstances."
     post: /2017/03/03/report-on-progress/
     date: 2017-03-04
@@ -492,7 +492,7 @@ bounce:
     text: "It's good with any \"catch-all\" system to have a task \"Weed List\"."
     post: /2017/02/23/what-to-give-up-for-lent/
     date: 2017-02-27
-  - topic: "2017: good at sifting, but still looking"
+  - topic: "2017: good at sifting, but he wants better"
     text: "Although The Bounce is probably among the best of my existing systems at doing this, I've always been looking for something that does it better."
     post: /2017/02/15/this-one/
     date: 2017-02-26
@@ -507,7 +507,7 @@ nq-fvp:
     text: "I try to have all current work on it, but I let it build up as I go along, rather than try and write everything down in one go - another instance of reducing mental effort wherever possible.\nDotted tasks are carried over."
     post: /2017/04/29/no-question-fvp/
     date: 2017-05-01
-  - topic: "What the method still does"
+  - topic: "What the algorithm does"
     text: "There is still an algorithm in NQ-FVP. It's just that there isn't any question. The effect of the algorithm is to draw you inexorably towards the first active task on the list."
     post: /2022/05/02/some-aspects-of-nq-fvp-part-3/
     date: 2022-05-04
@@ -645,7 +645,7 @@ two-list-af2:
     date: 2021-01-26
 
 girkir:
-  - topic: "The two halves of the name"
+  - topic: "What each half of the name means"
     text: "1) Get it right. When a task or project is added to the list it's essential to get it up-to-date as quickly as possible. How long this will take will vary enormously, but you need to give it whatever it takes.\n2) Keep it right. It's easier to keep a project up to date by working on it in short bursts, rather than in one huge session.\nIf you concentrate on both these things, you won't go far wrong."
     post: /2021/02/11/get-it-right-and-keep-it-right-revised-instructions/
     date: 2021-02-19
