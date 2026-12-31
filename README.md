@@ -10,7 +10,7 @@ An unofficial archive of [markforster.squarespace.com](http://markforster.square
 - **[General Forum](https://aaronpenne.github.io/mark-forster-archive/forum/)** and **[FV and FVP Forum](https://aaronpenne.github.io/mark-forster-archive/fv-forum/)**: topics and replies, without the later spam. Removed posts are listed in `tools/removed-spam*.tsv`.
 - **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each. Added later, and labelled so.
 - **[Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/)** and **[Topics](https://aaronpenne.github.io/mark-forster-archive/topics/)**: an introduction, and posts by subject. Added later, and labelled so.
-- **[Search](https://aaronpenne.github.io/mark-forster-archive/search/)**: every post, comment and page. It allows for misspellings. Added later, and labelled so.
+- **[Search](https://aaronpenne.github.io/mark-forster-archive/search/)**: every post, comment, page and forum topic. It allows for misspellings. Added later, and labelled so.
 
 Still being restored from a fresh capture of the original:
 
