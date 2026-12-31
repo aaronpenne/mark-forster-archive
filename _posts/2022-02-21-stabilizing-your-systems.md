@@ -87,7 +87,7 @@ I never could get the Noguchi system to work with single documents, but I have b
   
 Another way I use it is with the icons on my desktop. The apps I use the most gravitate to the left side of the screen.  
   
-And what answer did I get from keeping the list of time management methods? The winner by a long way was NQ-FVP <http://markforster.squarespace.com/blog/2017/4/29/no-question-fvp.html> . No other system came anywhere near it.  
+And what answer did I get from keeping the list of time management methods? The winner by a long way was NQ-FVP [http://markforster.squarespace.com/blog/2017/4/29/no-question-fvp.html]({{ site.baseurl }}/2017/04/29/no-question-fvp/) . No other system came anywhere near it.  
   
 I am experimenting with a small amendment to NQ-FVP at the moment. Too early to say if it works yet, but if it does I will publish the result as a blog post.
 

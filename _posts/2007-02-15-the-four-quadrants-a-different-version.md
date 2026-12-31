@@ -100,7 +100,7 @@ Hi, Victoria
   
 If you already know what "the one thing I really wanted to get to" is, then why not just do it?   
   
-You might also find helpful my latest comment to Alessandro at <http://www.markforster.net/display/ShowPost?moduleId=821779&discussionId=15242&postId=193890#post200195> .
+You might also find helpful my latest comment to Alessandro at <http://markforster.squarespace.com/display/ShowPost?moduleId=821779&discussionId=15242&postId=193890#post200195> .
 
 ---
 
@@ -179,10 +179,10 @@ I still prefer these quadrants over Covey's for making decisions about what is i
 
 I'm glad I got around to responding to Sagar on this, because it allowed me go back and read Mark's excellent discussion at the top of this thread. ("... the thing you should do first is what you are resisting the most.")  
   
-Also, <<The result is that a lot of things that don’t have to be done get done, while a lot of things that do have to be done don’t get done. Sound familiar?>>  
+Also, <\<The result is that a lot of things that don’t have to be done get done, while a lot of things that do have to be done don’t get done. Sound familiar?>>  
   
 Sagar Jhobalia said:   
-<<It is an interesting thought. A mobile phone app for the same would help implementing this.The traditional todo apps have the tasks organized by date and simple priority.>>  
+<\<It is an interesting thought. A mobile phone app for the same would help implementing this.The traditional todo apps have the tasks organized by date and simple priority.>>  
   
 There is one! It is called Priority Matrix, by Appfluence LLC.  
   

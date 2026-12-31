@@ -85,6 +85,6 @@ I will certainly use your "No Option" technique... as I have been using your tim
 
 Thanks Vijay. In the book I recommend that you revise your vision weekly. This keeps it alive and makes sure that it still fits you!  
   
-(You can read about "How to Make Your Dreams Come True" at <http://www.markforster.net/how-to-make-your-dreams-come-t/> )
+(You can read about "How to Make Your Dreams Come True" at <http://markforster.squarespace.com/how-to-make-your-dreams-come-t/> )
 
 ---

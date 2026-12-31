@@ -136,7 +136,7 @@ It's not really a problem. The answer is never to leave the list with your curre
 
 UMOarsman:  
   
-<<just curious how this new idea handles urgent tasks. It would seem that, the more sections that are added as the list progresses, the more difficult it would be to action newer items. Has this been an issue for you? >>  
+<\<just curious how this new idea handles urgent tasks. It would seem that, the more sections that are added as the list progresses, the more difficult it would be to action newer items. Has this been an issue for you? >>  
   
 If by "urgent task" you mean something that needs to be done by a specific time that day, then you would be best doing that out of sequence. However I've found that the method is very good at preventing tasks from becoming urgent because it forces you to deal with them reasonably quickly.
 
@@ -314,7 +314,7 @@ Mark, thank you for sharing another idea that is helpful in understanding how to
 
 Mark wrote:  
   
-<<ReaSon:  
+<\<ReaSon:  
   
 << I was wondering, would you do the Speed Test of this ASEM? >>  
   
@@ -331,7 +331,7 @@ Yes, ASEM = Another Simple and Effective Method
   
 And the Speed Test, is the same you have done for FV  
   
-<http://markforster.squarespace.com/blog/2011/9/24/speed-of-the-new-system.html>
+[http://markforster.squarespace.com/blog/2011/9/24/speed-of-the-new-system.html]({{ site.baseurl }}/2011/09/24/speed-of-the-new-system/)
 
 ---
 

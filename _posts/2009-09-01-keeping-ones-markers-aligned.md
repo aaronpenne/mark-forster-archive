@@ -190,6 +190,6 @@ Interesting! Looking forward to see how it plays out!
 **Date:** 2017-12-31
 
 For future reference, Mark started posting on the new system mentioned above here:  
-<http://markforster.squarespace.com/blog/2017/12/30/testing-an-hitm-system-1.html>
+[http://markforster.squarespace.com/blog/2017/12/30/testing-an-hitm-system-1.html]({{ site.baseurl }}/2017/12/30/testing-an-hitm-system-1/)
 
 ---

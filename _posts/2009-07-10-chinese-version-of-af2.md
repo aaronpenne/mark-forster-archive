@@ -18,6 +18,6 @@ Thanks to Catus Lee for the translation.
 **Author:** Andreas Hofmann
 **Date:** 2009-07-10
 
-I also translated the rules into German: <http://www.markforster.net/forum/post/825490>
+I also translated the rules into German: <http://markforster.squarespace.com/forum/post/825490>
 
 ---

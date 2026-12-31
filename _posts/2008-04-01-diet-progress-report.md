@@ -22,7 +22,7 @@ Other posts about dieting
 See my May 22 Update for how I overcame the cheating problem.
 
 **Update** on Thursday, May 22, 2008 at 19:30 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

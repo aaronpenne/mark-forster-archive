@@ -84,7 +84,7 @@ Thanks, Mark. I am NOT AT ALL distracted by wondering what you have come up with
 
 Mike Brown:   
   
-<<When I did no-list, I found handwriting my lists to be a good experience. Handwriting slows my mind down a bit; >>  
+<\<When I did no-list, I found handwriting my lists to be a good experience. Handwriting slows my mind down a bit; >>  
   
 The closest to the best-of-both-worlds that I've found is an Apple Pencil (2) and iPad mini 6. I tap on the screen, write a task or thought, and go on with my day. At the end of the day, I transcribe the handwritten stuff into text, and import into my diary. I turn that into a daily narrative. The text is searchable, legible and backed up.
 

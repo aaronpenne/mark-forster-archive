@@ -123,7 +123,7 @@ Shamll:
   
 << "to-do lists have a strong tendency to expand faster than you can do the work on them" >>  
   
-<http://markforster.squarespace.com/blog/2017/11/3/thoughts-on-the-long-list-high-speed-high-volume.html>
+[http://markforster.squarespace.com/blog/2017/11/3/thoughts-on-the-long-list-high-speed-high-volume.html]({{ site.baseurl }}/2017/11/03/thoughts-on-the-long-list-high-speed-high-volume/)
 
 ---
 
@@ -168,11 +168,11 @@ Maybe you could describe a bit more how you practically do this yourself in the 
 **Author:** nuntym
 **Date:** 2017-12-09
 
-Seraphim: <<Maybe you could describe a bit more how you practically do this yourself in the course of working the system? Is it simply that some tasks jump out: “delete me, you don’t need me anymore”? That’s kind of how it has worked for me when using your other standing-out-based systems. Just wondering if it’s the same here. >>  
+Seraphim: <\<Maybe you could describe a bit more how you practically do this yourself in the course of working the system? Is it simply that some tasks jump out: “delete me, you don’t need me anymore”? That’s kind of how it has worked for me when using your other standing-out-based systems. Just wondering if it’s the same here. >>  
   
 Personally it is exactly that. Also most of the time there will be isolated islands of unactioned items in a sea of crossed out items, those stand out pretty well.  
   
-<<Yet somehow I still can’t fathom how deleting tasks works. The rules themselves don’t seem to account for deleting tasks.>>  
+<\<Yet somehow I still can’t fathom how deleting tasks works. The rules themselves don’t seem to account for deleting tasks.>>  
   
 Just think of it this way: deleting, editing, deferring, or redefining a task is still taking action on that task.
 
@@ -234,7 +234,7 @@ So what is the point of the query? Once you've answered that, you will know the 
 **Author:** nuntym
 **Date:** 2017-12-10
 
-Caibre55: <<Why do you prefer this method more than Flexible Autofocus ? The only difference I can see is that with FAF you have the added advantage of being able to revisit items on a page that you initially passed over without having to scan the whole list again.>>  
+Caibre55: <\<Why do you prefer this method more than Flexible Autofocus ? The only difference I can see is that with FAF you have the added advantage of being able to revisit items on a page that you initially passed over without having to scan the whole list again.>>  
   
 I would also add to Mark's points that the divisions of FAF, pages, are too arbitrary to be of any help to one's intuition.  
   
@@ -555,7 +555,7 @@ That's the whole idea
   
 << Or is it not really an issue in that the oldest tasks should stand out at some point otherwise they should not really be on the list at all? >>  
   
-I explained my thinking behind it earlier this year at <http://markforster.squarespace.com/blog/2017/2/6/the-natural-selection-of-tasks.html>  
+I explained my thinking behind it earlier this year at [http://markforster.squarespace.com/blog/2017/2/6/the-natural-selection-of-tasks.html]({{ site.baseurl }}/2017/02/06/the-natural-selection-of-tasks/)  
   
 Since then I've changed my mind about the necessity of a formal method of getting rid of "old" tasks. I prefer to just delete tasks as and when I don't feel they are relevant any longer without any pressure to do so.
 
@@ -637,7 +637,7 @@ When I started my Hibernation list, I put it aside for 6 months. That was the lo
 
 Some snippets from Mark Forster's comments:  
   
-<<As for the "Lifetime Goal List"... If you need reminding what your life-time goals are, then they are not lifetime goals. Life-time goals should be impacting your life now, or else they are just pipe-dreams.>>  
+<\<As for the "Lifetime Goal List"... If you need reminding what your life-time goals are, then they are not lifetime goals. Life-time goals should be impacting your life now, or else they are just pipe-dreams.>>  
   
 Lifetime is much too vast for me, but I have found value in a "This Year Goal List". I refer to it regularly, and think about whether I am moving forward on each of the items. This helps keep me on track to improving my life situation.  
   
@@ -645,7 +645,7 @@ Lifetime is much too vast for me, but I have found value in a "This Year Goal Li
   
 It seems to me this is a lesson that lies outside the process. Is there more to the lesson than this single statement?  
   
-<<Why aren't we all still going around in horse-drawn buggies?>>  
+<\<Why aren't we all still going around in horse-drawn buggies?>>  
   
 I haven't the \*slightest\* idea why this question is asked. What's that got to do with time management?
 

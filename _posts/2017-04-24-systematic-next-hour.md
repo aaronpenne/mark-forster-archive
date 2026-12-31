@@ -282,7 +282,7 @@ Of course you're right with the first task being fixed - I'm through the first t
   
 Actually, to satisfy both FV and the idea of the Next Hour, you can set up the questions as "Can I do this within the next hour?" for the first item; if the answer is "No" then you'll have to keep deleting the first item and rewriting at the end until the answer becomes "Yes", then you can dot the first item and then ask the FV question "What do I want to do before this?" This is because we can read in the "Additional Tips":  
   
-<If the first task on the list can’t be done now for some valid reason (e.g. wrong time of day, precondition not met, bad weather), then cross it out and re-enter it at the end of the list. Use the next task as your starting benchmark.>  
+\<If the first task on the list can’t be done now for some valid reason (e.g. wrong time of day, precondition not met, bad weather), then cross it out and re-enter it at the end of the list. Use the next task as your starting benchmark.>  
   
 @Mark Forster: Like Dino I am surprised that you came to the conclusion that FV can be seen as the systemic Next Hour, but considering everything it makes sense. I hope you're feeling better.
 
@@ -435,10 +435,10 @@ FVP, May 2015
 <http://markforster.squarespace.com/blog/2015/5/21/the-final-version-perfected-fvp.html>  
   
 Fast FVP Dec 2016  
-<http://markforster.squarespace.com/blog/2016/12/21/fast-fvp.html>  
+[http://markforster.squarespace.com/blog/2016/12/21/fast-fvp.html]({{ site.baseurl }}/2016/12/21/fast-fvp/)  
   
 So, this would be FV-SNH Apr 2017  
-<http://markforster.squarespace.com/blog/2017/4/24/systematic-next-hour.html>
+[http://markforster.squarespace.com/blog/2017/4/24/systematic-next-hour.html]({{ site.baseurl }}/2017/04/24/systematic-next-hour/)
 
 ---
 

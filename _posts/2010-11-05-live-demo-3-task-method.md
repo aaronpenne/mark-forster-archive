@@ -468,7 +468,7 @@ But often, people forget about it and don't take it into account when they... "e
 
 Laurence: DWM has consistely worked for me as well. The dismissal rules are what sets it apart for me; although AF4 is just almost as good to my work style --- but not quite there now I have tried both systems extensively.  
   
-[ In reply to comment: <http://www.markforster.net/blog/2010/11/7/the-rules-by-which-i-ran-the-demo.html#comment10482591> ]  
+[ In reply to comment: [http://www.markforster.net/blog/2010/11/7/the-rules-by-which-i-ran-the-demo.html#comment10482591]({{ site.baseurl }}/2010/11/07/the-rules-by-which-i-ran-the-demo/) ]  
   
 I have started trying the 3-task method with DWM (in fact DWM2, which is just a change in the format, but not in the rules). That is something I had noticed: although everything is running smoother than ever (no paper or e-mail backlogs, no burning the midnight oil to chase looming deadlines), I have not tackled everything that I should have.  
   
@@ -551,9 +551,9 @@ One reason could be that 3-T helps you to tackle the more difficult tasks. That 
 
 Mark:  
   
-<One reason could be that 3-T helps you to tackle the more difficult tasks. That reduces the need to find displacement activities.>  
+\<One reason could be that 3-T helps you to tackle the more difficult tasks. That reduces the need to find displacement activities.>  
   
-Ah but who decides what is a "displacement activity"? If you leave that to the conscious mind, you reject the whimsical idea that would change your life. So I think the strong dismissal of DWM, and its link to the calendar, was inspired as a way to deal with the ever-growing list, and I follow (and applaud!!) your original idea of throwing everything at the list, which you still refer to at <http://www.markforster.net/autofocus-system/> where the full instructions for Autofocus 1 begin thus:  
+Ah but who decides what is a "displacement activity"? If you leave that to the conscious mind, you reject the whimsical idea that would change your life. So I think the strong dismissal of DWM, and its link to the calendar, was inspired as a way to deal with the ever-growing list, and I follow (and applaud!!) your original idea of throwing everything at the list, which you still refer to at <http://markforster.squarespace.com/autofocus-system/> where the full instructions for Autofocus 1 begin thus:  
   
 Full Instructions  
   

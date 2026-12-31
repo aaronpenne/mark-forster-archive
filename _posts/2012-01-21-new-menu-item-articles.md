@@ -38,7 +38,7 @@ Anyone else having problems with it?
 **Author:** Alan Baljeu
 **Date:** 2012-01-21
 
-Sorry, I get what you get. I just assumed you would rather link to <http://www.markforster.net/blog/category/articles>
+Sorry, I get what you get. I just assumed you would rather link to <http://markforster.squarespace.com/blog/category/articles>
 
 ---
 

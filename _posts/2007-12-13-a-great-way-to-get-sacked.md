@@ -18,7 +18,7 @@ Amazon has now removed the review, since I had reported it as “defamatory”. 
 Also the book has now gained another 5-star positive review, making a straight run of 17 in total.
 
 **Update** on Thursday, December 13, 2007 at 16:28 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

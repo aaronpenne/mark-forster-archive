@@ -37,7 +37,7 @@ This is something that can improve with training. And it’s well-worth doing. S
 
 - Making excuses
 
-- Falling into the [activity trap](http://www.markforster.squarespace.com/home/)
+- Falling into the [activity trap](http://markforster.squarespace.com/home/)
 
 
 ## Comments

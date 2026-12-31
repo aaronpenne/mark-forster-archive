@@ -300,7 +300,7 @@ The difference is that instead of your current list stretching forward from toda
   
 Hi JD,  
   
-<<Another recent development has been that I am batching a lot of my tasks or dealing with them as projects. I credit nuntym for that and for now its been working fine.>>  
+<\<Another recent development has been that I am batching a lot of my tasks or dealing with them as projects. I credit nuntym for that and for now its been working fine.>>  
   
 You're welcome! I'm very glad it has been working so well for you.  
   
@@ -310,17 +310,17 @@ God bless.
   
 Hi Mark,  
   
-<<The trouble with amending the original AF instructions is that it would involve amending all those foreign language versions as well.  
+<\<The trouble with amending the original AF instructions is that it would involve amending all those foreign language versions as well.  
   
-<<But you have my permission to amend your own downloaded copy for your own use! >>  
+<\<But you have my permission to amend your own downloaded copy for your own use! >>  
   
 LOL thanks Mark! And I understand, thanks for even just considering it.  
   
-<<Since Seraphim has mentioned his preference for DWM, I might take the opportunity to mention a suggested improvement to the DWM instructions which I don't think I've written about before.>>  
+<\<Since Seraphim has mentioned his preference for DWM, I might take the opportunity to mention a suggested improvement to the DWM instructions which I don't think I've written about before.>>  
   
 MARK, THAT'S BRILLIANT! I thought of something similar to this when I read wowi's post,  
   
-<http://www.markforster.net/forum/post/1255473>  
+<http://markforster.squarespace.com/forum/post/1255473>  
   
 in which I adopted his way of using symbols to denote the number of days have past since closing a list, but I could never think of a way of replicating the "re-entering tasks" effect of DWM in a straight list. But now that you've shown me the way to do that, here is my own take on the straight-list DWM, which I will test-drive right away:  
   
@@ -362,7 +362,7 @@ Write the day of the week and the date when each day starts. On January 13, Day-
 
 Mark, AF1 was a huge leap, so it is no surprise to find out you are so fond of it. As a matter of fact, I have found AF1 invaluable as a learning tool, in the same vain of David C's comment on your last post:  
   
-<http://www.markforster.net/blog/2010/10/23/which-of-my-own-systems-do-i-like-the-best.html#item10292078>  
+[http://www.markforster.net/blog/2010/10/23/which-of-my-own-systems-do-i-like-the-best.html#item10292078]({{ site.baseurl }}/2010/10/23/which-of-my-own-systems-do-i-like-the-best/)  
   
 First, AF1 really helped me with rules that were simple enough and that I could trust to be second nature. And, as the days went by and I followed the rules, I undestood why they were laid out that way! At the same time, the discussions on the forum helped me a great deal, even when I was not actively participating.  
   
@@ -437,9 +437,9 @@ You're welcome!
   
 Anyways, as the first day of my trial of this new straight-list DWM ends, I recollect my thoughts on my admittedly short experience on its use, and I really cannot believe it: this could be the best version of Autofocus yet! Although it may be too early to notice yet, I perceived none of the limitations of the other versions of AFs and DWM that I have tried, and yet it truly delivered what had been the promise of all the versions of Autofocus: focusing on doing what is really important.  
   
-This is due to two things that I noticed. First is the special mark that denotes a re-entered task. Now let me be clear here: re-entered tasks are UNFINISHED tasks, not recurring tasks. If the task is a recurring task but I finished it now to be done again later, I enter it as a new task. But if the task was only partially done by the time I stop, I enter it as a re-entered task. Now, because the re-entered tasks are highlighted by the special mark, I keep on noticing those tasks; they always "stand out." And these tasks are NOT urgent/emergency tasks, but are, by definition, HARD tasks, because they cannot be finished in one go but have to be "re-entered." In other words, <<the straight-list DWM method follows the "Resistance Principle" as described by Mark: hard tasks "stand out" and thus are treated truly "little and often”.>> I really cannot believe how fast I finished the hard tasks today that I usually do for far longer because of distractions, and because of that, I did more of those hard tasks that I know were really important.  
+This is due to two things that I noticed. First is the special mark that denotes a re-entered task. Now let me be clear here: re-entered tasks are UNFINISHED tasks, not recurring tasks. If the task is a recurring task but I finished it now to be done again later, I enter it as a new task. But if the task was only partially done by the time I stop, I enter it as a re-entered task. Now, because the re-entered tasks are highlighted by the special mark, I keep on noticing those tasks; they always "stand out." And these tasks are NOT urgent/emergency tasks, but are, by definition, HARD tasks, because they cannot be finished in one go but have to be "re-entered." In other words, <\<the straight-list DWM method follows the "Resistance Principle" as described by Mark: hard tasks "stand out" and thus are treated truly "little and often”.>> I really cannot believe how fast I finished the hard tasks today that I usually do for far longer because of distractions, and because of that, I did more of those hard tasks that I know were really important.  
   
-The second thing that I noticed is its flexibility. The dismissal rules of DWM are time-based, not "process-based" like in AF1 and AF4. Because of the process-based dismissal rules of AF1 and AF4, you have to be rigid in how you process your tasks in those AF versions. But in DWM, the dismissal rules are NOT based on how you process your tasks but rather in the number of days those tasks have been in the list. Because of the multipage character of the original DWM, that characteristic is, unfortunately, hard to exploit in the said system. But in straight-list DWM, the system is one long uninterrupted list, and therefore <<it is easy to process the tasks any way you want to without interrupting the dismissal process, and, I found, without losing the "closed lists" effect..>> During this day, I processed the tasks AF1 style, AF2 style, a sort-of AF4 style, Ping Pong style, a style of focusing solely on the re-entered tasks, and even plain DWM style :D My choice of approach depended on what I feel is the best approach to handling those tasks, and (probably the most important thing) I never got bored or tired of processing the list ^\_\_\_^  
+The second thing that I noticed is its flexibility. The dismissal rules of DWM are time-based, not "process-based" like in AF1 and AF4. Because of the process-based dismissal rules of AF1 and AF4, you have to be rigid in how you process your tasks in those AF versions. But in DWM, the dismissal rules are NOT based on how you process your tasks but rather in the number of days those tasks have been in the list. Because of the multipage character of the original DWM, that characteristic is, unfortunately, hard to exploit in the said system. But in straight-list DWM, the system is one long uninterrupted list, and therefore <\<it is easy to process the tasks any way you want to without interrupting the dismissal process, and, I found, without losing the "closed lists" effect..>> During this day, I processed the tasks AF1 style, AF2 style, a sort-of AF4 style, Ping Pong style, a style of focusing solely on the re-entered tasks, and even plain DWM style :D My choice of approach depended on what I feel is the best approach to handling those tasks, and (probably the most important thing) I never got bored or tired of processing the list ^\_\_\_^  
   
 Now, if straight-list DWM handles backlogs as excellently as the original DWM, then I would have to say this is the most awesome TM system that I have ever had the privilege of trying.  
   
@@ -454,7 +454,7 @@ God bless us all.
   
 Cricket,  
   
-<<You don't need to write Day 30/7/1 if you don't mind doing a bit of mental math regularly (and aren't stuck on exactly 30 days).>>  
+<\<You don't need to write Day 30/7/1 if you don't mind doing a bit of mental math regularly (and aren't stuck on exactly 30 days).>>  
   
 Actually, once I hit the "Day 30" mark I will not need to date my DWM anymore ^\_\_\_^  
   
@@ -561,7 +561,7 @@ Limited number of active projects and specific goals for each one. That's what I
   
 Guys, I think we should move our discussion concerning Mark's new DWM process so that we do not derail this blog post any longer. I made a discussion thread here:  
   
-<http://www.markforster.net/forum/post/1285362>  
+<http://markforster.squarespace.com/forum/post/1285362>  
   
 God bless.
 

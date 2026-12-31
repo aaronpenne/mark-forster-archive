@@ -58,7 +58,7 @@ Usually the answer to this is to make it part of one's wider vision. So for inst
 
 Lucia:  
   
-See the discussion at <http://www.markforster.net/forum/post/1514144>
+See the discussion at <http://markforster.squarespace.com/forum/post/1514144>
 
 ---
 

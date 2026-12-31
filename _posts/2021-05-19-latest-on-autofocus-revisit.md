@@ -90,7 +90,7 @@ Reminds one of how elegant AF4 is.
 
 I am curious to know how you plan to address your previous criticisms of Autofocus' ability to enable natural task selection as you talk about here:  
   
-<http://markforster.squarespace.com/blog/2017/2/6/the-natural-selection-of-tasks.html>  
+[http://markforster.squarespace.com/blog/2017/2/6/the-natural-selection-of-tasks.html]({{ site.baseurl }}/2017/02/06/the-natural-selection-of-tasks/)  
   
 In particular, is there a more evolved "attitude" adjustment that you are taking to AF that will allow you to embrace the dismissal process in a different light rather than seeing it as excessively compulsive and likely to interfere with the natural selection of tasks?
 
@@ -145,7 +145,7 @@ Mark:
 Always interesting to hear about your current thinking. I have the feeling that Simple Scanning is the best long list system, but I do enjoy using the other systems as well.  
   
   
-<The main problem with it, as I recall from the past, is that the list tends to grow uncontrollably.>  
+\<The main problem with it, as I recall from the past, is that the list tends to grow uncontrollably.>  
   
 I probably will confront this problem at some point in my career. But for now (while my work is less intense), I actually tend to face the opposite problem... In my experience, Simple Scanning (or, really, any long list system) can become less effective when the list gets shorter. To take an extreme example: Consider a novelist who has "Write Novel" as a task, plus only a select few other tasks on her list. Simple Scanning may well be effective for her, but the marginal gain in effectiveness may not be huge compared to using "no-list" or no list at all. Contrast, say, an administrative assistant who was hundreds of tasks on her list (many of which could be tough to keep track of). Simple Scanning is going to plow through those tasks, providing a highly effective framework for her thinking. She's probably going to be way more effective than a colleague using "no-list" or no list... Food for thought, I guess. I don't know if anyone else has experienced this effect.  
   

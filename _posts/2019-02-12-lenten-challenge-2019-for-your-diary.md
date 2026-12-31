@@ -280,7 +280,7 @@ I seem to have missed the Bounce system that Mark is using. Can someone direct m
 **Date:** 2019-02-14
 
 The Bounce is described here:  
-<http://markforster.squarespace.com/blog/2017/2/15/this-one.html>  
+[http://markforster.squarespace.com/blog/2017/2/15/this-one.html]({{ site.baseurl }}/2017/02/15/this-one/)  
 <http://markforster.squarespace.com/forum/post/2006818#post2070863>
 
 ---
@@ -402,11 +402,11 @@ Been using this since 1/1/2019, so lent will keep me going.
 
 Colin (et al) ,  
   
-<<Main challenge will be to avoid resorting to a temporary No List when it all seems too much (then returning to the full list the next day).>>  
+<\<Main challenge will be to avoid resorting to a temporary No List when it all seems too much (then returning to the full list the next day).>>  
   
 This reminds me of Mark's post from October 2017 on the panic list:  
   
-<http://markforster.squarespace.com/blog/2017/10/5/thoughts-on-the-long-list-the-panic-list.html>  
+[http://markforster.squarespace.com/blog/2017/10/5/thoughts-on-the-long-list-the-panic-list.html]({{ site.baseurl }}/2017/10/05/thoughts-on-the-long-list-the-panic-list/)  
   
 Mark does say in the comments that the idea is for it to be used in conjunction with a system rather than be incorporated into it, but I wonder, (not just for Colin's sake but for my own!) what people's thoughts are on declaring "simple scanning with occasional panic list" as a system in its own right.
 

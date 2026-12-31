@@ -132,7 +132,7 @@ learning as I go
 **Author:** Mark Forster
 **Date:** 2010-01-27
 
-Actually it's working for me so well, I think I'll keep it to myself and use it to take over the world! <mad laughter>
+Actually it's working for me so well, I think I'll keep it to myself and use it to take over the world! \<mad laughter>
 
 ---
 

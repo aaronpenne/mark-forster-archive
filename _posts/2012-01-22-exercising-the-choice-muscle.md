@@ -46,7 +46,7 @@ What Alan and Avrum say above is good advice, but what I am really looking for i
 
 +JMJ+  
   
-I will say the Pomodoro technique -- <http://www.pomodorotechnique.com/> -- or at the very least using blocks of time of increasing lengths. I think it is good not only to exercise one's will in doing something but also one's will in <<stopping>>.
+I will say the Pomodoro technique -- <http://www.pomodorotechnique.com/> -- or at the very least using blocks of time of increasing lengths. I think it is good not only to exercise one's will in doing something but also one's will in <\<stopping>>.
 
 ---
 
@@ -70,7 +70,7 @@ Hope this helps!
 **Author:** Alan Baljeu
 **Date:** 2012-01-22
 
-<think up some more exercises>. Okay, try this:  
+\<think up some more exercises>. Okay, try this:  
 Covey proposed a 2x2 matrix of urgent/important. Mark suggested instead classifying tasks by should/want. Suppose you classify tasks by these criteria. Then before you may do anything you want to do, pick a need-to-do;don't-want-to-do. So in effect, pleasure is your reward for work.
 
 ---

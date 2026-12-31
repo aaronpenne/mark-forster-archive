@@ -17,7 +17,7 @@ We’ve had a fantastic response so far with over £500 being pledged - many tha
 [I’ve temporarily removed the Donate button in the right margin to prevent people from mistakenly using it to donate to this Appeal. Anyone who has done so can rest assured that I will pass the money on to the Appeal with no need for further action from themselves. - Mark]
 
 **Update** on Monday, July 27, 2015 at 11:22 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

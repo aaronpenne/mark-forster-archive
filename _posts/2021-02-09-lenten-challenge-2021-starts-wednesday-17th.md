@@ -119,14 +119,14 @@ The actual time from my above comment to publishing the post was about 30 minute
 **Author:** Neil
 **Date:** 2021-02-11
 
-AF2 variant (with Old/New lists) - <http://markforster.squarespace.com/blog/2020/12/14/another-experiment.html>
+AF2 variant (with Old/New lists) - [http://markforster.squarespace.com/blog/2020/12/14/another-experiment.html]({{ site.baseurl }}/2020/12/14/another-experiment/)
 
 ---
 
 **Author:** Neil Jones
 **Date:** 2021-02-11
 
-AF2 variant (with Old/New lists) - <http://markforster.squarespace.com/blog/2020/12/14/another-experiment.html>  
+AF2 variant (with Old/New lists) - [http://markforster.squarespace.com/blog/2020/12/14/another-experiment.html]({{ site.baseurl }}/2020/12/14/another-experiment/)  
   
 Using electronic list (Workflowy)
 

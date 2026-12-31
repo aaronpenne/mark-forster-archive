@@ -15,7 +15,7 @@ Basically there are three ways of setting up a routine:
 
 Remember that by the very nature of routines, they are activities which are going to be repeated over and over again. The more often you repeat one the more it is going to get carved in stone in your head. Therefore it’s important to examine your routines regularly to ensure that they are in fact producing the desired result efficiently and effectively.
 
-1. Examine what you are doing at the moment, write the steps down and then work out how to improve them. This is how I worked out the Blogging routine in [*The Same Old Routine*](2016-06-29-the-same-old-routine.md). It is particularly important to do this when you find that your existing routine is not producing the intended result.
+1. Examine what you are doing at the moment, write the steps down and then work out how to improve them. This is how I worked out the Blogging routine in [*The Same Old Routine*]({{ site.baseurl }}/2016/06/29/the-same-old-routine/). It is particularly important to do this when you find that your existing routine is not producing the intended result.
 
 2. Get into a routine by using a consistent time management system. As you work day by day so you will tend to follow the same path. If you examine what you have done each day, you can take steps to consciously improve the sequence. Although any time management system will work as far as this is concerned, No-List systems are particularly good at it because you have to recreate the sequence out of your own mind each time.
 

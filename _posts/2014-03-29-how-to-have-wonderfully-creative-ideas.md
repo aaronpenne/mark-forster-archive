@@ -52,10 +52,10 @@ My Top 5 Ideas for Improving My Website
 This will be the last example I write on the website. I hope you get the idea!
 
 **Update** on Sunday, March 30, 2014 at 8:08 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 **Update** on Monday, March 31, 2014 at 8:44 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments
@@ -170,7 +170,7 @@ As I say, I didn't find the 100 list helped me much though some of the ideas it 
 **Author:** Austin
 **Date:** 2014-04-09
 
-<<Unfortunately I've abandoned the method already due to its resulting in a day of chaos, when I could ill afford a day of chaos!>>  
+<\<Unfortunately I've abandoned the method already due to its resulting in a day of chaos, when I could ill afford a day of chaos!>>  
   
 And now the million-dollar question we're all wondering is...which system do you fall back on when you need to get yourself out of chaos?
 

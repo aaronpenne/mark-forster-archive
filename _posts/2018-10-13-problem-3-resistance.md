@@ -82,7 +82,7 @@ Building on what Mark said, since he's absolutely right, are there ways you can 
 
 Instructive article. But i was perplexed by the end. I thin I would have been happier had you left this out:  
   
-<<If we are consistently slapdash and unreliable, we will produce slapdash and unreliable results.  
+<\<If we are consistently slapdash and unreliable, we will produce slapdash and unreliable results.  
   
 All this becomes automatic if you use a Long List system.>>  
   
@@ -136,7 +136,7 @@ It's scanning the list for tasks that feel ready to be done.
 **Author:** Alan Baljeu
 **Date:** 2018-11-13
 
-<<The system is intended to make us consistently avoid being any of these things.>>  
+<\<The system is intended to make us consistently avoid being any of these things.>>  
   
 Okay then it's clear. Your essay's structure made it seem as though the system is double-edged, but this response suggests you didn't intend that understanding, but just stick to the system.
 
@@ -145,7 +145,7 @@ Okay then it's clear. Your essay's structure made it seem as though the system i
 **Author:** Alan Baljeu
 **Date:** 2018-11-13
 
-<<The system is intended to make us consistently avoid being any of these things.>>  
+<\<The system is intended to make us consistently avoid being any of these things.>>  
   
 Okay then it's clear. Your essay's structure made it seem as though the system is double-edged, but this response suggests you didn't intend that understanding, but just stick to the system.
 
@@ -213,7 +213,7 @@ Really what I'm am getting at is to accept that resistance does not exist. i.e. 
 
 I have learned recently that the latter part of Mark Forster's guiding statement,  
   
-"Do what stands out <<for as long as you feel like doing it and no longer>>"  
+"Do what stands out <\<for as long as you feel like doing it and no longer>>"  
   
 is actually very important.   
   
@@ -340,7 +340,7 @@ What I meant was that after a few consecutive instances of "'standing out' then 
 **Author:** nuntym
 **Date:** 2018-11-15
 
-@Mark Forster: <<This is a bit like saying "I like John, but I can't stand the sight of him", or "I support the Democrats by always voting Republican".  
+@Mark Forster: <\<This is a bit like saying "I like John, but I can't stand the sight of him", or "I support the Democrats by always voting Republican".  
   
 Tasks are supposed to stand out because they feel ready to be done. If you don't feel like starting them, then they aren't standing out. >>  
   
@@ -449,7 +449,7 @@ In 99% of cases, when a task stands out as ready to be done, I am also ready to 
 **Author:** nuntym
 **Date:** 2018-11-16
 
-@Mark Forster: <<The thing is that I didn't say anything about stopping "wanting" and starting "liking".>>  
+@Mark Forster: <\<The thing is that I didn't say anything about stopping "wanting" and starting "liking".>>  
   
 That is entirely my bad Mark, I should have made my words clearer. What I meant was that at least with my experience to remove the "shoulds" from how we look at the tasks of the list we might have to start looking at all the items from a "like" perspective instead of a "want" perspective. And this is all to remove the feelings of resistance, not to clarify whether a task is standing out or not.  
   

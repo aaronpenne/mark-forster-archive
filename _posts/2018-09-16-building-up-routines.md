@@ -76,7 +76,7 @@ What if a person wants to get out of his habits of wasting time with trivial pur
 
 I just realized that it the above scenario may be even worse for No Listers. At least in Long Lists you can opt to remove such time wasters from them, while for No Listers such tasks can be predominantly in their minds, and, as was discussed recently in a thread:  
   
-<<avrum:  
+<\<avrum:  
   
 << what would you do if the first task is always pleasure-seeking, low-hanging fruit type of tasks? >>  
   

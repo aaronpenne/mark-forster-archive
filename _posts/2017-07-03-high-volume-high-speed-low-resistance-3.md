@@ -52,7 +52,7 @@ It's weirdly freeing and fun, plus it pares things down to the important in an e
 **Author:** Nordwind
 **Date:** 2017-07-04
 
-@Jesse: I don't think so. I suppose Marks new mehod has some similarities to my method, which I described here: <http://markforster.squarespace.com/blog/2017/7/1/high-volume-high-speed-low-resistance.html#comment21756160>   
+@Jesse: I don't think so. I suppose Marks new mehod has some similarities to my method, which I described here: [http://markforster.squarespace.com/blog/2017/7/1/high-volume-high-speed-low-resistance.html#comment21756160]({{ site.baseurl }}/2017/07/01/high-volume-high-speed-low-resistance/)   
   
 The footprint of his method on consolidating tasks is something I experience too. The "main train" of tasks leaves only single tasks behind, which can't be actioned right now. A longer group of tasks is only uncoupled when I jump to an urgent task in the middle of the list, but this block is taken care of during the next pass. Consolidation acquired! :-)
 

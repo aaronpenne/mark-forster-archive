@@ -8,8 +8,8 @@ layout: post
 
 I've just finished posting three more old articles from my newsletter:
 
-- [An Easy Challenge Revisited](/blog/2006/8/14/an-easy-challenge-revisited.html)
+- [An Easy Challenge Revisited]({{ site.baseurl }}/2006/08/14/an-easy-challenge-revisited/)
 
-- [Little and Often](/blog/2006/8/14/little-and-often.html)
+- [Little and Often]({{ site.baseurl }}/2006/08/14/little-and-often/)
 
-- [Listen to Your Heart](/blog/2006/8/14/listen-to-your-heart.html)
+- [Listen to Your Heart]({{ site.baseurl }}/2006/08/14/listen-to-your-heart/)

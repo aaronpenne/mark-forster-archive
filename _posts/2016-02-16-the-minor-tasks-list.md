@@ -98,7 +98,7 @@ I really like this, and there have actually been some illuminating moments when 
   
 But then those moments elude me again...   
   
-You gave a good overview of the "theory" in your "Effect on the Brain" post -- <http://markforster.squarespace.com/blog/2016/2/16/the-minor-tasks-list.html>  
+You gave a good overview of the "theory" in your "Effect on the Brain" post -- [http://markforster.squarespace.com/blog/2016/2/16/the-minor-tasks-list.html]({{ site.baseurl }}/2016/02/16/the-minor-tasks-list/)  
   
 Maybe what's missing for me is the practical application. Can you maybe give a couple of examples of how destroying the lists helps keep your mind engaged and also develop better systems?   
   

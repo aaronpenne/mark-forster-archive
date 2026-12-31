@@ -32,7 +32,7 @@ Unfortunately this crashed and burned as I realised very quickly that I had been
 Oh well, that answers one question.
 
 **Update** on Tuesday, June 5, 2018 at 10:29 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

@@ -95,12 +95,12 @@ Consistency in doing the "most urgent" things will not deliver the goods.
 
 Seraphim:  
   
-<<There are several obvious counter-examples:  
+<\<There are several obvious counter-examples:  
 Consistency in doing nothing will not deliver the goods>>  
   
 If by "doing nothing" you're referring to an individual who desires leisure over all else, they're getting the goods they're seeking.   
   
-<<Consistency in doing the "most important" things will not deliver the goods>>  
+<\<Consistency in doing the "most important" things will not deliver the goods>>  
   
 Really? I'd say this has been true in my life - personal, professional and leisure.  
   

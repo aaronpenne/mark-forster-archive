@@ -574,7 +574,7 @@ It's a bit more than just emphasis. The system forces you to finish tasks once y
 
 Jupiter:  
   
-<<Lets say now I have 3 pages  
+<\<Lets say now I have 3 pages  
 Column 1 is full on page 1, and half full on page 2 (urgent)  
 Column 2 is half full on page 1 but full on page 2 (unfinished   
 then a new task happen it is again an unfinished does it go on page 3 column 2 as unfinished  

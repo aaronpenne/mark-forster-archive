@@ -35,7 +35,7 @@ Because of the portability of the Kindle versus carrying around five printed boo
 Confession: I still haven’t read Tristram Shandy though!
 
 **Update** on Sunday, April 24, 2011 at 8:31 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments
@@ -275,7 +275,7 @@ The "Waiting List" or "Will Probably Read" seems like "Column 1" = the books wai
   
 There are obvious differences also -- in SuperFocus you basically need to activate a new Column 1 task every time you cycle through the Column 2 tasks, otherwise you dismiss that page of Column 1 tasks. Whereas in "BookFocus" you keep cycling through the active books and don't add any new ones till a book is completed or deleted, thus opening a slot for a new active book.  
   
-Actually that sounds a lot like "3T" or "3T + AF4" ( see <http://www.markforster.net/blog/2010/11/4/live-demo-tomorrow-november-5.html> and <http://www.markforster.net/blog/2010/11/7/the-rules-by-which-i-ran-the-demo.html> )  
+Actually that sounds a lot like "3T" or "3T + AF4" ( see [http://www.markforster.net/blog/2010/11/4/live-demo-tomorrow-november-5.html]({{ site.baseurl }}/2010/11/04/live-demo-tomorrow-november-5/) and [http://www.markforster.net/blog/2010/11/7/the-rules-by-which-i-ran-the-demo.html]({{ site.baseurl }}/2010/11/07/the-rules-by-which-i-ran-the-demo/) )  
   
 I suppose the common element between all these systems is a "high gear" list and a "low gear" list. The difference is simply the set of rules that govern the interaction between the two lists.
 

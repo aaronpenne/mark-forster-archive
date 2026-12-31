@@ -48,7 +48,7 @@ Avrum, I read out of your post that this ought to work for low-anxiety people an
 
 Hi Alan.  
   
-<<work for low-anxiety people and fail for chronic anxiety types>>  
+<\<work for low-anxiety people and fail for chronic anxiety types>>  
   
 I don't think in terms of fail or pass. Rather, more challenging, less challenging. And regardless of background, everyone has chronic anxiety.
 

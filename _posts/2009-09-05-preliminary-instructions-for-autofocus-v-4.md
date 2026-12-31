@@ -48,7 +48,7 @@ Electronic implementation is easy, as seen on my example yesterday. Rather than 
 There is a brilliant file by Andreas Hofmann which gives an animated version of my demonstration of AF4. This is an absolute must for quick understanding of the system. Many thanks, Andreas, this was a huge undertaking.
 
 **Update** on Monday, September 7, 2009 at 12:34 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments
@@ -185,7 +185,7 @@ David:
   
 << Or did I miss a version while I wasn't looking? >>  
   
-Yes, see <http://www.markforster.net/autofocus-index/>  
+Yes, see <http://markforster.squarespace.com/autofocus-index/>  
   
 I appreciate your concerns, but if you work your way through the demo which I did yesterday I think you will see that they don't in fact apply. I used a list of 75 items, which was my genuine list. The list was my complete list and I worked on it in real time.  
   
@@ -217,7 +217,7 @@ Maurits:
   
 I think your concerns will resolve themselves once you try it out. You might want to look at my demo yesterday to get the idea of how it works in practice.  
   
-<http://www.markforster.net/blog/2009/9/4/working-live-today.html>
+[http://www.markforster.net/blog/2009/9/4/working-live-today.html]({{ site.baseurl }}/2009/09/04/working-live-today/)
 
 ---
 
@@ -328,7 +328,7 @@ Some people have problems with the middle of their list stagnating under AF3. Th
 
 << I read your comments of AF v4 as well as your online demo but I can't still understand how do you get done urgent matters. >>  
   
-Try my PDF version of Mark's demo: <http://www.markforster.net/forum/post/882055>  
+Try my PDF version of Mark's demo: <http://markforster.squarespace.com/forum/post/882055>  
   
 Perhaps a different presentation is more suited for you.  
   

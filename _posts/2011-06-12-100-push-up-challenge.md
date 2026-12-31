@@ -55,7 +55,7 @@ Week 1 Day 1
 Set 1: 6 of 6Set 2: 6 of 6Set 3: 4 of 4Set 4: 4 of 4Set 5: 5 of 5+
 
 **Update** on Monday, June 27, 2011 at 13:18 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments
@@ -103,7 +103,7 @@ Did you actually finish the challenge?
 **Author:** avrum
 **Date:** 2011-06-12
 
-<<Did you actually finish the challenge? >>  
+<\<Did you actually finish the challenge? >>  
   
 Officially, no. By that I mean, I never did 100 pushups in a row. Overtime, I was able to do 100 pushups throughout the day.
 
@@ -114,7 +114,7 @@ Officially, no. By that I mean, I never did 100 pushups in a row. Overtime, I wa
 
 Mark:  
   
-<<The compelling part of the vision is not in the 100 push-ups itself, but in the part of my Future Reality which deals with being extremely fit and full of energy>>  
+<\<The compelling part of the vision is not in the 100 push-ups itself, but in the part of my Future Reality which deals with being extremely fit and full of energy>>  
   
 If you currently are able to do only 6 push-ups in a row I guess your actual physical condition might not be your best. Starting by push-ups is not a good choice. You exercise mainly your pectorals and triceps (and transversal abdominal too, which is good), and put a lot of stress on your heart. If your aim is to be "extremely fit and full of energy" you better start by aerobic exercise (walking briskly and gradually moving to jogging -alternate 4 minutes walking with 1 minute running at the beginning, then increase to 3 minutes walking and 2 running and so on untill you run for 20 minutes in a row- or swimming if the impact is a problem, are good possibilities. Always exercise at least for 20 minutes). Once you get to an acceptable aerobic condition, which means that your heart is strong enough and your circulatory system is working properly (roughly, being able to run 2 kilometers in 12 minutes which in more specialized terminology correlates to VO2 max of 33.7 would be good enough) you can move to strength and flexibility, the two other major components of physical fitness.  
   
@@ -370,7 +370,7 @@ I'm trying to stick to Day 1Monday, Day2 Wednesday and Day 3 Friday with two day
 **Author:** avrum
 **Date:** 2011-06-19
 
-<<And I am afraid second days are way harder...>>  
+<\<And I am afraid second days are way harder...>>  
   
 For me, once the novelty of an exercise program weans (particularly programs that require increased reps, leading to more of the same ol', same ol') , the actual exercises become physically harder to perform. Both a psychological and physical issue for me.
 
@@ -660,7 +660,7 @@ Set 5: 45 of 45 (min)
 **Author:** Alan Baljeu
 **Date:** 2011-06-24
 
-<<There is not really a “general fitness”, although it is a commonplace in daily parlance. Fitness is always specific: you are fit to do this or that. If you are fit to win a marathon, odds are you will not be fit to win a weight lifting competition, and vice versa.>>  
+<\<There is not really a “general fitness”, although it is a commonplace in daily parlance. Fitness is always specific: you are fit to do this or that. If you are fit to win a marathon, odds are you will not be fit to win a weight lifting competition, and vice versa.>>  
   
 Yet there is a general fitness. One person is into boxing, and another into cycling. And both are fit by all sorts of measures as compared to the third who is into channel surfing.
 
@@ -682,7 +682,7 @@ I agree with you. "General fitness" is a term which means fit for general purpos
 
 Alan:  
   
-<<Yet there is a general fitness. One person is into boxing, and another into cycling. And both are fit by all sorts of measures as compared to the third who is into channel surfing.>>  
+<\<Yet there is a general fitness. One person is into boxing, and another into cycling. And both are fit by all sorts of measures as compared to the third who is into channel surfing.>>  
   
 A boxer might be in better physical condition than a coach potato at 22 ( <http://www.youtube.com/watch?v=RmaHGY7BEog> ), but not necessarily at 42 ( <http://www.youtube.com/watch?v=-3l6diJ2oZ4&feature=related> ). Competitive sports and health (I assume a sick person is not fit) do not go hand in hand. With a few exceptions like swimming, competitive sports have a varying but high risk of injury. Anyone who has been in competition long enough at a level in which the medal is important will be able tell you about his injuries, some of them remaining even many years after he quited the sport.  
   

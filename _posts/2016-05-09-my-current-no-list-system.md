@@ -169,7 +169,7 @@ Thanks Marc
 - you keep me busy by frequently questioning my current system and by trying out your new approaches... ;-)  
   
 You wrote:  
-<<Now here is a very important rule - Before you can enter a new task, you must take action on any active tasks before the last crossing out. In this case there is only one: Email.>>  
+<\<Now here is a very important rule - Before you can enter a new task, you must take action on any active tasks before the last crossing out. In this case there is only one: Email.>>  
   
 I tried it since this morning. Probably I'm narrow-minded in this regard, but what, when there is one / or only a few Tasks left which I definitely can't be doing NOW (e.g. started a Task at work, which can only be finished at home; or started a Task, but I need to consult a colleague who is currently not available). So, sticking 100% to the rules I can't beginn a new Task, right? IMHO it should be allowed to skip tasks which are not possible to do and start the new Task without worry :-)  
   

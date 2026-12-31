@@ -171,7 +171,7 @@ Mark,
   
 Great idea about the use of the calendar, it seems like integrating a calendar into time management is an idea some embrace while other resist, but for many things it makes lots of sense.  
   
-<<So my question is why do you need to write down your commitment to someone else - why don't you just do it? If you write down these commitments you will accumulate more and more of them, precisely because you don't do them immediately and instead put them off to the future.. >>  
+<\<So my question is why do you need to write down your commitment to someone else - why don't you just do it? If you write down these commitments you will accumulate more and more of them, precisely because you don't do them immediately and instead put them off to the future.. >>  
   
 The answer to this is that many times the items are almost mini projects that take hours or days to complete. I agree if the item is quick and simple it is best to just get it done immediately.  
   
@@ -405,7 +405,7 @@ There's a whole chapter on the subject, yes.
 **Date:** 2016-02-11
 
 Relevant to this discussion:  
-<http://markforster.squarespace.com/blog/2016/2/6/why-no-list-systems-work.html>
+[http://markforster.squarespace.com/blog/2016/2/6/why-no-list-systems-work.html]({{ site.baseurl }}/2016/02/06/why-no-list-systems-work/)
 
 ---
 

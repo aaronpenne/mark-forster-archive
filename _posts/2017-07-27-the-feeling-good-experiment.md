@@ -45,7 +45,7 @@ In other words you won't be feeling good if you are way behind in everthing, if 
 **Author:** Will
 **Date:** 2017-07-28
 
-<<In other words you won't be feeling good if you are hopelessly in debt, if your income tax return is months overdue, if you've just got the sack for inefficiency, if you never get any exercise and your weight is ballooning out of control. >>  
+<\<In other words you won't be feeling good if you are hopelessly in debt, if your income tax return is months overdue, if you've just got the sack for inefficiency, if you never get any exercise and your weight is ballooning out of control. >>  
   
 I suspect you are not speaking from personal experience, Mark.  
   

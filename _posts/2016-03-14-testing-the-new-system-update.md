@@ -134,7 +134,7 @@ I'm also not as strict with keeping the lists closed - I just like to manage the
 
 Mark  
   
-<<But do you object to other models of car being available?>>  
+<\<But do you object to other models of car being available?>>  
   
 Good question Mark. It’s just that I think different thought processes lead to different systems. In my view, your thought processes on time management led to one of the most brilliant systems of all time: “Do it Tomorrow”. I think of time management as car and thinkers such as yourself as models of car. To continue your analogy, I don’t object to different models (thinkers) of cars (time management). I am somewhat confused about the same model coming in different shapes and sizes when they don't even resemble the first one.  
   

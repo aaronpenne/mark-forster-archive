@@ -110,7 +110,7 @@ It reminds me of the Chinese proverb where, when events happen in the story, oth
 **Author:** Mark Forster
 **Date:** 2008-06-30
 
-Yes, indeed, Hannah. I've written before (e.g. <http://www.markforster.net/blog/2007/3/6/time-to-think-again.html> ) about how we may still be living with decisions we made years ago when our whole attitude to life may well have been entirely different.
+Yes, indeed, Hannah. I've written before (e.g. [http://www.markforster.net/blog/2007/3/6/time-to-think-again.html]({{ site.baseurl }}/2007/03/06/time-to-think-again/) ) about how we may still be living with decisions we made years ago when our whole attitude to life may well have been entirely different.
 
 ---
 

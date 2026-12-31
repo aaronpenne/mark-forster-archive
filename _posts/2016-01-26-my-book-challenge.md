@@ -17,7 +17,7 @@ I think I’m going to re-read an old favourite, “The Valley of Bones” by An
 Well, that’s “The Valley of Bones” finished. What next? I think Andrew Roberts’s “Napoleon the Great”.
 
 **Update** on Tuesday, January 26, 2016 at 22:24 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

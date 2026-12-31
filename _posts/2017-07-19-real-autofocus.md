@@ -66,7 +66,7 @@ Using this myself I was surprised how few tasks I needed to delete or defer. The
 **Author:** nick61
 **Date:** 2017-07-19
 
-<<SECOND DAY  
+<\<SECOND DAY  
 Starting from the beginning of the list work as in rules 3-6 for the First Day.>>  
   
 Shoudn't it be: .... as in rules 3-5 for the First Day?
@@ -329,7 +329,7 @@ Hi Mark,
   
 [Looking forward to test driving this after the forthcoming hols]   
   
-Re <handling big goals>: would you keep a parallel overall projects list, or would you advise/prefer leaving these to the intuitive process of the list?
+Re \<handling big goals>: would you keep a parallel overall projects list, or would you advise/prefer leaving these to the intuitive process of the list?
 
 ---
 
@@ -338,7 +338,7 @@ Re <handling big goals>: would you keep a parallel overall projects list, or wou
 
 Colin:  
   
-<< Re <handling big goals>: would you keep a parallel overall projects list, or would you advise/prefer leaving these to the intuitive process of the list? >>  
+<< Re \<handling big goals>: would you keep a parallel overall projects list, or would you advise/prefer leaving these to the intuitive process of the list? >>  
   
 I think it depends on your circumstances, Projects should be neither over-controlled nor under-controlled. So what suits one project won't suit another.
 

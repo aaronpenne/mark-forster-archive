@@ -62,7 +62,7 @@ The same thoughts occurred to me and I spent a lot of time trying to amend DIT i
 **Author:** Claire
 **Date:** 2011-01-25
 
-<<There is also a considerable effort needed to push through to completing a day’s work, which can lead to resistance building against the system>>  
+<\<There is also a considerable effort needed to push through to completing a day’s work, which can lead to resistance building against the system>>  
   
 I really like the DTM system but, since tasks can be done in any order, I noticed that I had a tendency to procrastinate, looking through the list and "not fancying" any of the tasks. So I added an additional rule that has been working really well and seems to overcome this resistance. I now work through the list in order and don't allow myself to skip any or deviate in any way. This seems to side-step the lizard brain that Mark describes in the DIT book. I do think about order when I'm preparing tomorrow's list, and I will sometimes put numbers against tasks to represent the four main work slots that I have during the day. But then I still have to work through slot 1 tasks in their list order, and similarly for slot 2 etc.
 

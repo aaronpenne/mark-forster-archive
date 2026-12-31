@@ -72,6 +72,6 @@ Thanks for all your comments. I'm always looking for the "perfect way" - but I'm
 **Author:** experiment
 **Date:** 2009-03-28
 
-in experiments there are lots of chances about faliure of the experiment because out of 100 the chances of success in experiments are very low and lots of faliure chances.<a href="<http://www.find.com/science/science_experiment">experiment</a>.>
+in experiments there are lots of chances about faliure of the experiment because out of 100 the chances of success in experiments are very low and lots of faliure chances.<a href="http://www.find.com/science/science_experiment">experiment</a>.>
 
 ---

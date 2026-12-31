@@ -20,7 +20,7 @@ Buy Do It Tomorrow
 As of now, Do It Tomorrow has moved up to 125th place. Keep buying!  :-)
 
 **Update** on Wednesday, February 27, 2008 at 15:41 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

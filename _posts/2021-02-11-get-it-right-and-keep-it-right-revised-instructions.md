@@ -217,7 +217,7 @@ Thanks for the clarification on when to add a task, Mark.
   
 In your original instructions, under Points to Note, you wrote:  
   
-<There is a presumption that every task should be worked on each time you come to it. However if there is no work to be done or the conditions are not right, this rule can be ignored.>.   
+\<There is a presumption that every task should be worked on each time you come to it. However if there is no work to be done or the conditions are not right, this rule can be ignored.>.   
   
 When the revised instructions recommended scanning through the list for any task that “stands out”, as per Simple Scanning, I thought the above point had been dropped from the revised version.   
   

@@ -39,7 +39,7 @@ If you are not willing to put the price for what you want, then you don’t real
 
 Mark  
   
-<<famous pianist Arthur Rubinstein >>  
+<\<famous pianist Arthur Rubinstein >>  
   
 I don't want to be a nitpicker (read "I am being one") but didn't you attribute this to Horowitz in your book on productivity?
 

@@ -6,7 +6,7 @@ original_url: "http://markforster.squarespace.com/blog/2015/9/20/london-bridgath
 layout: post
 ---
 
-![](/storage/058.JPG?__SQUARESPACE_CACHEVERSION=1442771915613)
+![](http://markforster.squarespace.com/storage/058.JPG?__SQUARESPACE_CACHEVERSION=1442771915613)
 
 
 ## Comments

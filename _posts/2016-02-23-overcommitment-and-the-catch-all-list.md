@@ -291,7 +291,7 @@ Sarah Jane:
 << 1) If I am planning to do shop at a large office supplies store in three weeks my current process would be to write a list over the time of things we need/want. Would you do this, and what kind of list is this? >>  
   
 Yes, I would. That's an Accumulating List.   
-<http://markforster.squarespace.com/blog/2016/2/18/how-to-write-a-blog-post-a-day.html>  
+[http://markforster.squarespace.com/blog/2016/2/18/how-to-write-a-blog-post-a-day.html]({{ site.baseurl }}/2016/02/18/how-to-write-a-blog-post-a-day/)  
   
 Is there a question #2) ?
 
@@ -683,6 +683,6 @@ Nico:
   
 See first paragraph of:  
   
-<http://markforster.squarespace.com/blog/2016/1/26/my-book-challenge.html>
+[http://markforster.squarespace.com/blog/2016/1/26/my-book-challenge.html]({{ site.baseurl }}/2016/01/26/my-book-challenge/)
 
 ---

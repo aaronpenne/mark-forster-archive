@@ -127,7 +127,7 @@ michael:
   
 FV = Final Version, the new time management system I have been working on for rather longer than I expected!  
   
-<http://www.markforster.net/blog/category/final-version>  
+<http://markforster.squarespace.com/blog/category/final-version>  
   
 Hofstadter’s Law: It always takes longer than you expect, even when you take into account Hofstadter’s Law.
 

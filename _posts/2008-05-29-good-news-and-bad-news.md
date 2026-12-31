@@ -182,7 +182,7 @@ I posted a comment about this blog entry in the discussion forum but wasn't sure
   
 Here's the link to the forum entry:  
   
-<http://www.markforster.net/forum/post/633332>  
+<http://markforster.squarespace.com/forum/post/633332>  
   
 Basically I was curious about what you said here:  
   

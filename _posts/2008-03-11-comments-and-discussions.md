@@ -70,7 +70,7 @@ Kate:
   
 No, the Task Diary is not the place for recurring daily actions like piano practice (what I call "continuous projects"). Basically these need to be scheduled. But there is no reason why they always have to be scheduled at the same time. Schedule it in the same way that you would schedule a daily piano lesson for a pupil. Only in this case you are the pupil!  
   
-See today's blog entry "The Key to Keeping Your Work Focused" <http://www.markforster.net/blog/2008/3/14/the-key-to-keeping-your-work-focused.html> as to why you should put all your other work in your Task Diary for tomorrow, even if you expect to have very little time available tomorrow.  
+See today's blog entry "The Key to Keeping Your Work Focused" [http://www.markforster.net/blog/2008/3/14/the-key-to-keeping-your-work-focused.html]({{ site.baseurl }}/2008/03/14/the-key-to-keeping-your-work-focused/) as to why you should put all your other work in your Task Diary for tomorrow, even if you expect to have very little time available tomorrow.  
   
 If you are unable to do much work on your task list every other day as you suggest is the case, then you might want to amend the points system so you get 2 (or possibly even 3) points for successfully completing the list and lose 1 point every time you fail to.
 

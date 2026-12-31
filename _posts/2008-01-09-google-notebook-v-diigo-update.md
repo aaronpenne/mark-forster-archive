@@ -108,7 +108,7 @@ Works a treat on other things too, like starting a new address book or a new fil
 
 Electronic gadgets are dominating the world, everybody in the world feels need for these gadgets, some wants them because of their need but some wants them for entertainment. Google is a big name among the websites and now it is bringing the notebook; surely it will bring a revolution in the technical world. Google should seek advice from other notebooks and should bring something extra ordinary!! All the best  
 Shelly Smith  
-<a href="<http://laptop-computers.co.za">>   
+<a href="http://laptop-computers.co.za">>   
  Laptop Computers South-Africa</a>
 
 ---
@@ -133,7 +133,7 @@ This action proves to be a win, win situation. This is a true art work, which wi
   
 wilson  
   
-<a href="<http://www.laptop-computers.co.za"> Laptop Fanatic</a>
+<a href="http://www.laptop-computers.co.za"> Laptop Fanatic</a>
 
 ---
 

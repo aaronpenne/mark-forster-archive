@@ -24,7 +24,7 @@ I thought I had written an article on managing projects for this website, but I 
 And here it is!
 
 **Update** on Wednesday, February 20, 2008 at 15:32 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

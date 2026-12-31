@@ -144,7 +144,7 @@ seems for me totally idealistic. May be for huge goals. Any way for me tasks mus
 
 Mark :  
   
-<<Or even one thing in ten days?>>  
+<\<Or even one thing in ten days?>>  
   
 Repeat this 101 times, and you get 101 things in 1010 days. Close enough :)
 

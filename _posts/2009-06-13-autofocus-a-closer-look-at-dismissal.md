@@ -210,11 +210,11 @@ you say " but the other is an important and outstanding item. Due to a shortage 
   
 Don't forget that you are not required to COMPLETE the task, just work on it for as long as you want. Clearly the task stands out for you, so you shouldn't dismiss the page. Few tasks are so monolithic that they cannot be broken down into smaller pieces (little and often, remember). So in this case, you could spend one minute working on the first step, and then enter the next step at the end of the list. That little bit at the beginning may be just what is needed to break your resistance to working on this task. See also  
   
-<http://www.markforster.net/blog/2008/10/3/how-to-phrase-task-items.html>  
+[http://www.markforster.net/blog/2008/10/3/how-to-phrase-task-items.html]({{ site.baseurl }}/2008/10/03/how-to-phrase-task-items/)  
   
 and  
   
-<http://www.markforster.net/forum/post/802161>
+<http://markforster.squarespace.com/forum/post/802161>
 
 ---
 

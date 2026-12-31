@@ -156,7 +156,7 @@ I had thought of trying that myself, but haven't yet. It could work very well, I
   
 It's similar to one - which I have tried out - in which I divided the list into blocks of ten and then circled round each block until no tasks stood out. Sort of like a short page version of Autofocus, except that on each pass I re-divided the list into "pages" of 10s.  
   
-<http://markforster.squarespace.com/blog/2020/3/25/ten-tasks.html>  
+[http://markforster.squarespace.com/blog/2020/3/25/ten-tasks.html]({{ site.baseurl }}/2020/03/25/ten-tasks/)  
   
 It actually worked extremely well except that the length of time it took to make each pass meant it was bad at dealing with urgent tasks if I wasn't near the end of the list.  
   

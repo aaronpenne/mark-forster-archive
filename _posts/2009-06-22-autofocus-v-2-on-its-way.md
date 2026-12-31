@@ -189,7 +189,7 @@ Jonathan, thanks for the hint about "rebooting," that's indeed a much more effec
 **Author:** Ruth
 **Date:** 2009-06-22
 
-Could have used it on a Monday morning...<wink>...but will be delighted to read about it whenever you gift us with it.
+Could have used it on a Monday morning...\<wink>...but will be delighted to read about it whenever you gift us with it.
 
 ---
 

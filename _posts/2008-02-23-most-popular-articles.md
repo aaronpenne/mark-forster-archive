@@ -60,8 +60,8 @@ Of course, staying current is the key to continued success via DIT principles, b
 **Author:** Mark Forster
 **Date:** 2008-02-23
 
-For those interested my main article on clearing backlogs is at <http://www.markforster.net/muddy-field/>  
+For those interested my main article on clearing backlogs is at <http://markforster.squarespace.com/muddy-field/>  
   
-Also see the Discussion Forum on Clearing Backlogs at <http://www.markforster.net/display/ShowPost?moduleId=821779&postId=158664#post158664>
+Also see the Discussion Forum on Clearing Backlogs at <http://markforster.squarespace.com/display/ShowPost?moduleId=821779&postId=158664#post158664>
 
 ---

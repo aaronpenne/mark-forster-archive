@@ -33,7 +33,7 @@ Definitely worth trying out, especially as it’s entirely free. If you are impr
 
 - Acting as a reminder system for Evernote, rather more efficiently than Evernote itself.
 
-- Letters to [your future self](2016-03-11-calling-your-future-self-to-account.md)
+- Letters to [your future self]({{ site.baseurl }}/2016/03/11/calling-your-future-self-to-account/)
 
 
 ## Comments

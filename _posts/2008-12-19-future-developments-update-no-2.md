@@ -56,7 +56,7 @@ One of the things which I am looking at today is to identify the things which I 
 
 Mark,  
   
-For those of us who are being tortured by your daily updates <grin>, would you consider a small, private group of beta testers to help you refine your system?  
+For those of us who are being tortured by your daily updates \<grin>, would you consider a small, private group of beta testers to help you refine your system?  
   
 You could set it up so that the testers should not divulge any details of the system without your consent and, in return for an early look, they must provide feedback and suggestions for improvement.   
   

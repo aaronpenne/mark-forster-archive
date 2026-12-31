@@ -89,7 +89,7 @@ I've been getting consistent results for a long time now. The changes have been 
 **Author:** Alan Baljeu
 **Date:** 2012-02-25
 
-<<as long as is necessary to give a full description of the system and the principles behind it.>>  
+<\<as long as is necessary to give a full description of the system and the principles behind it.>>  
   
 Sounds good. I hope in your full description you take into account the slowness of people like me to grasp and understand how to apply principles like Urgency and how to apply it.
 
@@ -233,7 +233,7 @@ Desperate Karl
 **Author:** Laurent
 **Date:** 2012-03-06
 
-<<Any thoughts on how Final Version might work in conjunction with GTD? (getting things done) >>  
+<\<Any thoughts on how Final Version might work in conjunction with GTD? (getting things done) >>  
   
 @Mark : extract a short list every time you change contexts, and process it with FV.
 

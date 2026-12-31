@@ -29,7 +29,7 @@ More about this soon.
 
 - No pressure to do any particular tasks
 
-- Relies entirely on intuition, i.e. [“standing out”](2017-07-25-standing-out.md)
+- Relies entirely on intuition, i.e. [“standing out”]({{ site.baseurl }}/2017/07/25/standing-out/)
 
 
 ## Comments

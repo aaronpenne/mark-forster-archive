@@ -6,7 +6,7 @@ original_url: "http://markforster.squarespace.com/blog/2017/8/13/shes-only-just-
 layout: post
 ---
 
-*Here’s an update from my daughter in Australia, posted with her permission, (not the same daughter who did the Bridgathon in London with me two years ago). It’s very relevant to my recently reposted article [“Feeling Good”](2017-07-25-the-most-important-thing-ive-ever-written.md)*
+*Here’s an update from my daughter in Australia, posted with her permission, (not the same daughter who did the Bridgathon in London with me two years ago). It’s very relevant to my recently reposted article [“Feeling Good”]({{ site.baseurl }}/2017/07/25/the-most-important-thing-ive-ever-written/)*
 
 In just over two months’ time we will be moving again, the third time in nine months. This will be the last time hopefully for at least thirty or more years, as we have found our forever home. Only a couple of kilometres away from where we are currently living.
 

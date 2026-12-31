@@ -27,7 +27,7 @@ I would welcome input, either in the Comments to this post or in the Forum, from
 **Author:** avrum
 **Date:** 2011-06-02
 
-<<What I think is needed is a clear manual which is much easier to follow.>>  
+<\<What I think is needed is a clear manual which is much easier to follow.>>  
   
 Love it!
 
@@ -134,7 +134,7 @@ Also I find coaches tend to be circular in applying their own methods. It's like
 **Author:** Alan Baljeu
 **Date:** 2011-06-02
 
-<At the moment I'm favouring the terms Future Reality and Present Reality, which I find add a bit of focus to the vision and give a more definite place of "residence" for the Future Self. >  
+\<At the moment I'm favouring the terms Future Reality and Present Reality, which I find add a bit of focus to the vision and give a more definite place of "residence" for the Future Self. >  
   
 Maybe it's just me, but I feel presumptuous to talk about Future Reality and Future Self, when I really don't know if it's anything like the actual future. I prefer to think of a Potential Self.
 

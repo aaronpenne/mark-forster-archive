@@ -267,11 +267,11 @@ I suppose you could apply that way of working to any list.
 **Author:** Will
 **Date:** 2018-01-05
 
-<<This is not a philosophical question. It is a practical question.>>  
+<\<This is not a philosophical question. It is a practical question.>>  
   
 Can't it be both?   
   
-<<If there is any possibility of your committing yourself to something it should be on the list. If something is not going to have an effect on your life now, then it should either be brought forward for further consideration at a specified time in the future, or weeded out. >>  
+<\<If there is any possibility of your committing yourself to something it should be on the list. If something is not going to have an effect on your life now, then it should either be brought forward for further consideration at a specified time in the future, or weeded out. >>  
   
 Noodling at this helps me understand your first response. The process does not require a firm definition of what should go on the list. You feed it with what you feel you might commit to and in reviewing the list you determine what should be there.
 
@@ -291,11 +291,11 @@ To claim the expense I need to get an invoice, put it through the Byzantine xpen
 
 @Christopher  
   
-<<What you are doing with the highlighting is you introduce a mechanism to put pressure on some tasks. That is against the concept of HITM as stated by Mark in recent blog posts.>>  
+<\<What you are doing with the highlighting is you introduce a mechanism to put pressure on some tasks. That is against the concept of HITM as stated by Mark in recent blog posts.>>  
   
 Fine by me. I was using Mark's thoughts about attenuation.  
   
-<<Attenuation is almost the opposite effect to clumping. It is what happens to tasks on the list that don’t get done quickly. As other tasks around them get done so they get surrounded by deleted tasks. This has the effect of drawing attention to those undone tasks. The more the list gets attenuated the more the undone tasks stand out physically. This gives important information to your intuition. You can increase the contrast between tasks by joining contiguous deleted tasks by joining them together with a vertical line in the left margin. This gives you a very good picture at a glance of how many tasks remain on any given page>>  
+<\<Attenuation is almost the opposite effect to clumping. It is what happens to tasks on the list that don’t get done quickly. As other tasks around them get done so they get surrounded by deleted tasks. This has the effect of drawing attention to those undone tasks. The more the list gets attenuated the more the undone tasks stand out physically. This gives important information to your intuition. You can increase the contrast between tasks by joining contiguous deleted tasks by joining them together with a vertical line in the left margin. This gives you a very good picture at a glance of how many tasks remain on any given page>>  
   
 @Ben  
   

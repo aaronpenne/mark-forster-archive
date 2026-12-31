@@ -215,6 +215,6 @@ Donna:
   
 << Did this method ever become an e-book? >>  
   
-No, it didn't. I came across problems which I didn't succeed in solving to my satisfaction. See <http://markforster.squarespace.com/blog/2017/12/1/high-intensity-use-of-time-a-decision.html>
+No, it didn't. I came across problems which I didn't succeed in solving to my satisfaction. See [http://markforster.squarespace.com/blog/2017/12/1/high-intensity-use-of-time-a-decision.html]({{ site.baseurl }}/2017/12/01/high-intensity-use-of-time-a-decision/)
 
 ---

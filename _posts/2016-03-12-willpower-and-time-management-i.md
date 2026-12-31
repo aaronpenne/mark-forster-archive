@@ -43,7 +43,7 @@ That's absolutely correct. In other words if we are not producing the results we
   
 But as with all systems we have to build on what we've got.  
   
-<http://markforster.squarespace.com/blog/2006/9/17/the-way-i-want-it.html>
+[http://markforster.squarespace.com/blog/2006/9/17/the-way-i-want-it.html]({{ site.baseurl }}/2006/09/17/the-way-i-want-it/)
 
 ---
 

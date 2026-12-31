@@ -30,7 +30,7 @@ My biggest question is how you determine when you are done, and do you rework a 
   
 Alan, I think Mark's answer to your question would be the same as that in another thread:   
   
-<<I think it's important with large projects to be clear what you mean by "finishing". For instance, if you are reading a book have you only finished when you've read the entire book, or are you taking it chapter by chapter? Only you can define this, and it's important that you are clear about it when you start the task. >> <http://www.markforster.net/forum/post/1285362>  
+<<I think it's important with large projects to be clear what you mean by "finishing". For instance, if you are reading a book have you only finished when you've read the entire book, or are you taking it chapter by chapter? Only you can define this, and it's important that you are clear about it when you start the task. >> <http://markforster.squarespace.com/forum/post/1285362>  
   
 God bless.
 

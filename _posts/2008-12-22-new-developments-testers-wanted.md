@@ -154,7 +154,7 @@ As a side note, never underestimate the power of a week of snow days to catch up
 **Author:** Frank
 **Date:** 2008-12-22
 
-Let's all hope that in one week and six days, Mark doesn't announce that the system doesn't really work after all <grin>
+Let's all hope that in one week and six days, Mark doesn't announce that the system doesn't really work after all \<grin>
 
 ---
 

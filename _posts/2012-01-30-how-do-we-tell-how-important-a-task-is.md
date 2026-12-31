@@ -74,7 +74,7 @@ Seraphim: << If you are using your list as a "catch-all", then you might have ma
   
 Mark: << Yes, I usually put a question mark after that sort of item, e.g. "Sail round world?" to show that the task is actually to decide whether or not to do it. Once I've made the decision the task is deleted if the answer is "No" and is re-entered as something like "Sail round world - action needed now" if the answer is "Yes". >>  
   
-( <http://www.markforster.net/blog/2012/1/26/urgency-the-natural-way-to-prioritize.html> )   
+( [http://www.markforster.net/blog/2012/1/26/urgency-the-natural-way-to-prioritize.html]({{ site.baseurl }}/2012/01/26/urgency-the-natural-way-to-prioritize/) )   
   
   
 I am guessing this really isn't a contradiction, but just two possible options. For some items, maybe you feel the urgency to decide what to do with it, so you leave it as "Sail round world?" But for other items, you feel no urgency to explore that item at all, so you just drop it. If it pops up again by itself, you can reconsider it at that point.  

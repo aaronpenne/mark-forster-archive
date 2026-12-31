@@ -34,7 +34,7 @@ So what it all boils down to is:
 
 Mark:   
   
-<<But most important, we are crying out for results and not getting results impacts our lives and work.>>  
+<\<But most important, we are crying out for results and not getting results impacts our lives and work.>>  
   
 Love that statement. Though the underpinning anxiety/resistance would probably kick the arse out of any system, no? Curious to see how you're going to handle this.
 

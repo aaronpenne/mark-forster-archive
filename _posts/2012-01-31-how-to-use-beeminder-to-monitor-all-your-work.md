@@ -110,7 +110,7 @@ Hope it goes well for you. The key is not to over commit to start off with. Grad
 **Author:** avrum
 **Date:** 2012-02-01
 
-<<but to achieve what you set out to do.>>  
+<\<but to achieve what you set out to do.>>  
   
 Your rules helped craft my list last night. I knew that I was watching my 18 mo toddler today. Reflecting on how much time I would have (not much), I picked 7 tasks (and that might be too ambitious). We'll find out tonight.
 

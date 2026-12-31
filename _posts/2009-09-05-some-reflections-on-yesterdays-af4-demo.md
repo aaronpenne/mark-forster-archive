@@ -95,7 +95,7 @@ I agree, more than just the AF4 rules, I got plenty of inspiration from the actu
 
 I can also appreciate the overhead Mark had through the digital documentation. Creating the PDF version of the demo took me nearly half as much time as it took Mark to actually do all that stuff and blog about it.  
   
-<http://www.markforster.net/forum/post/882055>
+<http://markforster.squarespace.com/forum/post/882055>
 
 ---
 

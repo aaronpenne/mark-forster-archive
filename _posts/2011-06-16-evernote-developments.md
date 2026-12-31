@@ -99,7 +99,7 @@ I opened OneNote up again just now and tried to reproduce something like the abo
   
 Can OneNote do something like this for instance:  
   
-<http://www.markforster.net/storage/ScreenClip.png> ?  
+<http://markforster.squarespace.com/storage/ScreenClip.png> ?  
   
 It shows how I can sort candidates for the illustrations to one of the chapters in my forthcoming e-book "Impressionist Painters and Their Models" - all the pictures shown use the same woman as model.
 
@@ -177,7 +177,7 @@ jFenter:
   
 That's right. And you can highlight all the notes you want and move all the links into the task in one go:  
   
-<http://www.markforster.net/storage/Note%20Links.png>
+<http://markforster.squarespace.com/storage/Note%20Links.png>
 
 ---
 
@@ -268,7 +268,7 @@ However the great advantage of Evernote over OneNote to me is not whether the on
   
 I've put up a picture of the Evernote Roll at:  
   
-<http://www.markforster.net/storage/The%20Evernote%20Roll..png>
+<http://markforster.squarespace.com/storage/The%20Evernote%20Roll..png>
 
 ---
 
@@ -306,7 +306,7 @@ Evernote on the other hand is like being able to choose between GTD, DIT, Dreams
 
 Alan:  
   
-<<That EverNote roll reminds me of Canvas for OneNote:>>  
+<\<That EverNote roll reminds me of Canvas for OneNote:>>  
   
 Am I right in thinking Canvas was a prototype which is yet to see the light of day in a final version?  
   
@@ -354,7 +354,7 @@ That's it. So EverNote is the better product. :-)
   
 Indeed.  
   
-<http://www.markforster.net/storage/Evernote%20Medley.png>
+<http://markforster.squarespace.com/storage/Evernote%20Medley.png>
 
 ---
 
@@ -374,7 +374,7 @@ Then repeat:
 **Author:** clarita
 **Date:** 2011-07-05
 
-an easy way to get text and photos in evernote.. c. <a href="<http://www.clicktoapp.com/">click.to> Website</a>
+an easy way to get text and photos in evernote.. c. <a href="http://www.clicktoapp.com/">click.to> Website</a>
 
 ---
 

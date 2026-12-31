@@ -228,7 +228,7 @@ Mark,
   
 When there is no more "outstanding work", i.e. either when it's finished or when I am waiting for one or many external inputs and can't make the project go any further forward without any of these inputs.  
   
-<<Or when you are on track with the progress and deadlines that you have set yourself with regard to that project? >>  
+<\<Or when you are on track with the progress and deadlines that you have set yourself with regard to that project? >>  
   
 That assumes prior planning of projects, setting deadlines for the normal course of actions, knowing whether you are ahead or behind schedule. (I'm not arguing this, just ah-ha!-ing it) Which means that, with prior planning, when you are ahead of your deadlines, you may tick the project off as "up-to-date", and are free not to take action on it on every pass. But you're also free to take action with the calm, cool and boldness of being on top of things, or else, every project would be either just-in-time or late.
 

@@ -33,7 +33,7 @@ can't wait to learn what you have created
 
 So is this the continuation of the experimentation you first mention way back in July? The one that eventually gave us Real Autofocus?  
   
-<http://markforster.squarespace.com/blog/2017/7/1/high-volume-high-speed-low-resistance.html>
+[http://markforster.squarespace.com/blog/2017/7/1/high-volume-high-speed-low-resistance.html]({{ site.baseurl }}/2017/07/01/high-volume-high-speed-low-resistance/)
 
 ---
 

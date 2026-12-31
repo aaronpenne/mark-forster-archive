@@ -196,7 +196,7 @@ Great idea!
 
 Mark Forster:  
   
-<<Being interruptive is the whole idea. It brings your attention back from wherever it may have wandered off to. >>  
+<\<Being interruptive is the whole idea. It brings your attention back from wherever it may have wandered off to. >>  
   
 D'oh! The zen stick/head-smacking moment. The killer has left the clue out for all to see and I passed right over it.  
   
@@ -283,7 +283,7 @@ I had to think about the answer to that, since I have never done it without havi
 
 Mark:  
   
-<<You have to make a decision to stop the timer, which means that you must have noticed that you are drifting, which may well stop you drifting.>>  
+<\<You have to make a decision to stop the timer, which means that you must have noticed that you are drifting, which may well stop you drifting.>>  
   
 Are you suggesting I add "Stop timer" to my Autofocus list. If so, I ran into this problem:   
   

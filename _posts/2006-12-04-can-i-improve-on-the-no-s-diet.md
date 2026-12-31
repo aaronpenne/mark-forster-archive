@@ -34,7 +34,7 @@ Day OneI weighed myself this morning to establish my baseline (B). Tomorrow my t
 Having bought a new set of bathroom scales, I am now decreasing my target weight in increments of a quarter pound instead of half a pound. That means that the target weight decreases four times a week instead of twice. Otherwise the method remains exactly the same.
 
 **Update** on Thursday, March 29, 2007 at 10:57 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

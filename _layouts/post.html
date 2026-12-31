@@ -1,50 +1,40 @@
 ---
 layout: default
 ---
-
-<article
-  class="post h-entry"
-  itemscope
-  itemtype="http://schema.org/BlogPosting"
->
-  <header class="post-header">
-    <h1 class="post-title p-name" itemprop="name headline">
-      {{ page.title | escape }}
-    </h1>
-    <p class="post-meta">
-      <time
-        class="dt-published"
-        datetime="{{ page.date | date_to_xmlschema }}"
-        itemprop="datePublished"
-      >
-        {%- assign date_format = site.minima.date_format | default: "%B %-d, %Y"
-        -%} {{ page.date | date: date_format }}
-      </time>
-      {%- if page.author -%} •
-      <span itemprop="author" itemscope itemtype="http://schema.org/Person"
-        ><span class="p-author h-card" itemprop="name"
-          >{{ page.author }}</span
-        ></span
-      >
-      {%- endif -%} {%- if page.categories -%} • Categories: {{ page.categories
-      | join: ", " }} {%- endif -%}
-    </p>
-  </header>
-
-  <div class="post-content e-content" itemprop="articleBody">{{ content }}</div>
-
-  {%- if page.original_url -%}
-  <div class="post-footer">
-    <p>
-      <small
-        >Original post:
-        <a href="{{ page.original_url }}" target="_blank"
-          >{{ page.original_url }}</a
-        ></small
-      >
-    </p>
+{%- assign parts = content | split: '<h2 id="comments">Comments</h2>' -%}
+{%- assign body = parts[0] | strip -%}
+<p class="post-nav">
+  {%- if page.next %}<a href="{{ page.next.url | relative_url }}">« {{ page.next.title | escape }}</a> | {% endif -%}
+  <a href="{{ '/' | relative_url }}">Main</a>
+  {%- if page.previous %} | <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title | escape }} »</a>{% endif -%}
+</p>
+<article>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%A, %B %-d, %Y" }}</time>
+    {%- if page.categories.size > 0 %} <span>in {{ page.categories | join: ", " | escape }}</span>{% endif %}</p>
+  <div class="body">
+    {%- if body == "" %}
+    <p class="gap">The text of this post was not captured in the first pass and will be restored. For now you can <a href="{{ page.original_url }}">read it on the original site</a>.</p>
+    {%- else %}
+    {{ body }}
+    {%- endif %}
   </div>
-  {%- endif -%}
-
-  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+  <p class="meta"><a href="{{ page.original_url }}">Original post</a></p>
 </article>
+{%- if parts.size > 1 %}
+<section class="comments" id="comments">
+  <h2>Reader Comments</h2>
+  {%- assign blocks = parts[1] | split: '<p><strong>Author:</strong> ' -%}
+  {%- for block in blocks offset: 1 -%}
+  {%- assign head = block | split: '</p>' | first -%}
+  {%- assign who = head | split: '<strong>Date:</strong>' -%}
+  {%- assign name = who[0] | strip -%}
+  {%- assign full = head | append: '</p>' -%}
+  {%- assign text = block | remove_first: full | strip %}
+  <div class="comment{% if name == 'Mark Forster' %} by-mark{% endif %}">
+    <div class="body">{{ text }}</div>
+    <p class="signature">{{ who[1] | strip | date: "%B %-d, %Y" }} | <b>{{ name }}</b></p>
+  </div>
+  {%- endfor %}
+</section>
+{%- endif %}

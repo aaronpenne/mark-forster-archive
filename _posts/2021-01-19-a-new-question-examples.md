@@ -167,7 +167,7 @@ And I‘m experimenting with the „new question“ - not easy because it‘s qu
 **Date:** 2021-01-20
 
 Christian G. :   
-<After using electronic task management systems for a couple of years I returned to pen-an-paper combined with an electronic feeder list>  
+\<After using electronic task management systems for a couple of years I returned to pen-an-paper combined with an electronic feeder list>  
   
 I am interested by your system and your electronic feeder list !
 

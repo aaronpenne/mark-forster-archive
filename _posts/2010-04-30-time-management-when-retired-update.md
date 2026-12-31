@@ -124,9 +124,9 @@ Mark: You had me at "it's like AF"! I await with eagerness of a kind I see in my
 **Author:** nuntym
 **Date:** 2010-05-01
 
-<<The new system is a sort of combination of DIT and AF4 with a few extras thrown in! >>  
+<\<The new system is a sort of combination of DIT and AF4 with a few extras thrown in! >>  
   
-<<It will be the same as DIT and DWM - a page a day diary/schedule. >>  
+<\<It will be the same as DIT and DWM - a page a day diary/schedule. >>  
   
 Very interesting Mark!  
   

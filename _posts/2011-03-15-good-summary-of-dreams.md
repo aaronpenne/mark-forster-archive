@@ -33,7 +33,7 @@ The link to the book you posted doesn't appear to work. Any chance you could dou
 I finished \_Dreams\_ a little while ago, and it was excellent!  
   
 Mark's link above works for me, but you can also find it in his blog post here:  
-<http://www.markforster.net/blog/2011/1/29/how-to-make-your-dreams-come-true.html>  
+<http://markforster.squarespace.com/blog/2011/1/29/how-to-make-your-dreams-come-true.html>  
   
 Plenty of authors have suggested writing out your future vision and then following various daily techniques to move toward it, but what sets Mark's method apart is the way it integrates that "other" part of you: the part that would rather be napping, eating ice cream, or checking your email one more time.  
   

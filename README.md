@@ -1,6 +1,6 @@
 # Mark Forster Archive
 
-A comprehensive archive of Mark Forster's productivity blog, preserving his influential work on time management systems like Autofocus, Do It Tomorrow, and Final Version Perfected (FVP).
+An unofficial archive of Mark Forster's productivity blog, preserving his influential work on time management systems like Autofocus, Do It Tomorrow, and Final Version Perfected (FVP).
 
 ## 🌐 View the Archive
 
@@ -17,7 +17,7 @@ A comprehensive archive of Mark Forster's productivity blog, preserving his infl
 ### Popular Posts
 - [**"Dreams" - The Underestimated Book**](https://aaronpenne.github.io/mark-forster-archive/2008/02/28/dreams-the-underestimated-book/)
 - [**Secrets of Productive People**](https://aaronpenne.github.io/mark-forster-archive/2016/02/11/secrets-of-productive-people/)
-- [**100 Little Hacks to Get Work Finished**](https://aaronpenne.github.io/mark-forster-archive/2007/10/15/101-little-hacks-to-help-you-get-your-work-finished-more-qui/)
+- [**101 Little Hacks to Get Work Finished**](https://aaronpenne.github.io/mark-forster-archive/2007/10/15/101-little-hacks-to-help-you-get-your-work-finished-more-qui/)
 - [**A Message from Mark's Daughter Anna**](https://aaronpenne.github.io/mark-forster-archive/2015/07/23/a-message-from-marks-daughter-anna/)
 
 ### Categories
@@ -27,45 +27,35 @@ A comprehensive archive of Mark Forster's productivity blog, preserving his infl
 - **Reviews** - Book and system reviews
 - **Road Tests** - System trials and reports
 
-## 📖 Archive Structure
+## 📖 What is here so far
 
-- **1,029 blog posts** (2006-2021) with full formatting preserved
-- **All reader comments** maintained verbatim
-- **Cross-linked navigation** between related posts
-- **Categories and metadata** preserved
-- **Jekyll/GitHub Pages** compatible for easy hosting
+- **1,029 blog posts** from 2006 to 2024, with reader comments
+- Links between archived posts stay inside the archive
 
-## 🔗 Navigation
+Known gaps, being restored from a fresh capture of the original site:
 
-- **Browse by date**: Posts organized chronologically on the website
-- **Search by topic**: Use GitHub's search or browse categories
-- **Follow links**: Internal post references link to archived versions
-- **Original URLs**: Each post includes link to original
+- 63 posts have a title but no text yet
+- 29 long comment threads stop at 50 comments
+- Many links, bold text and images inside posts are missing
+- The two forums and the standalone pages (TM Systems, Final Version FAQs, Autofocus instructions) are not included yet
 
 ## 💾 For Developers
 
-### Project Structure
 ```
-mark-forster-archive/
-├── _posts/                    # All blog posts in Jekyll format
-├── _layouts/                  # Jekyll templates
-├── _config.yml               # Jekyll configuration
-├── crawler.py                # Main web crawler script
-├── post_extractor.py         # Content extraction logic
-├── link_converter.py         # URL processing utilities
-├── blog_post_urls.json       # Complete URL index
-└── requirements.txt          # Python dependencies
+_posts/                  Blog posts with comments, as Markdown
+_layouts/, _includes/    Page templates
+assets/style.css         Recreates the look of the original site
+index.html, archive.html Home page and the full list by year
+tools/capture.py         Saves untouched copies of the original pages
 ```
 
-### Key Scripts
-- **crawler.py**: Main crawler that extracts posts from markforster.squarespace.com
-- **post_extractor.py**: Parses individual blog posts and extracts content/comments
-- **link_converter.py**: Converts internal links to work with archived structure
+`tools/capture.py` is slow and resumable. Run `python3 tools/capture.py OUT` again to carry on where it stopped.
 
 ### Running Locally
 ```bash
 # Install Jekyll (if not already installed)
-gem install jekyll bundler
+gem install jekyll -v 3.10.0
+gem install kramdown-parser-gfm jekyll-feed jekyll-seo-tag jekyll-sitemap webrick
 
 # Serve locally
 jekyll serve
@@ -80,7 +70,7 @@ All posts are stored in `_posts/` with Jekyll front matter:
 ---
 title: "Post Title"
 author: "Mark Forster"
-date: "Monday, August 14, 2006 at 16:19"
+date: 2006-08-14
 original_url: "http://markforster.squarespace.com/blog/2006/8/14/post-title.html"
 layout: post
 ---

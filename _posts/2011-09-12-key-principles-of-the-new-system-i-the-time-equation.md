@@ -187,7 +187,7 @@ Now that really would be a system!
 
 Hi Mark:   
   
-<At the same time the principle of balancing the rational and intuitive brain has also been adhered to, making a synthesis between the unique principles of DIT and the subsequent systems.>  
+\<At the same time the principle of balancing the rational and intuitive brain has also been adhered to, making a synthesis between the unique principles of DIT and the subsequent systems.>  
   
 I find this very interesting indeed. Particularly so as I have routinely switched between DIT and AF over the last few years because I miss the features mentioned of each. The features seem juxtaposed. So I do wonder how this can be reconciled!
 

@@ -147,7 +147,7 @@ Lines = making not yet processed tasks stand out ?
 **Author:** Alison Reeves
 **Date:** 2012-02-08
 
-<<Sorry to disappoint you, but I typed all three of my books myself, and I don't think the publisher's proofreaders found any mistakes in any of the three. They were basically published as far as the basic text is concerned exactly as I typed them.>>  
+<\<Sorry to disappoint you, but I typed all three of my books myself, and I don't think the publisher's proofreaders found any mistakes in any of the three. They were basically published as far as the basic text is concerned exactly as I typed them.>>  
   
 Wow Mark, this is impressive. I do business writing for a living and it's rare to find someone who can do this, so well done! I have all three of your books and haven't noticed any errors either. Have you got a target date for publishing yet?
 
@@ -225,7 +225,7 @@ A random thought that just occurred to me is to leave some lines after a hard ta
 **Author:** avrum
 **Date:** 2012-02-08
 
-<<The easy tasks give an illusion of progress>>  
+<\<The easy tasks give an illusion of progress>>  
   
 Seth Godin remarked (I forget where/when) that this problem is inherent with all task management systems.   
   
@@ -300,7 +300,7 @@ No way this is right!
 
 The clues that it can all be one long list and that the focus is on important stuff, rather than easy stuff, makes me think of a Colley's Rule implementation:  
   
-<http://www.markforster.net/blog/2007/2/5/the-resistance-principle-and-colleys-rule.html>
+[http://www.markforster.net/blog/2007/2/5/the-resistance-principle-and-colleys-rule.html]({{ site.baseurl }}/2007/02/05/the-resistance-principle-and-colleys-rule/)
 
 ---
 
@@ -544,7 +544,7 @@ You leave that house, per Colley's Rule, searching for a second house that is mo
 The above leads to the staircase histogram, which results in all the rest of my figures.  
   
   
-<<Bear in mind that with the sort of items it is usually used with, houses, cars, restaurants, job offers and the like there is unlikely to be a huge number available that meet your specifications. So adding another pick may simply result in your running out of choices.>>  
+<\<Bear in mind that with the sort of items it is usually used with, houses, cars, restaurants, job offers and the like there is unlikely to be a huge number available that meet your specifications. So adding another pick may simply result in your running out of choices.>>  
   
 I did play around with small sample sizes, and actually the results are much the same. I just didn't write up the small samples, because the mid probabilities vary so much with N.  
   

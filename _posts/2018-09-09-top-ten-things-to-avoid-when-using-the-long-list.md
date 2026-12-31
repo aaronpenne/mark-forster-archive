@@ -135,7 +135,7 @@ Different circumstances. Rule 3 is about the inadvisability of starting a new li
 
 Below the AF4 instructions,in response to a question by a reader, Mark wrote:  
   
-<<Annette: you might want to start a new list for AF4 rather than use your existing one if your existing list is very long. That is because the best way to break a new system is by overwhelming it before you've got used to how it works. The best way to start a new list is to write a short list of things which you are currently actively working on, and then add tasks to it as you thing of them or as they come up in the normal course of work.>>
+<\<Annette: you might want to start a new list for AF4 rather than use your existing one if your existing list is very long. That is because the best way to break a new system is by overwhelming it before you've got used to how it works. The best way to start a new list is to write a short list of things which you are currently actively working on, and then add tasks to it as you thing of them or as they come up in the normal course of work.>>
 
 ---
 

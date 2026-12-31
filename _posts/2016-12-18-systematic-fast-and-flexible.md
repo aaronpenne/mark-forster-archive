@@ -33,7 +33,7 @@ I think I may have found the answer. More on this soon.
 
 2. [**Final Version Perfected (FVP)**](http://markforster.squarespace.com/blog/2015/5/21/the-final-version-perfected-fvp.html) is systematic and flexible, but not fast. The scanning algorithm responds well to what is going on, but often involves repeatedly scanning most of the list.
 
-3. [**The Next Hour**](2016-07-02-the-next-hour-of-your-life.md) is flexible and fast, but not systematic. It allows you to do a lot of work, but not systematically deal with all your commitments.
+3. [**The Next Hour**]({{ site.baseurl }}/2016/07/02/the-next-hour-of-your-life/) is flexible and fast, but not systematic. It allows you to do a lot of work, but not systematically deal with all your commitments.
 
 
 ## Comments

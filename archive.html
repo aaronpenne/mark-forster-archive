@@ -1,0 +1,16 @@
+---
+layout: default
+title: Archive
+permalink: /archive/
+---
+<h1>Archive</h1>
+<p>{{ site.posts | size }} posts, newest first.</p>
+{%- assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+{%- for y in years %}
+<h2 class="year" id="y{{ y.name }}">{{ y.name }}</h2>
+<ul class="post-list">
+  {%- for post in y.items %}
+  <li><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+  {%- endfor %}
+</ul>
+{%- endfor %}

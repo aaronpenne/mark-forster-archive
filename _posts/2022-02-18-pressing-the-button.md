@@ -70,7 +70,7 @@ Thanks Mark, this has been thought-provoking and has given me some ideas.
   
 Much like the Random method, this experiment seems to challenge the assumption that the key to productivity is deciding what tasks to do, and what order to do them in, which is the focus of almost every time management system I've ever seen (except the Random method).   
   
-<http://markforster.squarespace.com/blog/2014/1/22/random-time-management.html>  
+[http://markforster.squarespace.com/blog/2014/1/22/random-time-management.html]({{ site.baseurl }}/2014/01/22/random-time-management/)  
   
 The valuable activity is not the decision-making -- this is so counter-intuitive but I really believe it is true.  
   

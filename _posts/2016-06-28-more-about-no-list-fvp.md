@@ -78,7 +78,7 @@ Neil C:
   
 << does No-List FVP have an algorithm as such? It feels to me that if it does, it is very minimal >>  
   
-Yes, it's given in my previous post at <http://markforster.squarespace.com/blog/2016/6/27/and-the-winner-is.html>
+Yes, it's given in my previous post at [http://markforster.squarespace.com/blog/2016/6/27/and-the-winner-is.html]({{ site.baseurl }}/2016/06/27/and-the-winner-is/)
 
 ---
 
@@ -107,7 +107,7 @@ This system makes a lot more sense to me than some recent approaches.
 **Author:** Neil C
 **Date:** 2016-06-29
 
-<<Yes, it's given in my previous post at <http://markforster.squarespace.com/blog/2016/6/27/and-the-winner-is.html>>>  
+<<Yes, it's given in my previous post at [http://markforster.squarespace.com/blog/2016/6/27/and-the-winner-is.html]({{ site.baseurl }}/2016/06/27/and-the-winner-is/)>>  
   
 Thanks, Mark - yes, the more I look at the steps the more I see a defined algorithm.  
   
@@ -129,7 +129,7 @@ I previously noted my difficulties with the no-list methods, but this no-fvp see
 **Author:** Neil C
 **Date:** 2016-06-29
 
-<<Yes, it's [the algorithm] given in my previous post at <http://markforster.squarespace.com/blog/2016/6/27/and-the-winner-is.html>>>  
+<<Yes, it's [the algorithm] given in my previous post at [http://markforster.squarespace.com/blog/2016/6/27/and-the-winner-is.html]({{ site.baseurl }}/2016/06/27/and-the-winner-is/)>>  
   
 Thanks, Mark. The more I look at the steps, the more I see a definite algorithm.  
   
@@ -144,7 +144,7 @@ Martin Williams. I'm very intrigued as to how you use NLFVP to help with intermi
 **Author:** Neil C
 **Date:** 2016-06-30
 
-<<Yes, it's [the algorithm] given in my previous post at <http://markforster.squarespace.com/blog/2016/6/27/and-the-winner-is.html>>>  
+<<Yes, it's [the algorithm] given in my previous post at [http://markforster.squarespace.com/blog/2016/6/27/and-the-winner-is.html]({{ site.baseurl }}/2016/06/27/and-the-winner-is/)>>  
   
 Thanks, Mark. The more I look at the steps, the more I see a definite algorithm.  
   

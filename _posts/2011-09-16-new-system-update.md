@@ -140,11 +140,11 @@ Hindsight:
   
 You will find tons of open-source discussion on this website. See for example:  
   
-Free-form notebook <http://www.markforster.net/forum/post/1582112>  
+Free-form notebook <http://markforster.squarespace.com/forum/post/1582112>  
   
-Experimenting with systems <http://www.markforster.net/forum/post/1582809>  
+Experimenting with systems <http://markforster.squarespace.com/forum/post/1582809>  
   
-Favourite notational hacks <http://www.markforster.net/forum/post/1587838>
+Favourite notational hacks <http://markforster.squarespace.com/forum/post/1587838>
 
 ---
 
@@ -233,9 +233,9 @@ But some (a lot?) of us like to be teased, and get little hints about how Mark i
 
 +JMJ+  
   
-@ubi: <<But some (a lot?) of us like to be teased, and get little hints about how Mark is getting on with the new system. That's one of the reasons we come to this site. >>  
+@ubi: <\<But some (a lot?) of us like to be teased, and get little hints about how Mark is getting on with the new system. That's one of the reasons we come to this site. >>  
   
-That is correct. And besides, all the speculation CAN bear fruit. Like for example the system I am using, which I mentioned here: <http://www.markforster.net/blog/2011/9/13/so-where-has-it-got-to-today.html#comment15042261>  
+That is correct. And besides, all the speculation CAN bear fruit. Like for example the system I am using, which I mentioned here: [http://www.markforster.net/blog/2011/9/13/so-where-has-it-got-to-today.html#comment15042261]({{ site.baseurl }}/2011/09/13/so-where-has-it-got-to-today/)  
   
 If it wasn't for all the hints Mark was giving, nor if Mark had just revealed his system right away, I wouldn't have this system, which is working remarkably well for me.  
   

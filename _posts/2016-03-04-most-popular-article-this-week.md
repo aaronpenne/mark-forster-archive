@@ -69,6 +69,6 @@ Tom:
   
 << Why do you call it a "no list system" when, in the same breath, you refer to "the list"? >>  
   
-<http://markforster.squarespace.com/blog/2016/2/12/what-is-a-no-list-system.html>
+[http://markforster.squarespace.com/blog/2016/2/12/what-is-a-no-list-system.html]({{ site.baseurl }}/2016/02/12/what-is-a-no-list-system/)
 
 ---

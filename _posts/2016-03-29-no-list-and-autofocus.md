@@ -243,7 +243,7 @@ Um, I might have missed something, but if you write down the task you are about 
 **Date:** 2016-03-29
 
 Wooba, that's essentially the same question I had also (above at 17:02):  
-<http://markforster.squarespace.com/blog/2016/3/29/no-list-and-autofocus.html#comment21544804>  
+[http://markforster.squarespace.com/blog/2016/3/29/no-list-and-autofocus.html#comment21544804]({{ site.baseurl }}/2016/03/29/no-list-and-autofocus/)  
   
 But you asked it much more succinctly than I did! :-)
 

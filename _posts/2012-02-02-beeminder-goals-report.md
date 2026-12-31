@@ -30,7 +30,7 @@ https://www.beeminder.com/mforster1uk/goals/miles
 https://www.beeminder.com/mforster1uk/goals/weight
 
 **Update** on Thursday, February 2, 2012 at 20:16 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

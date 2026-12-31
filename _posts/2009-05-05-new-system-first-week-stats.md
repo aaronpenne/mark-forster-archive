@@ -207,7 +207,7 @@ Mark,
   
 as you said so perceptively in your response to my query in  
   
-<http://www.markforster.net/forum/post/716129#post720026>  
+<http://markforster.squarespace.com/forum/post/716129#post720026>  
   
 "The real question is not how many tasks you have carried out, but what the overall result is"  
   

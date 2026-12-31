@@ -46,7 +46,7 @@ I’ll keep you posted!
 I didn’t finish the testing because I got some better ideas for the system. Nevertheless I managed a good number of the items on the list. I’ve crossed out the ones I succeeded in doing.
 
 **Update** on Sunday, March 6, 2016 at 18:18 by
-[![Registered Commenter](/universal/images/transparent.png "Registered Commenter")Mark Forster](/member/markforster "Registered Commenter")
+Mark Forster
 
 
 ## Comments

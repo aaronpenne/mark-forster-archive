@@ -82,7 +82,7 @@ It doesn’t always work, but majority’s in favor.
 
 Mark:  
   
-<<How do you decide which item to sit with for an extended period of time? Doesn't that involve some form of scanning the list?>>  
+<\<How do you decide which item to sit with for an extended period of time? Doesn't that involve some form of scanning the list?>>  
   
 It does usually involve scanning a list, but not nearly so often. And the item is usually chosen as something I consider "high impact" in terms of the value it would bring to my present and future life.   
   
@@ -158,7 +158,7 @@ I noticed an interesting phenomenon when I tried Alternative Version-FV (FV-AV) 
   
 Now, this wasn't always the case, and there were still some high-resistance items which didn't move quickly in this system (e.g., reading a difficult textbook)--probably because I didn't work on them very long each time they were selected.  
   
-This topic of resistance interests me, for sure. I'm not sure if this is turning into a blog series. I'll add my two cents on one point... I think Mark's distinction between resisting doing something and resisting not doing something is a powerful one. (See: <http://markforster.squarespace.com/blog/2021/1/19/a-new-question-examples.html> ) The first kind of resistance slows you down but the second kind of resistance propels you forward and makes you want to finish stuff. My experience with "What am I resisting not doing?" largely paralleled Mark's (<http://markforster.squarespace.com/blog/2021/2/3/continuing-the-experiment.html> ). It worked as a stand-alone question but not with a list. (And it seems stressful and cognitively taxing to keep asking yourself a stand-alone question--that's partly why I discontinued it.) I'm not sure if Mark is revisiting this idea. It seemed like a breakthrough when he introduced it.
+This topic of resistance interests me, for sure. I'm not sure if this is turning into a blog series. I'll add my two cents on one point... I think Mark's distinction between resisting doing something and resisting not doing something is a powerful one. (See: [http://markforster.squarespace.com/blog/2021/1/19/a-new-question-examples.html]({{ site.baseurl }}/2021/01/19/a-new-question-examples/) ) The first kind of resistance slows you down but the second kind of resistance propels you forward and makes you want to finish stuff. My experience with "What am I resisting not doing?" largely paralleled Mark's (<http://markforster.squarespace.com/blog/2021/2/3/continuing-the-experiment.html> ). It worked as a stand-alone question but not with a list. (And it seems stressful and cognitively taxing to keep asking yourself a stand-alone question--that's partly why I discontinued it.) I'm not sure if Mark is revisiting this idea. It seemed like a breakthrough when he introduced it.
 
 ---
 

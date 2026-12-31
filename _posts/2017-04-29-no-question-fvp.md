@@ -147,7 +147,7 @@ Definitely one task called Post.
   
 Use the level of granularity that you find suits the work. It will vary from project to project.  
   
-I suggest you read <http://markforster.squarespace.com/blog/2015/6/9/follow-up-to-the-productive-day-challenge.html> and <http://markforster.squarespace.com/blog/2015/6/7/the-productive-day-challenge.html>
+I suggest you read [http://markforster.squarespace.com/blog/2015/6/9/follow-up-to-the-productive-day-challenge.html]({{ site.baseurl }}/2015/06/09/follow-up-to-the-productive-day-challenge/) and [http://markforster.squarespace.com/blog/2015/6/7/the-productive-day-challenge.html]({{ site.baseurl }}/2015/06/07/the-productive-day-challenge/)
 
 ---
 
@@ -246,7 +246,7 @@ FVP-Q (as in "FVP minus the question")
 Subsequent discussion posts go into a lot of depth experimenting with this and comparing to "questioned" FVP.  
   
 For example, see Mark's blog post "Dotting Power":  
-<http://markforster.squarespace.com/blog/2015/6/10/dotting-power.html>  
+[http://markforster.squarespace.com/blog/2015/6/10/dotting-power.html]({{ site.baseurl }}/2015/06/10/dotting-power/)  
   
 I used this method myself for quite a while, though I somehow remembered an additional step after completing a task. This extra step was "look at the last dotted task", which sets a kind of baseline, before scanning forward from the last completed item to find other things that stand out.
 
