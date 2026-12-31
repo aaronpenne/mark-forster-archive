@@ -1,7 +1,9 @@
 # Reading lists for the topic trails page. `post` is the file name in _posts/ without ".md".
+# `systems` (optional) lists ids from systems.yml.
 - id: procrastination
   title: Procrastination
   intro: Ways to get moving on something you keep putting off, from a one-line trick to the deeper causes.
+  systems: [first-and-last, random]
   posts:
     - post: 2008-07-30-ill-just-get-the-file-out-conquer-procrastination-for-ever
       note: The one-line trick. Promise yourself only the first tiny step, and see what happens.
@@ -20,6 +22,7 @@
 - id: resistance
   title: Resistance
   intro: Mark returned to this subject for over fifteen years and changed his mind along the way. Read these in date order to follow his thinking.
+  systems: [resistance-principle, random, resistance-zero]
   posts:
     - post: 2007-01-13-the-resistance-principle
       note: Ask "What am I resisting?" and do that. He admits he never managed to keep it up for long.
@@ -36,6 +39,7 @@
 - id: projects
   title: Projects
   intro: Starting projects, keeping them alive, and deciding how many to have.
+  systems: [spinning-plates]
   posts:
     - post: 2007-03-01-how-to-get-any-project-up-and-running
       note: Start here. Do something on the project, first thing, every day.
@@ -106,6 +110,7 @@
 - id: lists
   title: Long lists or short lists
   intro: Should you write down everything, or only the next few things? He argued both sides, so the dates matter here.
+  systems: [five-two, simple-scanning, fvp]
   posts:
     - post: 2016-01-30-types-of-list-vi-so-which-is-best
       note: He compares five kinds of list and picks the very short "no list" kind.

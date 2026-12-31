@@ -89,3 +89,8 @@ footer { margin-top: 64px; padding: 24px 0; border-top: 1px solid #d9e1e5; font-
   .timeline th { margin: 18px 0 6px; font-size: 18px; border-bottom: 2px solid #16394a; }
   .timeline td:has(ul)::before { content: attr(data-family); display: block; margin-top: 8px; color: #55646e; }
 }
+
+.trail-list { display: flex; flex-wrap: wrap; gap: 6px 22px; padding: 0; list-style: none; }
+.reading-list { max-width: 720px; padding-left: 26px; }
+.reading-list li { margin-bottom: 12px; }
+.reading-list time { color: #55646e; font-size: 15px; white-space: nowrap; }

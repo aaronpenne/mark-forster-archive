@@ -1,11 +1,13 @@
 ---
-layout: default
+layout: guide
 title: Topic trails
+description: Short reading lists from Mark Forster’s blog on procrastination, resistance, projects, email and more.
 permalink: /topics/
 ---
 <h1>Topic trails</h1>
-<p>Short reading lists that take you through Mark’s posts on one subject. The choice of posts and the notes beside them are ours. The posts are his.</p>
-<ul>
+<p class="lead">Short reading lists that take you through Mark’s posts on one subject.</p>
+<p>The posts are his. The choice of posts and the notes under them were added for this archive.</p>
+<ul class="trail-list">
   {%- for trail in site.data.trails %}
   <li><a href="#{{ trail.id }}">{{ trail.title }}</a></li>
   {%- endfor %}
@@ -15,5 +17,12 @@ permalink: /topics/
   <h2 id="{{ trail.id }}">{{ trail.title }}</h2>
   <p>{{ trail.intro | smartify }}</p>
   {% include reading-list.html items=trail.posts %}
+  {%- if trail.systems %}
+  <p>Related systems:
+    {%- for id in trail.systems %}
+    {%- assign system = site.data.systems | where: 'id', id | first %}
+    <a href="{{ '/systems/' | append: id | append: '/' | relative_url }}">{{ system.name }}</a>{% unless forloop.last %},{% endunless %}
+    {%- endfor %}</p>
+  {%- endif %}
 </section>
 {%- endfor %}
