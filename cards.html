@@ -1,0 +1,18 @@
+---
+layout: guide
+title: Rule cards
+description: Printable cards with the steps of Mark Forster's time management systems.
+permalink: /systems/cards/
+---
+{%- assign all = site.data.systems | sort: "date" -%}
+<h1>Rule cards</h1>
+<p class="lead">The steps of each system on a card you can print and keep with your list.</p>
+<p>Tick the ones you want, or leave them all unticked to print the whole set. <button type="button" onclick="window.print()">Print cards</button></p>
+<p>AF4 Revised has no card yet, because its rules are only on the original forum.</p>
+<div class="rule-cards">
+{%- for s in all %}{% if site.data.system_rules[s.id] %}
+<div class="pick"><label><input type="checkbox"> Print this one<span class="sr">: {{ s.name | escape }}</span></label>
+{% include system-card.html s=s %}
+<p><a href="{{ '/systems/' | append: s.id | append: '/' | relative_url }}">More about {{ s.name | escape }}</a></p></div>
+{%- endif %}{% endfor %}
+</div>

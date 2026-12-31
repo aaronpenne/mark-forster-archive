@@ -8,7 +8,7 @@ An unofficial archive of Mark Forster's productivity blog, preserving his influe
 
 The site has two parts:
 
-- **The guide**, at the front, was written for this archive. [Systems](https://aaronpenne.github.io/mark-forster-archive/systems/) says which system fits which situation, compares them and shows when each appeared.
+- **The guide**, at the front, was written for this archive. [Systems](https://aaronpenne.github.io/mark-forster-archive/systems/) says which system fits which situation, compares them and shows when each appeared. Each system has its own page with Mark's later comments about it, and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) to print.
 - **[The original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)** is the copy of Mark's site.
 
 ## 📚 Key Topics & Systems
@@ -52,9 +52,12 @@ blog/, archive.html      The blog's front page and the full list by year
 _layouts/default.html    Page template for the blog, styled by assets/style.css
 _layouts/guide.html      Page template for the guide, styled by assets/guide.css
 _data/systems.yml        Facts about each system
+_data/system_rules.yml   Steps for the rule cards
+_data/system_comments.yml  Mark's comments shown on the system pages
 _data/guide_nav.yml      The guide's menu and home page cards
 index.html, systems.html The guide's home page and systems index
 _systems/                One page per system
+cards.html               The rule cards page
 tools/capture.py         Saves untouched copies of the original pages
 ```
 
