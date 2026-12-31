@@ -5,7 +5,7 @@ layout: default
 {%- assign body = parts[0] | strip -%}
 <p class="post-nav">
   {%- if page.next %}<a href="{{ page.next.url | relative_url }}">« {{ page.next.title | escape }}</a> | {% endif -%}
-  <a href="{{ '/' | relative_url }}">Main</a>
+  <a href="{{ '/blog/' | relative_url }}">Main</a>
   {%- if page.previous %} | <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title | escape }} »</a>{% endif -%}
 </p>
 <article>
@@ -31,7 +31,7 @@ layout: default
   {%- assign name = who[0] | strip -%}
   {%- assign full = head | append: '</p>' -%}
   {%- assign text = block | remove_first: full | strip %}
-  <div class="comment{% if name == 'Mark Forster' %} by-mark{% endif %}">
+  <div class="comment{% if name == 'Mark Forster' %} by-mark{% endif %}" id="c{{ forloop.index }}">
     <div class="body">{{ text }}</div>
     <p class="signature">{{ who[1] | strip | date: "%B %-d, %Y" }} | <b>{{ name }}</b></p>
   </div>

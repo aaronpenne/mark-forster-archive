@@ -6,7 +6,10 @@ An unofficial archive of [markforster.squarespace.com](http://markforster.square
 
 ## What is here
 
-All 1,031 blog posts we know of, with reader comments, in the look of the original site. TM Systems, the Final Version FAQs, the Autofocus instructions and their translations are here too.
+- **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,031 posts we know of, with reader comments, in the look of the original site. Includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
+- **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each. Added later, and labelled so.
+- **[Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/)** and **[Topics](https://aaronpenne.github.io/mark-forster-archive/topics/)**: an introduction, and posts by subject. Added later, and labelled so.
+- **[Search](https://aaronpenne.github.io/mark-forster-archive/search/)**: every post, comment and page. Allows for misspellings. Also added later.
 
 Still being restored from a fresh capture of the original:
 
@@ -22,12 +25,21 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | Path | Purpose |
 | --- | --- |
 | `_posts/` | Blog posts and comments |
+| `blog/`, `archive.html` | The blog's front page and the full list by year |
+| `_layouts/default.html`, `assets/style.css` | Look of the blog, as on the original site |
+| `_layouts/guide.html`, `assets/guide.css` | Look of the guide, based on Apple's Human Interface Guidelines |
+| `index.html`, `start-here.html`, `topics.html`, `systems.html`, `cards.html`, `_systems/` | Guide pages |
+| `_data/guide_nav.yml` | Guide menu and home page |
+| `_data/start_here.yml`, `_data/trails.yml` | Posts listed on Start here and Topics |
+| `_data/systems.yml`, `_data/system_*.yml` | Facts, rules and Mark's quotes for each system |
+| `search.html`, `assets/search.js` | Search page |
+| `assets/search/` | Search index, generated |
 | `pages/` | Standalone pages and category lists, generated |
-| `_layouts/`, `_includes/`, `assets/` | Page templates and styling |
 | `tools/capture.py` | Saves untouched copies of the original pages |
 | `tools/build_posts.py` | Rebuilds blog posts from the capture, with links and formatting |
 | `tools/build_pages.py` | Rebuilds the standalone pages and category lists |
 | `tools/build_forums.py` | Turns captured forum topics into archive pages |
+| `tools/build_search.py` | Rebuilds the search index from the built site |
 
 Other Python files in the root belong to the first crawl in 2025 and are no longer used.
 
@@ -36,11 +48,12 @@ gem install jekyll -v 3.10.0
 gem install kramdown-parser-gfm jekyll-feed jekyll-seo-tag jekyll-sitemap webrick
 jekyll serve
 
-pip install beautifulsoup4 lxml
+pip install beautifulsoup4 lxml PyYAML
 python3 tools/capture.py CAPTURE_DIR        # slow; run again to resume
 python3 tools/build_posts.py CAPTURE_DIR
 python3 tools/build_pages.py CAPTURE_DIR
 python3 tools/build_forums.py CAPTURE_DIR
+jekyll build && python3 tools/build_search.py   # after any change to content or systems.yml
 ```
 
 All writing belongs to Mark Forster and the people who commented. This project is not affiliated with his estate.

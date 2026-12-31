@@ -1,0 +1,6 @@
+- { id: day, name: "Day lists" }
+- { id: autofocus, name: "Autofocus" }
+- { id: final, name: "Final Version" }
+- { id: long, name: "Other full lists" }
+- { id: short, name: "Short or no list" }
+- { id: project, name: "Projects" }

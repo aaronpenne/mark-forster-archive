@@ -1,0 +1,7 @@
+<article class="card" id="card-{{ include.s.id }}">
+  <h3>{{ include.s.name | escape }}{% if include.s.abbr %} <small>{{ include.s.abbr }}</small>{% endif %}</h3>
+  <ol>
+    {%- for step in site.data.system_rules[include.s.id] %}<li>{{ step | escape }}</li>{% endfor -%}
+  </ol>
+  <p>Mark Forster, {{ include.s.date | date: "%Y" }}. Summary added later.</p>
+</article>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url != '/' %}{{ page.title | escape }} | {% endif %}Mark Forster Archive</title>
+  <meta name="description" content="{{ page.description | default: 'A guide to Mark Forster’s time management systems, and a copy of his original blog.' | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/guide.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the page</a>
+  <header>
+    <div class="wrap">
+      <p class="name"><a href="{{ '/' | relative_url }}">Mark Forster Archive</a></p>
+      <nav aria-label="Main">
+        <ul>
+          {%- for item in site.data.guide_nav %}
+          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          {%- endfor %}
+          <li><a class="original" href="{{ '/blog/' | relative_url }}">See original blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    {% include added-label.html %}
+    {{ content }}
+  </main>
+  <footer><div class="wrap">Unofficial archive. Mark Forster’s writing is © Mark Forster.</div></footer>
+</body>
+</html>
