@@ -54,8 +54,7 @@ class Capture:
         self.out = Path(out)
         (self.out / "raw").mkdir(parents=True, exist_ok=True)
         self.manifest = self.out / "manifest.jsonl"
-        self.delay = self.fastest = delay
-        self.calm = 0
+        self.delay = delay
         self.done = {}
         if self.manifest.exists():
             for line in self.manifest.read_text(encoding="utf-8").splitlines():
@@ -74,10 +73,8 @@ class Capture:
             time.sleep(self.delay)
             status, ctype, final, body = self.request(ROOT + url)
             if status == 429 or b"429 Too Many Requests" in body[:1500]:
-                pause = 60 * 2 ** min(attempt, 2)
-                self.delay = min(self.delay + 0.5, 8)
-                self.calm = 0
-                print(f"throttled, waiting {pause}s, then {self.delay:.1f}s apart", flush=True)
+                pause = 480  # the site allows a few hundred pages, then needs a rest
+                print(f"throttled, resting {pause}s", flush=True)
                 time.sleep(pause)
                 continue
             if status == 0 or status >= 500:
@@ -98,9 +95,6 @@ class Capture:
         with self.manifest.open("a", encoding="utf-8") as f:
             f.write(json.dumps(row) + "\n")
         self.done[url] = row
-        self.calm += 1
-        if self.calm % 20 == 0:
-            self.delay = max(self.delay - 0.5, self.fastest)
         return body if status == 200 else b""
 
     @staticmethod
