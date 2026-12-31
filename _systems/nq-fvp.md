@@ -20,7 +20,7 @@ The dotted first task still matters. It is what draws you back towards the oldes
 - **Quick scans.** Weighing up every task takes too long, and leads you to dot too many.
 - **A short enough list.** Put less on it, or weed it hard. It can’t get you to do more than you are able to ([2022](/2022/04/23/some-aspects-of-nq-fvp-part-2/)).
 
-Mark’s own lists levelled off at about 80 or 90 tasks ([2022](/2022/04/23/some-aspects-of-nq-fvp-part-2/#comments:~:text=At%20this%20precise%20moment%20I%20have%2068)). He built a list up as he went, rather than writing everything down at the start, and carried his dots over to the next day ([2017](/2017/04/29/no-question-fvp/#comments:~:text=1day%29%20list%3F)). If something can’t be done in the next few days, use a reminder ([2022](/2022/04/23/some-aspects-of-nq-fvp-part-2/#comments:~:text=I%20don%27t%20remember%20specifying%20a%20period%2C%20though)).
+Mark’s own lists levelled off at about 80 or 90 tasks ([2022](/2022/04/23/some-aspects-of-nq-fvp-part-2/#comments:~:text=At%20this%20precise%20moment%20I%20have%2068)). In 2021 he worked out that 54 would be the best number for him, enough for one day. To stay there, delete the first open task each time you add a new one ([2021](/forum/post/2784793/#post2784799)). He built a list up as he went, rather than writing everything down at the start, and carried his dots over to the next day ([2017](/2017/04/29/no-question-fvp/#comments:~:text=1day%29%20list%3F)). If something can’t be done in the next few days, use a reminder ([2022](/2022/04/23/some-aspects-of-nq-fvp-part-2/#comments:~:text=I%20don%27t%20remember%20specifying%20a%20period%2C%20though)).
 
 ## Working on a few things only
 

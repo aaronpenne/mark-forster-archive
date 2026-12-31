@@ -14,6 +14,8 @@ In the book you do the tasks in the order you wrote them. You can choose, but th
 
 “That's it,” Mark told a reader. “Don't make it more complicated.” ([2020](/2020/09/07/testimonial-secrets-of-productive-peoples-52-system/#comments:~:text=All%20you%20have%20to%20do%20is%20just%20write%20down%20five))
 
+Mix large tasks, which take several turns, with small ones you can finish in one go. It is a good idea to put the day’s biggest challenge first ([2015](/forum/post/2549540/#post2549622)).
+
 ## Other lengths
 
 The first number is how many tasks you start with. The second is how many are left when you top up. Try different ones to see what suits you ([2016](/2016/04/12/no-list-types-i-the-hammer/)).
@@ -29,7 +31,7 @@ The [Three Task Method](/systems/3t/) is an earlier one, 3/1.
 
 A second list grows longer and longer, and fills up with things you could be doing, which aren’t always the ones you should be doing. If you want one, Mark thought you would be better off with [the Final Version Perfected](/systems/fvp/) ([2020](/2020/09/07/testimonial-secrets-of-productive-peoples-52-system/#comments:~:text=That%27s%20a%20mistake)).
 
-It isn’t a test of memory, as if you had to learn your 500 tasks by heart ([2015](/forum/post/2537081/#post2539930)). Reminders are fine for something you must do on a certain day, but not for “Work on Project A” ([2022](/forum/post/2790789/#post2790792)).
+It isn’t a test of memory, as if you had to learn your 500 tasks by heart ([2015](/forum/post/2537081/#post2539930)). In Mark’s experience people forget only what they don’t want to do ([2015](/forum/post/2537081/#post2539196)). Reminders are fine for something you must do on a certain day, but not for “Work on Project A” ([2022](/forum/post/2790789/#post2790792)).
 
 ## Projects
 
@@ -39,7 +41,7 @@ For a project with many parts, write its name as one of the five. When you reach
 
 ## Who it suits
 
-In 2020 Mark compared it with a long list such as FVP. The 5/2 list is quick and effective, but you need to be on top of your work and take the initiative. A long list is slower and more thorough, and better when you have a lot to juggle. Try both ([2020](/fv-forum/post/2777843/#post2777882)). The 5/2 list suits people who know what they want and go straight for it. A long list suits those whose achievements come out of many possibilities ([2021](/fv-forum/post/2777843/#post2778343)).
+In 2020 Mark compared it with a long list such as FVP. The 5/2 list is quick and effective, but you need to be on top of your work and take the initiative. A long list is slower and more thorough, and better when you have a lot to juggle. Try both ([2020](/fv-forum/post/2777843/#post2777882)). The 5/2 list suits people who know what they want and go straight for it. A long list suits those whose achievements come out of many possibilities ([2021](/fv-forum/post/2777843/#post2778343)). A long list may also be better for something you do several times a day, because here you have to think of it at the right time ([2022](/forum/post/2788909/#post2788936)).
 
 ## How it turned out
 

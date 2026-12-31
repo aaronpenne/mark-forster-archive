@@ -17,9 +17,18 @@ If something needs doing now, do it ([2016](/2016/07/17/more-thoughts-on-the-ran
 
 ## Why the counting matters
 
-Counting crossed-out lines and sliding both favour older tasks. The emptier a page gets, the more likely its last tasks are to be chosen, so nothing stays on the list for long. Without the slide, a task a week old would have no better chance than one you added five minutes ago ([2014](/2014/01/22/random-time-management/#comments:~:text=That%20will%20result%20in%20the%20odds%20being%20equal)).
+Counting crossed-out lines and sliding both favour older tasks. The emptier a page gets, the more likely its last tasks are to be chosen, so nothing stays on the list for long. Without the slide, a task a week old would have no better chance than one you added five minutes ago ([2014](/2014/01/22/random-time-management/#comments:~:text=That%20will%20result%20in%20the%20odds%20being%20equal)). Mark tested this with the numbers 1 to 20. Without the slide it took him 80 throws to get them all. With it, 20 would have been enough ([2023](/forum/post/2794005/#post2794351)).
 
 The number of lines on the page is the right setting. With a smaller number you can get stuck on a page, and with a larger one you can skip a page ([2016](/2016/07/11/random-thoughts-on-the-random-method/)). Random numbers will surprise you, because they don’t behave the way people expect ([2014](/2014/01/22/random-time-management/)).
+
+## Why it works
+
+Mark said he didn’t fully know, but suggested some reasons ([2014](/forum/post/2275650/#post2277838)):
+
+- You are spared the strain of deciding.
+- The hard part of a task is starting it, and the number gets you past that.
+- It breaks the habit of always turning to the same tasks.
+- It’s fun not knowing what comes next.
 
 ## What to put on the list
 
@@ -33,11 +42,13 @@ It isn’t good for something you want to do regularly. It may come up two or th
 
 ## Urgent tasks
 
-The number generator knows nothing about your priorities. Mark tried several ways to add them. One was “dot and do”. You put a small circle beside tasks that may become pressing. At any point you can dot a task and do it, and then count on from there ([2016](/2016/07/15/a-simple-amendment-to-the-random-method/)). Another was a list for the day. In 2014 he expected this to work extremely well ([2014](/forum/post/2451220/#post2453255)), but when he tried it he felt under pressure, and it spoiled the best thing about the method ([2016](/2016/07/14/the-random-method-with-day-list/)). On the forum he suggested three more:
+The number generator knows nothing about your priorities. Mark tried several ways to add them. One was “dot and do”. You put a small circle beside tasks that may become pressing. At any point you can dot a task and do it, and then count on from there ([2016](/2016/07/15/a-simple-amendment-to-the-random-method/)). Another was a list for the day. In 2014 he expected this to work extremely well ([2014](/forum/post/2451220/#post2453255)), but when he tried it he felt under pressure, and it spoiled the best thing about the method ([2016](/2016/07/14/the-random-method-with-day-list/)). On the forum he suggested more:
 
 - **Three sections.** Head them Must Do (five or six tasks at most), Should Do (twenty at most) and Could Do. Throw a die, always counting open tasks from the top. The Must Do tasks get done very quickly and the rest more slowly ([2014](/forum/post/2295850/#post2296809)).
+- **Marked tasks.** Mark the tasks you must work on. If a number would take you past one, stop there instead. Mark as few as you can ([2014](/forum/post/2295850/#post2297347)).
 - **On the way.** Between the task you have just done and the one the number gives you, you may do anything that stands out ([2015](/forum/post/2449893/#post2465297), [2015](/forum/post/2449893/#post2466366)).
 - **Taking turns.** Go through the list once as in [Autofocus](/systems/af1/), without having to do anything on a page, then once with random numbers. In May 2014 Mark said this worked extremely well and was fast enough for all but the most urgent tasks ([2014](/forum/post/2346490/#post2349623)).
+- **Older days only.** Draw a line at the start of each day. Use random numbers for the earlier days, then go through yesterday and today by [Simple Scanning](/systems/simple-scanning/). Mark described this in March 2023, when he had tried it for only a day ([2023](/forum/post/2793270/#post2793348)).
 
 Two days after “dot and do” he decided the method is best left alone. Whatever you use to add priorities slows down everything else ([2016](/2016/07/17/more-thoughts-on-the-random-method/)). He said the same in 2022: the point is to be free of your feelings about what to do next, so there is no sense in feeding them back in ([2022](/forum/post/2788177/#post2788187)).
 

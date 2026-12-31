@@ -13,7 +13,7 @@ You keep a list of about an hour’s work and top it up as you go. It is good fo
 5. Appointments don’t count towards the hour. If you have a two-hour meeting, you can list tasks for when it ends.
 6. Finish the day with nothing left on the list ([2016](/2016/07/02/the-next-hour-of-your-life/)).
 
-You can change the order, but only if you need to ([2016](/2016/07/29/the-random-hour-v-the-next-hour-of-your-life/)). Mark’s secret was to think less about doing the next task than about not doing anything else ([2019](/forum/post/2744265/#post2744535)).
+You can change the order, but only if you need to ([2016](/2016/07/29/the-random-hour-v-the-next-hour-of-your-life/)). Mark thought it a good thing if that takes a little effort ([2016](/forum/post/2547537/#post2636728)). Mark’s secret was to think less about doing the next task than about not doing anything else ([2019](/forum/post/2744265/#post2744535)).
 
 ## Where to keep it
 
@@ -29,6 +29,6 @@ Mark’s list one Friday came to 49 tasks. Given that list in the morning, he wo
 
 ## How it turned out
 
-It grew out of [the 5/2 list](/systems/five-two/) ([2016](/2016/10/11/the-next-hour/)). In August 2016 Mark said it was probably the best system without a master list that he had designed ([2016](/forum/post/2614343/#post2623573)). In July 2016 Mark tried adding random numbers, but he kept overloading the list and missed controlling the order, and went back ([2016](/2016/07/29/the-random-hour-v-the-next-hour-of-your-life/)). In October he said it stood out above all his other methods for difficult times ([2016](/2016/10/11/the-next-hour/)). In 2017 it was his favourite system without a master list, and the kind he suggested for people who are overloaded ([2017](/2017/03/03/report-on-progress/#comments:~:text=I%20suggest%20you%20use%20one%20of%20the)). In 2021 he still used it when he was away from home ([2021](/2016/07/02/the-next-hour-of-your-life/#comments:~:text=I%20still%20use%20it%20myself)).
+It grew out of [the 5/2 list](/systems/five-two/) ([2016](/2016/10/11/the-next-hour/)). In August 2016 Mark said it was probably the best system without a master list that he had designed ([2016](/forum/post/2614343/#post2623573)). In July 2016 Mark tried adding random numbers, but he kept overloading the list and missed controlling the order, and went back ([2016](/2016/07/29/the-random-hour-v-the-next-hour-of-your-life/)). In October he said it stood out above all his other methods for difficult times ([2016](/2016/10/11/the-next-hour/)). That month he also worked on a more complicated version that would suit paper, but it didn’t work out ([2016](/forum/post/2547537/#post2636806), [2016](/forum/post/2547537/#post2637627)). In 2017 it was his favourite system without a master list, and the kind he suggested for people who are overloaded ([2017](/2017/03/03/report-on-progress/#comments:~:text=I%20suggest%20you%20use%20one%20of%20the)). In 2021 he still used it when he was away from home ([2021](/2016/07/02/the-next-hour-of-your-life/#comments:~:text=I%20still%20use%20it%20myself)).
 
 He also asked whether to drop anything undone when the time runs out, and thought there was some good in the idea ([2016](/2016/10/11/the-next-hour/#comments:~:text=I%20like%20the%20idea%20of%20working%20on%20a%20list)).

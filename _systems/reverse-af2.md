@@ -15,6 +15,7 @@ After every task you go back to the beginning of the list and look down until so
 
 - Most of your attention goes to the beginning of the list, and you feel you are pushing your way through it ([2020](/2020/02/11/reverse-af2/)).
 - Nothing is dismissed. You see the early tasks so often that you either do them or decide you never will ([2020](/2020/02/11/reverse-af2/#comments:~:text=No%2C%20I%20didn%27t%20feel%20it%20was%20necessary)).
+- You have to look at the hard tasks before you can reach an easy one. A really hard task might need a hundred looks, but at 25 tasks a day that takes only four days. Look at each one long enough to decide, and don’t just pass over it ([2023](/forum/post/2793921/#post2793923)).
 - You don’t look at the whole list each time. Mark didn’t find this a problem, because the tasks at the end are ones you have just written and still have in mind ([2020](/2020/02/11/reverse-af2/)).
 
 Mark also tried staying on a page once he had done something there. That made it much like [Autofocus](/systems/af1/) and lost most of the feeling of moving forward ([2020](/2020/02/11/reverse-af2/#comments:~:text=Yes%2C%20I%20did.%20It%20becomes%20very%20similar)).

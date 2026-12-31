@@ -25,7 +25,7 @@ The tasks you think of first are usually the ones you are least worried about. I
 
 ## When not to use it
 
-It needs a fixed amount of work and a time limit. Without them you soon have a very long list that isn’t being dealt with properly ([2017](/2017/10/05/thoughts-on-the-long-list-the-panic-list/)). If there is no real panic and you only lack your main list, Mark would write a short [Simple Scanning](/systems/simple-scanning/) list instead ([2017](/forum/post/2690952/#post2691905)).
+It needs a fixed amount of work and a time limit. Without them you soon have a very long list that isn’t being dealt with properly ([2017](/2017/10/05/thoughts-on-the-long-list-the-panic-list/)). If there is no real panic and you only lack your main list, Mark would write a short [Simple Scanning](/systems/simple-scanning/) list instead ([2017](/forum/post/2690952/#post2691905)). It can also work for a single subject you are resisting, as he suggested to someone stuck on math ([2018](/forum/post/2728605/#post2728671)).
 
 ## How it turned out
 
