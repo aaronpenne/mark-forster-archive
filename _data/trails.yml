@@ -18,7 +18,7 @@
       note: "Fix the causes: wrong work and backlogs."
 - id: resistance
   title: Resistance
-  intro: In date order. He changed his mind.
+  intro: In date order. Mark changed his mind.
   systems: [resistance-principle, random, resistance-zero]
   posts:
     - post: 2007-01-13-the-resistance-principle
@@ -26,15 +26,15 @@
     - post: 2009-01-13-reducing-resistance
       note: "Rereading a list lowers resistance."
     - post: 2010-09-30-using-resistance-as-a-guide
-      note: "Resistance points to what matters."
+      note: "Do the task you resist most first."
     - post: 2014-01-19-a-new-concept-reducing-resistance-by-randomness
       note: "Let a random number choose the task."
     - post: 2016-07-10-a-thought-about-procrastination
       note: "Passing over a task raises resistance."
     - post: 2018-10-13-problem-3-resistance
-      note: "Resistance is intuition saying “not yet”."
+      note: "Resisting a task means it does not suit this moment."
     - post: 2022-06-13-resistance-the-key-time-management-concept
-      note: "Rereading a list lowers resistance, again."
+      note: "Each scan of a list lowers resistance."
 - id: projects
   title: Projects
   systems: [spinning-plates]
@@ -83,26 +83,26 @@
     - post: 2012-01-30-how-do-we-tell-how-important-a-task-is
       note: "Ask how long you can put up with waiting."
     - post: 2017-07-25-standing-out
-      note: "Let intuition pick the task."
+      note: "Scan the list. Do the task that stands out."
     - post: 2022-02-18-pressing-the-button
       note: "An exercise in choosing fast."
     - post: 2008-06-19-overcoming-procrastination-over-decisions
       note: "Practise on small decisions."
 - id: lists
   title: Long or short lists
-  intro: In date order. He changed his mind.
+  intro: In date order. Mark changed his mind.
   systems: [five-two, simple-scanning, fvp]
   posts:
     - post: 2016-01-30-types-of-list-vi-so-which-is-best
-      note: "Five kinds compared. He picks “no list”."
+      note: "Five kinds compared. Mark picks “no list”."
     - post: 2016-02-12-what-is-a-no-list-system
       note: "“No list” means five tasks or fewer."
     - post: 2017-10-06-thoughts-on-the-long-list-accepting-that-it-wont-all-get-don
-      note: "A long list filters tasks. You need not finish it."
+      note: "List all you might do. You need not finish it."
     - post: 2018-09-08-top-10-things-to-remember-when-using-the-long-list
       note: "Ten rules for a long list."
     - post: 2020-08-02-which-is-the-best-system
-      note: "He picks the long list, run with FVP."
+      note: "Mark picks the long list, run with FVP."
 - id: goals
   title: Goals
   posts:
@@ -113,7 +113,7 @@
     - post: 2007-05-07-how-to-get-where-you-want-to-be
       note: "Describe your life in three to five years."
     - post: 2007-10-18-is-this-the-way-i-want-it
-      note: "Find what isn't how you want it. Fix one thing."
+      note: "List what you want to change. Fix one thing."
     - post: 2007-04-25-the-whats-better-list
       note: "List what got better each day."
     - post: 2016-06-06-ridiculous-goals
