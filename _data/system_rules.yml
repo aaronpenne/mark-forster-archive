@@ -1,0 +1,308 @@
+# Steps for each system, summarised for the archive from the posts linked in systems.yml. Drives the printable cards.
+# A system with no steps here gets no card.
+
+resistance-principle:
+  - "Ask yourself: What am I resisting?"
+  - "If something comes to mind, do it."
+  - "If the answer is nothing, you are already doing the right thing. Carry on."
+  - "Keep asking through the day."
+
+first-and-last:
+  - "Keep one open list. Add tasks as they arrive."
+  - "Take the first task and the last task."
+  - "Alternate between them in bursts of 5, 10, 15 minutes and so on, adding five minutes each time."
+  - "When one is finished, replace it, taking from the top and the bottom of the list in turn."
+
+colley:
+  - "Take the first task on your list as the benchmark. Don’t do it yet."
+  - "Move down to the first task you are resisting more than that one, and do it."
+  - "Make the next task on the list the new benchmark and repeat."
+  - "Keep working round the list."
+
+dit:
+  - "Write new work on tomorrow’s page, not today’s."
+  - "Start each day with a line under today’s list. The list is now closed."
+  - "Do your Current Initiative first."
+  - "Then finish everything above the line, in any order."
+  - "Anything that truly can’t wait until tomorrow goes below the line."
+  - "If you fall more than a few days behind, cut your commitments."
+
+predict:
+  - "In the morning, write what you think you will actually do today, not what you ought to do."
+  - "Put the list out of sight."
+  - "Work through the day without looking at it."
+  - "Check it in the evening."
+
+af1:
+  - "Write everything in one list in a lined notebook. Add new tasks at the end."
+  - "Read quickly through the first page without doing anything."
+  - "Go through it again slowly until a task stands out. Work on it for as long as you feel like."
+  - "Cross it off. If it isn’t finished, or it recurs, write it again at the end."
+  - "Keep going round the same page until nothing stands out, then turn to the next."
+  - "If nothing stands out on your first pass of a page, dismiss everything left on it with a highlighter. The last page is exempt."
+  - "After the last page, go back to the first active page."
+
+af2:
+  - "Keep one list. Add new tasks at the end."
+  - "Start at the last task and work backwards until one stands out."
+  - "Do some work on it. Cross it off, and write it again at the end if needed."
+  - "Go back to the end of the list every time."
+  - "Each morning, dismiss any tasks above yesterday’s line that you haven’t touched."
+  - "Then draw a new line under the oldest block of tasks. They have until tomorrow."
+
+af3:
+  - "Keep one list in a notebook. Include the task “Change to Forward Mode”."
+  - "Start each day from the end of the list. Work back until a task feels ready, do it, then return to the end."
+  - "When “Change to Forward Mode” feels ready, go to the first active page and work page by page, as in Autofocus 1."
+  - "When you do nothing on a page, go back to working from the end. The last page is exempt."
+  - "Each morning, highlight any tasks above yesterday’s line that you haven’t touched. Review them before you let them back."
+  - "Then draw a new line under the oldest block of tasks."
+
+af4:
+  - "Draw a line under your list. Above it is the Backlog. New tasks go below, in the Active List."
+  - "Go round and round the Backlog, doing what feels ready. Unfinished tasks go to the end of the Active List."
+  - "When a whole pass of the Backlog produces nothing, take one pass through the Active List."
+  - "Go back to the Backlog. If your first pass there produces nothing, dismiss what is left."
+  - "When the Backlog is empty, draw a new line. The Active List becomes the Backlog."
+
+dwm:
+  - "Use a page-a-day diary."
+  - "Write new tasks on the page one month from today."
+  - "When you work on a task but need to return to it, write it on the page one week from today."
+  - "Treat all pages from today onwards as one list. Go round it doing what stands out."
+  - "Anything on a page before today has expired."
+
+3t:
+  - "Pick three tasks."
+  - "Work on them in turn, for as long as you like each time."
+  - "When two are finished, pick two more."
+  - "Start again with the one left over."
+
+af4-3t:
+  - "Draw a line under your list. Above it is the closed list. New tasks go below, in the open list."
+  - "Dot three tasks from the closed list and work on them in turn."
+  - "When two are finished, dot two more, starting with the task left over."
+  - "After taking what you want from the closed list, choose from one pass of the open list."
+  - "Each time you return to the closed list, choose at least one task, or dismiss the rest."
+  - "When the closed list is used up, draw a new line."
+
+superfocus:
+  - "Rule two columns on each page. New tasks go in column 1, at the end of the list."
+  - "Urgent tasks go in column 2 of the page you are on."
+  - "Go round the page doing what feels ready."
+  - "Unfinished tasks go in column 2 of the next page. Recurring tasks go to the end of column 1."
+  - "Work on everything in column 2 before you leave the page."
+  - "If you do nothing in column 1 on a visit, dismiss what is left there. The last page is exempt."
+  - "If both columns are full, do or dismiss every task in column 1."
+
+fv:
+  - "Dot the first task on the list."
+  - "Ask: What do I want to do before I do this?"
+  - "Move down to the first task that fits, dot it, and ask the same about that one."
+  - "At the end of the list, do the dotted tasks in reverse order."
+  - "Unfinished tasks go to the end of the list."
+  - "Start again from the first task left."
+
+smema:
+  - "Write three tasks."
+  - "Do the first two, in order."
+  - "Add two more."
+  - "Repeat."
+
+halving:
+  - "Do any one task on your list. Cross it out with a long line into the margin."
+  - "The line splits the list in two. Do one task from each part."
+  - "Each task you cross out makes another split. Do one task from every part, in order."
+  - "New and unfinished tasks go at the end."
+  - "Do urgent tasks outside the system."
+
+simple-powerful:
+  - "Do the task you are resisting most. Cross it out with a long line into the margin."
+  - "The line splits the list in two. In each part, do the task you are resisting most."
+  - "Carry on. Each task you cross out makes another split."
+  - "New and unfinished tasks go at the end."
+  - "Do urgent tasks outside the system."
+
+utms:
+  - "Put everything for the next couple of weeks in the Old List. New tasks go in the New List."
+  - "Work on the Old List in any order, for as long as you like."
+  - "Unfinished tasks stay in the Old List until they are done. Recurring tasks go to the New List."
+  - "Take one pass through the New List, in order. Do as many as you like."
+  - "Go back to the Old List. Do at least one task, or delete everything left in it."
+  - "When the Old List is empty, the New List takes its place."
+
+heyer:
+  - "Choose between the first and the last task on the list, and do one."
+  - "If you did the last one, ignore anything newer. Choose between the first task and the one above the task you just did."
+  - "Carry on until you do the first task."
+  - "Then start again from the new end of the list."
+  - "Only list what you are ready to do now."
+
+random:
+  - "List your tasks, one to a line."
+  - "Set a random number generator from 1 to the number of lines on a page."
+  - "Move down that many lines. Count crossed-out lines too."
+  - "If you land on a crossed-out line, slide to the next open task on the same page, going back to the top if you need to."
+  - "Do some work on it. Cross it off, and write it again at the end if needed."
+  - "If something needs doing now, do it."
+
+spinning-plates:
+  - "Write two tasks and work on them in turn until both are up to date."
+  - "Add one more. Check the earlier ones, then work on the new one."
+  - "Only add a task when nothing on the list has work outstanding."
+  - "You fail a task if you skip it for no good reason or miss its deadline."
+  - "After a pass with failures, remove as many tasks as you failed. They need not be the same ones."
+
+fvp:
+  - "Dot the first task on the list."
+  - "Ask: What do I want to do more than this?"
+  - "Move down to the first task that fits, dot it, and ask the same about that one."
+  - "At the end of the list, do the last dotted task. If it isn’t finished, write it again at the end."
+  - "Take the previous dotted task and ask the question again, looking only at tasks below the one you just did."
+  - "When you have done the first task, dot the next one left and start again."
+
+five-two:
+  - "Write five tasks."
+  - "Do some work on each in turn. If it isn’t finished, write it again at the end."
+  - "When only two are left, add three more."
+  - "For a 2/1 Hammer, alternate two tasks and replace each one as it is finished."
+
+no-list-af:
+  - "Write down a task and do it straight away. This is the only way onto the list, and only on the last page."
+  - "Write it again at the end if it recurs or needs more work."
+  - "Work page by page, as in Autofocus 1."
+  - "If you do nothing on a page all day, dismiss the page."
+
+entry-by-doing:
+  - "Write down a task and work on it at once."
+  - "Cross it out. If there is more to do today, write it again at the end."
+  - "Do every open task above the last one you crossed out, in order."
+  - "Then add a new task."
+  - "Start a fresh list each day."
+
+no-list-fvp:
+  - "Write down a task you want to do."
+  - "Ask: Is there anything I want to do first? If there is, write it on the next line."
+  - "Keep asking until the answer is no."
+  - "Do the last task on the list."
+  - "Before the next one up, ask the question again."
+  - "When the list is empty, start again."
+
+next-hour:
+  - "Write down what you intend to do over the next hour or so."
+  - "Do the tasks in order."
+  - "Keep topping up the list so there is always about an hour’s work on it."
+  - "Appointments don’t count towards the hour."
+  - "Finish the day with nothing left on the list."
+
+fast-fvp:
+  - "Dot the first task on the list. Do it now if you want to."
+  - "If not, move down the list, dotting tasks you intend to do."
+  - "As soon as you dot one you are ready to do, stop and do it."
+  - "Write it again at the end if there is more to do."
+  - "Then either do the previous dotted task, or keep dotting below the one you just did."
+  - "At the end of the list, do the last dotted task."
+  - "The first task left on the list is always dotted."
+
+flexible-af:
+  - "Move down the list, ignoring pages, until a task stands out. Do it."
+  - "Now stay on that page. Go round it until nothing stands out."
+  - "Then move on down the list as before."
+  - "Unfinished tasks go to the end. Nothing is dismissed."
+
+bounce:
+  - "Move through the list in one direction until a task stands out. Do it."
+  - "Write it again at the end if there is more to do."
+  - "Turn round and go the other way until something stands out."
+  - "At either end of the list, turn round."
+  - "Mark each task with an arrow, so you know which way to go next."
+
+nq-fvp:
+  - "Dot the first task on the list."
+  - "Move down the list, dotting whatever stands out."
+  - "At the end, do the last dotted task. If it isn’t finished, write it again at the end."
+  - "Look through the tasks below the one you just did, dotting whatever stands out."
+  - "When nothing does, do the previous dotted task."
+
+anchored-af2:
+  - "Start at the end of the list and work back until a task feels ready. Do it."
+  - "You may then do the next open task above or below it."
+  - "Carry on until you want neither."
+  - "Go back to the end of the list and start again."
+  - "Unfinished tasks go to the end. Nothing is dismissed."
+
+real-af:
+  - "Start a new list. Go round it doing what feels ready. Unfinished tasks go to the end."
+  - "Draw a short line when you finish for the day."
+  - "From the third day, start at yesterday’s tasks and work to the end of the list."
+  - "Then go back to what is left from the day before yesterday. Delete what you no longer want, defer what can wait to your calendar, and do the rest in order."
+  - "Go round yesterday’s and today’s tasks for the rest of the day."
+
+panic-list:
+  - "Put your main list aside and take a fresh sheet."
+  - "Write what must be done before the deadline, in the smallest steps you can."
+  - "After three or four, look up from the bottom and choose one. Do it."
+  - "Keep adding tasks as you think of them."
+  - "Start again from the bottom after each one, until nothing is left."
+
+simple-scanning:
+  - "Write everything in one list. Don’t mark categories or priorities."
+  - "Read it through once, quickly."
+  - "Move down the list until a task stands out. Work on it for as long as you like."
+  - "If it needs more work or it recurs, write it again at the end. Then cross it out."
+  - "Carry on down the list. At the end, go back to the beginning."
+
+reverse-af2:
+  - "Start at the beginning of the list and move down until a task stands out."
+  - "Do it. Write it again at the end if there is more to do."
+  - "Go back to the beginning every time."
+  - "Works best with a short list for the day."
+
+ten-tasks:
+  - "Write a short list of more than ten tasks. Keep adding at the end."
+  - "Mark off the first ten."
+  - "Go round them until nothing stands out."
+  - "Mark off the next ten and do the same."
+  - "At the end of the list, go back and count ten open tasks from the beginning."
+
+two-list-af2:
+  - "Write a short list and draw a line under it. Above is the Old List, below is the New List."
+  - "Scan back from the end of the Old List. Do the first task that stands out."
+  - "Scan back from the end of the New List. Do the first task that stands out."
+  - "Keep alternating, one task from each. If nothing stands out in one, go to the other."
+  - "Unfinished and recurring tasks go to the end of the New List."
+  - "When the Old List is empty, draw a new line."
+
+girkir:
+  - "Write two tasks that need regular attention, such as email."
+  - "Go through the list doing what stands out, writing each task again at the end."
+  - "At the end, add one new task. Don’t start it yet."
+  - "Go back to the beginning and repeat."
+  - "When the list gets too slow, weed it or start a new one."
+
+simple-new:
+  - "Write five to ten tasks and draw a line under them."
+  - "Do the ones you want to, in order. New and unfinished tasks go below the line."
+  - "When you reach the line, draw another at the end of the list."
+  - "Go back to the beginning. Ignore the old line."
+  - "Repeat. Add new tasks slowly."
+
+random-2021:
+  - "Set a random number generator from 1 to the number of tasks on your list."
+  - "Count down to that task and do some work on it. Cross it off, and write it again at the end if needed."
+  - "The gap splits the list in two. Do the same in the first part, then in the second."
+  - "Keep dividing the list this way."
+
+resistance-zero:
+  - "Go quickly through the whole list, dotting every task you feel no resistance to at all."
+  - "Do some work on every dotted task, starting from the end."
+  - "Write tasks again at the end if there is more to do."
+  - "Repeat. Always scan the whole list."
+
+af4r:
+  - "Head three pages New, Recurring and Unfinished. On New, write 10 to 20 tasks and draw a line under them. Those are your Old tasks. Add new ones below the line."
+  - "Go round the Old tasks, working on any that feel ready, until no more do."
+  - "Cross off each task you work on. If it comes round again, write it under Recurring. If it isn’t finished, write it under Unfinished."
+  - "Do the same with the New tasks, then the Recurring page, then the Unfinished page."
+  - "Go back to the Old tasks and do at least one. If you can’t, dismiss all that are left. Only Old tasks are ever dismissed."
+  - "When no Old tasks are left, draw a new line. The New tasks become the Old ones."

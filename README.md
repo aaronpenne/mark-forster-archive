@@ -8,7 +8,7 @@ An unofficial archive of Mark Forster's productivity blog, preserving his influe
 
 The site has two parts:
 
-- **The guide**, at the front, was written for this archive. [Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/) introduces Mark's work to newcomers, [Topic trails](https://aaronpenne.github.io/mark-forster-archive/topics/) are reading lists by subject, and [Systems](https://aaronpenne.github.io/mark-forster-archive/systems/) says which system fits which situation, compares them and shows when each appeared.
+- **The guide**, at the front, was written for this archive: [Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/), [topic trails](https://aaronpenne.github.io/mark-forster-archive/topics/), and [systems](https://aaronpenne.github.io/mark-forster-archive/systems/) with [rule cards](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) to print.
 - **[The original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)** is the copy of Mark's site.
 
 ## 📚 Key Topics & Systems
@@ -53,9 +53,13 @@ _layouts/default.html    Page template for the blog, styled by assets/style.css
 _layouts/guide.html      Page template for the guide, styled by assets/guide.css
 _data/systems.yml        Facts about each system
 _data/trails.yml         Reading lists for topics.html (start-here.html uses start_here.yml)
+_data/system_rules.yml   Steps for the rule cards
+_data/system_comments.yml  Mark's comments shown on the system pages
+_data/system_forum.yml  Mark's forum posts shown on the system pages
 _data/guide_nav.yml      The guide's menu and home page cards
 index.html, systems.html The guide's home page and systems index
 _systems/                One page per system
+cards.html               The rule cards page
 tools/capture.py         Saves untouched copies of the original pages
 ```
 

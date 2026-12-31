@@ -211,10 +211,9 @@
   name: AF4 Revised
   abbr: AF4R
   aka: ["AF4R", "AF4 (Revised)"]
-  date: 2010-12-16
-  when: "By December 2010"
+  date: 2010-12-03
   family: autofocus
-  how: "AF4 with four groups of tasks: old, new, recurring and unfinished."
+  how: "AF4 with recurring and unfinished tasks on pages of their own. Work the old tasks, then the new, the recurring and the unfinished. Come back to the old ones and do at least one, or drop what is left of them."
   good: "Seeing where your work is piling up."
   watch: "Urgent tasks are scattered over the four groups."
   quote: "This is a powerful system but still has problems getting the right balance between tasks."
@@ -223,7 +222,7 @@
     - { text: "Rules (original forum)", url: "http://markforster.squarespace.com/forum/post/1325521" }
   list: Long, in four parts
   pick: Stands out
-  prunes: unknown
+  prunes: true
   ratings: { urgent: W, finish: W, simple: w }
 
 - id: superfocus
@@ -240,6 +239,7 @@
   src: /2011/02/10/rules-for-superfocus/
   links:
     - { text: "Rules", url: /2011/02/10/rules-for-superfocus/ }
+    - { text: "November 2010 rules (original forum)", url: "http://markforster.squarespace.com/forum/post/1317396" }
     - { text: "Review of the first version", url: /2011/01/28/review-of-the-systems-superfocus/ }
   list: Long, two columns
   pick: Stands out, by page
@@ -668,6 +668,7 @@
   quote: "I amazed myself by the number of things which I only had to expend a minimum of effort on to keep right once I’d got them right."
   src: /2021/04/02/my-conclusions-about-girkir-get-it-right-keep-it-right/
   links:
+    - { text: "Notes on using it", url: /2021/02/25/a-few-notes-on-get-it-right-keep-it-right/ }
     - { text: "Rules", url: /2021/02/11/get-it-right-and-keep-it-right-revised-instructions/ }
     - { text: "Mark’s conclusions", url: /2021/04/02/my-conclusions-about-girkir-get-it-right-keep-it-right/ }
   list: Built up slowly
