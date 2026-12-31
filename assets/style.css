@@ -60,6 +60,7 @@ blockquote { margin: 0 0 14px; padding-left: 20px; border-left: 3px solid #cdcdc
 .post-list { margin: 0; padding: 0; list-style: none; }
 .post-list li { display: flex; gap: 14px; }
 .post-list time { flex: 0 0 48px; }
+.dated time { flex-basis: 90px; }
 
 aside { font-size: 12.6px; line-height: 1.8; }
 aside section { margin-bottom: 30px; }

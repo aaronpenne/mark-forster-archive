@@ -1,0 +1,13 @@
+---
+layout: "default"
+title: "Getting to Your Goals"
+permalink: "/blog/category/getting-to-your-goals/"
+---
+<h1>Getting to Your Goals</h1>
+{%- assign posts = site.categories["Getting to Your Goals"] %}
+<p>{{ posts | size }} posts, newest first.</p>
+<ul class="post-list dated">
+  {%- for post in posts %}
+  <li><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+  {%- endfor %}
+</ul>
