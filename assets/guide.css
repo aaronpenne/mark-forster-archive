@@ -38,9 +38,7 @@ dl { max-width: 760px; margin: 0; }
 dt { font-weight: 700; }
 dd { margin: 0; }
 .systems > div { margin-bottom: 14px; }
-.facts { margin: 20px 0; }
-.situations > div, .facts > div { display: grid; grid-template-columns: 220px 1fr; gap: 0 20px; padding: 5px 0; }
-.facts > div { grid-template-columns: 120px 1fr; }
+.situations > div { display: grid; grid-template-columns: 220px 1fr; gap: 0 20px; padding: 5px 0; }
 .jump { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0; padding: 0; list-style: none; }
 .jump a { display: inline-block; padding: 9px 0; }
 
@@ -71,9 +69,6 @@ input[type="checkbox"] { width: 20px; height: 20px; margin: 0; accent-color: var
 .mark blockquote { margin: 0; }
 .mark blockquote::before { content: "“"; }
 .mark blockquote::after { content: "”"; }
-summary { padding: 9px 0; cursor: pointer; }
-.quotes blockquote { max-width: 680px; margin: 0 0 0 18px; white-space: pre-line; }
-.quotes .from { margin: 8px 0 20px 18px; }
 
 .rule-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); align-items: start; gap: 24px 20px; }
 .pick label { position: relative; }
@@ -86,12 +81,6 @@ button { min-height: 44px; padding: 0 16px; border: 1px solid var(--label); bord
 button:hover { background: #eee; }
 
 footer { margin-top: 64px; padding: 16px 0; border-top: 1px solid var(--line); font-size: 0.875rem; }
-
-/* On a system's own page the rules read as a plain list. The card is for printing. */
-@media screen {
-  .rules .card { max-width: 680px; padding: 0; border: 0; }
-  .rules .card :is(h3, p) { display: none; }
-}
 
 /* Below 900px the matrix headings turn on their side, so all the columns fit, and the timeline becomes a list. */
 @media (max-width: 900px) {
@@ -115,7 +104,7 @@ footer { margin-top: 64px; padding: 16px 0; border-top: 1px solid var(--line); f
   nav ul { justify-content: space-between; gap: 0 8px; }
   nav a, .original { font-size: 0.875rem; }
   .added-label { margin: 12px 0 24px; }
-  .situations > div, .facts > div { display: block; padding: 0 0 12px; }
+  .situations > div { display: block; padding: 0 0 12px; }
   fieldset { display: grid; grid-template-columns: 1fr 1fr; }
   label { margin-right: 0; }
 }
@@ -138,7 +127,7 @@ mark { background: #ff9; color: inherit; }
 @media print {
   @page { margin: 12mm; }
   :root { --label: #000; --secondary: #444; --line: #888; }
-  body:has(.card) :is(header, footer, .skip, main > :not(.rules, .rule-cards), .pick > :not(.card)) { display: none; }
+  body:has(.card) :is(header, footer, .skip, main > :not(.rule-cards), .pick > :not(.card)) { display: none; }
   .rule-cards:has(:checked) .pick:not(:has(:checked)) { display: none; }
   .rule-cards { display: block; columns: 2; column-gap: 8mm; }
   .card { margin: 0 0 6mm; break-inside: avoid; font-size: 11pt; }
