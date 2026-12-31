@@ -18,9 +18,9 @@ permalink: /systems/
 </dl>
 
 <h2 id="compare">Compare</h2>
-<p>Under “Handles well”, x means Mark wrote it about that system.</p>
+<p>Strengths come from what Mark wrote.</p>
 <form id="filter" hidden>
-  <fieldset><legend>Show systems that handle</legend>
+  <fieldset><legend>Filter by strength</legend>
     <label><input type="checkbox" value="urgent"> Urgent tasks</label>
     <label><input type="checkbox" value="stuck"> Hard tasks</label>
     <label><input type="checkbox" value="finish"> Finishing</label>
@@ -35,7 +35,7 @@ permalink: /systems/
 <table class="matrix">
   <colgroup><col></colgroup><colgroup span="6"></colgroup><colgroup span="2"></colgroup>
   <thead>
-    <tr><td></td><th scope="colgroup" colspan="6">Handles well</th><th scope="colgroup" colspan="2">Rules</th></tr>
+    <tr><td></td><th scope="colgroup" colspan="6">Strengths</th><th scope="colgroup" colspan="2">Rules</th></tr>
     <tr><th scope="col">System</th><th scope="col">Urgent tasks</th><th scope="col">Hard tasks</th><th scope="col">Finishing</th><th scope="col">Projects</th><th scope="col">Long lists</th><th scope="col">Simple rules</th><th scope="col">One full list</th><th scope="col">Drops old tasks</th></tr>
   </thead>
   {%- for f in families %}{% assign members = all | where: "family", f.id %}

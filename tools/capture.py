@@ -31,6 +31,7 @@ SKIP = re.compile(
 )
 FILE = re.compile(r"^/(storage|picture)/|\.(jpe?g|png|gif|pdf|docx?|xlsx?|zip|mp3|txt)$", re.I)
 FORUMS = ("/forum/", "/fv-forum/")
+REAL_PAGES = (110, 20)  # how many final list pages hold the pre-spam topics
 SEEDS = [
     "/", "/blog-archive/", "/tm-systems/", "/final-version-faqs/", "/contact/",
     "/autofocus-system/", "/autofocus-index/", "/do-it-tomorrow/",
@@ -53,7 +54,8 @@ class Capture:
         self.out = Path(out)
         (self.out / "raw").mkdir(parents=True, exist_ok=True)
         self.manifest = self.out / "manifest.jsonl"
-        self.delay = delay
+        self.delay = self.fastest = delay
+        self.calm = 0
         self.done = {}
         if self.manifest.exists():
             for line in self.manifest.read_text(encoding="utf-8").splitlines():
@@ -73,7 +75,9 @@ class Capture:
             status, ctype, final, body = self.request(ROOT + url)
             if status == 429 or b"429 Too Many Requests" in body[:1500]:
                 pause = 60 * 2 ** min(attempt, 2)
-                print(f"throttled, waiting {pause}s", flush=True)
+                self.delay = min(self.delay + 1, 12)
+                self.calm = 0
+                print(f"throttled, waiting {pause}s, then {self.delay:.1f}s apart", flush=True)
                 time.sleep(pause)
                 continue
             if status == 0 or status >= 500:
@@ -94,6 +98,9 @@ class Capture:
         with self.manifest.open("a", encoding="utf-8") as f:
             f.write(json.dumps(row) + "\n")
         self.done[url] = row
+        self.calm += 1
+        if self.calm % 40 == 0:
+            self.delay = max(self.delay - 0.5, self.fastest)
         return body if status == 200 else b""
 
     @staticmethod
@@ -199,21 +206,14 @@ def crawl_site(cap):
     return files, topics
 
 
-def crawl_forum(cap, forum, topics):
-    last = last_page(cap.fetch(forum))
-    # New spam pushes topics to later pages, so moving forward repeats topics
-    # rather than missing them. The real discussions sit in the final pages.
-    start = max(2, last - 110) if forum == "/forum/" else 2
-    for n in [*range(start, last + 25), *range(2, start)]:
-        body = cap.fetch(f"{forum}?currentPage={n}")
-        found = list(rows(body))
-        if not found and n >= last:
-            continue
-        for url, started, replies in found:
+def crawl_lists(cap, forum, pages):
+    """Save topic list pages and return the topics worth saving in full."""
+    topics = set()
+    for n in pages:
+        for url, started, replies in rows(cap.fetch(f"{forum}?currentPage={n}")):
             if started < SPAM_ERA or replies:
                 topics.add(url)
-        if n == last + 24 or n % 50 == 0:
-            print(f"{forum} page {n}, {len(topics)} topics wanted", flush=True)
+    return topics
 
 
 def crawl_topics(cap, topics, files):
@@ -230,15 +230,35 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("out")
     ap.add_argument("--delay", type=float, default=2.5, help="seconds between requests")
+    ap.add_argument("--first", help="file of site paths to save before anything else")
     args = ap.parse_args()
     cap = Capture(args.out, args.delay)
     try:
         crawl_style(cap)
-        files, topics = crawl_site(cap)
-        print(f"site done: {len(cap.done)} saved, {len(files)} files", flush=True)
-        for forum in FORUMS:
-            crawl_forum(cap, forum, topics)
+        for url in Path(args.first).read_text().split() if args.first else []:
+            for n in range(2, last_page(cap.fetch(url)) + 1):
+                cap.fetch(f"{url}?currentPage={n}")
+        files, topics = set(), set()
+        # The final pages hold the real discussions, so save those first. New spam
+        # pushes topics to later pages: moving forward repeats some, but misses none.
+        spam_pages = {}
+        for forum, real in zip(FORUMS, REAL_PAGES):
+            last = last_page(cap.fetch(forum))
+            start = max(2, last - real)
+            spam_pages[forum] = range(1, start)
+            topics |= crawl_lists(cap, forum, range(start, last + 4))
+        print(f"real topic lists done: {len(topics)} topics", flush=True)
         crawl_topics(cap, topics, files)
+        print("real topics done", flush=True)
+        site_files, linked = crawl_site(cap)
+        files |= site_files
+        crawl_topics(cap, linked - topics, files)
+        topics |= linked
+        for url in sorted(files):
+            cap.fetch(url)
+        print(f"site and {len(files)} files done", flush=True)
+        for forum, pages in spam_pages.items():
+            crawl_topics(cap, crawl_lists(cap, forum, pages) - topics, files)
         for url in sorted(files):
             cap.fetch(url)
     except Throttled as e:

@@ -19,6 +19,8 @@ collections:
   systems:
     output: true
     permalink: /systems/:name/
+  topics:
+    output: true
 
 defaults:
   - scope:
@@ -28,13 +30,17 @@ defaults:
       layout: system
   - scope:
       path: ""
+      type: topics
+    values:
+      layout: topic
+  - scope:
+      path: ""
       type: posts
     values:
       layout: post
 
 exclude:
   - README.md
-  - PLAN.md
   - requirements.txt
   - source
   - test_output/
