@@ -21,7 +21,7 @@ It is weaker in a real emergency, when [the Panic List](/systems/panic-list/) he
 
 Mark got the idea from a book on prayer. It advised people with a long list of names to go down it each day and pray for those that stood out. He began using it for other things ([2017](/forum/post/2690952/#post2692546)). He came to think that a task which doesn’t stand out isn’t being resisted. The time for it just isn’t right yet, and there is no need to ask why ([2017](/forum/post/2693646/#post2694035)).
 
-Tell yourself to notice tasks you want to do now, and then just look down the list. Don’t ask the question of each task, and don’t try to define “want” ([2017](/2017/07/25/standing-out/), [2017](/2017/12/02/simple-scanning-the-rules/)). You are looking for what feels ready, not for what you ought to be doing ([2018](/2018/10/13/problem-3-resistance/#comments:~:text=Yes%2C%20but...%20It%27s%20not%20scanning%20the%20list)).
+Tell yourself to notice tasks you want to do now, and then just look down the list. Don’t ask the question of each task, and don’t try to define “want” ([2017](/2017/07/25/standing-out/), [2017](/2017/12/02/simple-scanning-the-rules/)). You are looking for what feels ready, not for what you ought to be doing ([2018](/2018/10/13/problem-3-resistance/#comments:~:text=It%27s%20not%20scanning%20the%20list%20for%20tasks)).
 
 - Get right round the list at least three times a day. If you don’t, choose fewer tasks each time and spend less time on each ([2020](/forum/post/2757636/#post2757659)). Go slowly, choosing a lot, if your work is steady. Go fast, choosing few, if you have many things of different urgency ([2021](/forum/post/2783454/#post2783456)).
 - Go fast, and stop when something stands out. Mark thought it a great mistake to scan slowly ([2020](/2020/04/09/lenten-challenge-2020/#comments:~:text=great%20mistake%20to%20scan%20slowly)).
@@ -44,7 +44,7 @@ Mark also tried the opposite: doing every task in order except those that stood 
 
 ## Keeping the list short enough
 
-No rule removes old tasks. Delete one when you no longer want to do it, when it isn’t practical in the near future, or when you have started something better. Being on the list for a long time is not a reason in itself ([2017](/2017/12/02/simple-scanning-the-rules/#comments:~:text=There%20isn%27t%20one.%20You%20can%20%2D%20indeed)).
+No rule removes old tasks. Delete one when you no longer want to do it, when it isn’t practical in the near future, or when you have started something better. Being on the list for a long time is not a reason in itself ([2017](/2017/12/02/simple-scanning-the-rules/#comments:~:text=You%20can%20%2D%20indeed%20should%20%2D%20delete%20a%20task)).
 
 The aim isn’t to do everything. The list holds what you might do, and what you leave undone shows you what matters less. Mark said he had missed this in 1997, when he saw Simple Scanning as a way to get everything done ([2017](/2017/12/02/simple-scanning-the-rules/#comments:~:text=I%27ve%20covered%20this%20in%20my%20recent%20posts.)).
 
@@ -57,7 +57,7 @@ Even so, his main complaint was that the list tends to grow uncontrollably. In 2
 Mark preferred a lined notebook. If you use an app, avoid ones that make you set categories or priorities ([2017](/2017/12/02/simple-scanning-the-rules/)).
 
 - Draw a line across the page at the start of each day. You can then see whether you have done a daily task today, and how long others have waited ([2017](/2017/12/15/addition-to-simple-scanning-rules/)).
-- To keep your place overnight, leave your last task open, or dot the first one for tomorrow ([2017](/2017/12/15/addition-to-simple-scanning-rules/#comments:~:text=Personally%20I%20start%20again%20from%20where%20I)).
+- To keep your place overnight, leave your last task open, or dot the first one for tomorrow ([2017](/2017/12/15/addition-to-simple-scanning-rules/#comments:~:text=Personally%20I%20start%20again%20from%20where%20I)). You can also start each day from the beginning of the day before, which takes you straight to your current work ([2019](/2017/12/02/simple-scanning-the-rules/#comments:~:text=Another%20method%20is%20to%20start%20each%20day)).
 - Join crossed-out tasks with a line in the margin, so that open ones are easy to see ([2017](/2017/12/13/simple-scanning-clumping-attenuation-and-maturity/)).
 
 ## Why it works

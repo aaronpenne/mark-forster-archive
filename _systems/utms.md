@@ -34,7 +34,7 @@ The New List keeps everyday work up to date while the Old List gets the thorough
 
 ## A stricter version
 
-A few weeks later Mark tried some changes. They finish large tasks faster, but add some compulsion and are slower with urgent work ([2013](/2013/07/02/the-ultimate-time-management-system-improved/)).
+After using the system for a while, Mark felt he wasn’t making enough progress with the Old List ([2013](/2013/06/13/the-ultimate-time-management-system/#comments:~:text=After%20using%20this%20system%20for%20a%20while)). In July 2013 he tried some changes. They finish large tasks faster, but add some compulsion and are slower with urgent work ([2013](/2013/07/02/the-ultimate-time-management-system-improved/)).
 
 - Keep one list with a line across it, as in AF4. Leave an unfinished task where it is and mark it with a dot.
 - Go round the Old List. You must work on the dotted tasks each time, but never the same one twice in a row.

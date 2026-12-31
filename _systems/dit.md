@@ -51,7 +51,7 @@ Mark sorted projects into three kinds ([2007](/forum/post/193890/#post200195)):
 
 - **The same kind of work every day**, such as learning a language or getting fit. Give it a fixed time.
 - **Projects with a deadline.** Start the day after you are given it and do a little every day until it is done ([2008](/forum/post/592441/#post607316)). A project due in three months that needs one month’s work is never an emergency if you start at once ([2007](/forum/post/301533/#post305097)).
-- **Projects with no deadline.** Do these one at a time as your Current Initiative. Keep a list of the ones to come, in order ([2008](/forum/post/367635/#post367981)). Leave out anything that is only a “someday/maybe”, and estimate how long each will take to get up and running ([2014](/forum/post/2317276/#post2322286)).
+- **Projects with no deadline.** Do these one at a time as your Current Initiative. Keep a list of the ones to come, in order ([2008](/forum/post/367635/#post367981)). Choose the one you have put off longest, or the one that would make the most difference. Do something on it every working day before anything else, even before you check your email. Any amount will keep it moving ([Up and Running](/up-and-running/)). Leave out anything that is only a “someday/maybe”, and estimate how long each will take to get up and running ([2014](/forum/post/2317276/#post2322286)).
 
 ## How it turned out
 
