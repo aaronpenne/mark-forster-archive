@@ -6,7 +6,8 @@ An unofficial archive of [markforster.squarespace.com](http://markforster.square
 
 ## What is here
 
-All 1,031 blog posts we know of, with reader comments, in the look of the original site. TM Systems, the Final Version FAQs, the Autofocus instructions and their translations are here too.
+- **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,031 posts we know of, with reader comments, in the look of the original site. Includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
+- **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each. Added later, and labelled so.
 
 Still being restored from a fresh capture of the original:
 
@@ -22,8 +23,13 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | Path | Purpose |
 | --- | --- |
 | `_posts/` | Blog posts and comments |
+| `blog/`, `archive.html` | The blog's front page and the full list by year |
+| `_layouts/default.html`, `assets/style.css` | Look of the blog, as on the original site |
+| `_layouts/guide.html`, `assets/guide.css` | Look of the guide, based on Apple's Human Interface Guidelines |
+| `index.html`, `systems.html`, `cards.html`, `_systems/` | Guide pages |
+| `_data/guide_nav.yml` | Guide menu and home page |
+| `_data/systems.yml`, `_data/system_*.yml` | Facts, rules and Mark's quotes for each system |
 | `pages/` | Standalone pages and category lists, generated |
-| `_layouts/`, `_includes/`, `assets/` | Page templates and styling |
 | `tools/capture.py` | Saves untouched copies of the original pages |
 | `tools/build_posts.py` | Rebuilds blog posts from the capture, with links and formatting |
 | `tools/build_pages.py` | Rebuilds the standalone pages and category lists |

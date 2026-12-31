@@ -1,13 +1,12 @@
 ---
-layout: default
+layout: guide
+title: Mark Forster Archive
 ---
-<p class="gap">This is an unofficial archive of Mark Forster’s blog.</p>
-{% for post in site.posts limit: 10 %}
-{%- assign text = post.content | split: '<h2 id="comments">Comments</h2>' | first | strip %}
-<article>
-  <h2 class="title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-  <p class="meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%A, %B %-d, %Y" }}</time></p>
-  <div class="body">{% if text == "" %}<p class="gap">The text of this post is still being restored.</p>{% else %}<p>{{ text | strip_html | truncatewords: 70 }}</p>{% endif %}</div>
-</article>
-{% endfor %}
-<p class="post-nav"><a href="{{ '/archive/' | relative_url }}">All {{ site.posts | size }} posts »</a></p>
+<h1>Mark Forster Archive</h1>
+<p class="lead">Mark Forster’s time management blog, 2006 to 2024, with a guide to his systems.</p>
+<ul class="cards">
+  <li><a href="{{ '/blog/' | relative_url }}"><b>Original blog</b><span>{{ site.posts | size }} posts with comments, in the original style.</span></a></li>
+  {%- for item in site.data.guide_nav %}
+  <li><a href="{{ item.url | relative_url }}"><b>{{ item.title }}</b><span>{{ item.about }}</span></a></li>
+  {%- endfor %}
+</ul>

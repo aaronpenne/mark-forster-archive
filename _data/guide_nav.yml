@@ -1,0 +1,7 @@
+# Menu and home page rows for the pages added around the original blog. Add one entry per page.
+- title: Systems
+  url: /systems/
+  about: "Choose, compare and look up 43 systems."
+- title: Rule cards
+  url: /systems/cards/
+  about: "Print the steps of any system."

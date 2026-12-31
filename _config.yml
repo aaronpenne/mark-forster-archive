@@ -16,10 +16,18 @@ plugins:
 permalink: /:year/:month/:day/:title/
 
 collections:
+  systems:
+    output: true
+    permalink: /systems/:name/
   topics:
     output: true
 
 defaults:
+  - scope:
+      path: ""
+      type: systems
+    values:
+      layout: system
   - scope:
       path: ""
       type: topics

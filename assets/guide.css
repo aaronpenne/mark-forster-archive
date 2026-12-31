@@ -1,0 +1,116 @@
+/* The guide around the original blog. Follows Apple's Human Interface Guidelines: system font, text styles, grouped lists, one accent color, light and dark. The blog keeps its own style.css. */
+:root {
+  color-scheme: light dark;
+  --bg: #fff; --fill: #f2f2f7; --label: #000; --secondary: #616166; --line: #d1d1d6; --link: #0a5bd3; --on-link: #fff; --bar: rgb(255 255 255 / 0.85);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #000; --fill: #1c1c1e; --label: #fff; --secondary: #aeaeb2; --line: #3a3a3c; --link: #5cb8ff; --on-link: #000; --bar: rgb(0 0 0 / 0.8); }
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 72px; }
+body { margin: 0; background: var(--bg); color: var(--label); font: 1.0625rem/1.47 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--link); text-decoration: none; }
+a:hover, main p a { text-decoration: underline; text-underline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.wrap { max-width: 1024px; margin: 0 auto; padding: 0 20px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 10px; top: 10px; z-index: 3; padding: 8px; background: var(--bg); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+header { position: sticky; top: 0; z-index: 2; border-bottom: 1px solid var(--line); background: var(--bar); backdrop-filter: saturate(180%) blur(20px); }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 24px; }
+header a { display: inline-block; padding: 11px 0; font-size: 0.9375rem; }
+.name { margin: 0; }
+.name a { color: var(--label); font-weight: 600; }
+nav ul { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0; padding: 0; list-style: none; }
+nav [aria-current] { color: var(--label); font-weight: 600; }
+
+.added-label { width: fit-content; margin: 24px 0; padding: 8px 14px; border-radius: 10px; background: var(--fill); font-size: 0.9375rem; }
+h1 { margin: 0 0 8px; font-size: 2.125rem; line-height: 1.2; font-weight: 700; }
+h2 { margin: 48px 0 12px; font-size: 1.375rem; line-height: 1.27; font-weight: 700; }
+h3 { margin: 28px 0 8px; font-size: 1.0625rem; font-weight: 600; }
+p { max-width: 680px; }
+.lead { font-size: 1.25rem; line-height: 1.4; }
+small, .when, .note, .from, #count, .timeline li span { color: var(--secondary); }
+small { font-size: 0.8em; font-weight: 400; }
+.when { margin-top: 0; }
+.note, .from { font-size: 0.9375rem; }
+
+/* Grouped lists: rows on one rounded fill, with a line between rows. */
+.group, .cards { max-width: 760px; margin: 0; padding: 0 16px; border-radius: 12px; background: var(--fill); list-style: none; }
+.group > * + *, .cards li + li { border-top: 1px solid var(--line); }
+.group > div { padding: 11px 0; }
+.group dt { font-weight: 600; }
+.group dd { margin: 0; }
+.situations > div, .facts > div { display: grid; grid-template-columns: 220px 1fr; gap: 0 20px; }
+.facts > div { grid-template-columns: 120px 1fr; }
+.cards { margin: 28px 0; }
+.cards a { display: block; padding: 12px 0; }
+.cards b { display: block; font-weight: 600; }
+.cards span { color: var(--secondary); }
+.jump { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0; padding: 0; list-style: none; }
+.jump a { display: inline-block; padding: 8px 0; }
+
+.scroll { position: relative; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.35; }
+th, td { padding: 9px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-weight: 400; }
+thead th, .family th, .timeline tbody th { font-weight: 600; }
+thead th { vertical-align: bottom; }
+.matrix { min-width: 860px; }
+.matrix td, .matrix thead th:not(:first-child), .matrix thead [colspan] { text-align: center; }
+.matrix tbody td { font-weight: 600; }
+.matrix tbody th[scope="row"] { min-width: 170px; }
+.matrix [scope="row"], .matrix thead tr > :first-child { position: sticky; left: 0; background: var(--bg); }
+.matrix thead tr:first-child > * { padding-bottom: 0; border: 0; color: var(--secondary); font-weight: 400; }
+.matrix colgroup + colgroup { border-left: 1px solid var(--line); }
+.family th { padding-top: 24px; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { padding: 0 0 4px; }
+label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-right: 24px; }
+input[type="checkbox"] { width: 20px; height: 20px; margin: 0; accent-color: var(--link); }
+#count { margin: 4px 0 12px; }
+
+.timeline { min-width: 900px; table-layout: fixed; }
+.timeline thead th:first-child { width: 60px; }
+.timeline ul { margin: 0; padding: 0; list-style: none; }
+.timeline li { margin-bottom: 6px; }
+
+.mark { max-width: 680px; margin: 28px 0 0; }
+.mark blockquote { margin: 0 0 6px; font-size: 1.25rem; line-height: 1.4; }
+.mark blockquote::before { content: "“"; }
+.mark blockquote::after { content: "”"; }
+.mark figcaption { color: var(--secondary); font-size: 0.9375rem; }
+summary { padding: 11px 0; cursor: pointer; }
+.quotes blockquote { max-width: 680px; margin: 0; white-space: pre-line; }
+.quotes .from { margin: 8px 0 16px; }
+
+.rule-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px 20px; }
+.pick label { position: relative; }
+.card { max-width: 480px; padding: 16px; border-radius: 12px; background: var(--fill); }
+.card h3 { margin: 0 0 8px; }
+.card ol { margin: 0; padding-left: 24px; }
+.card li { margin-bottom: 6px; }
+.card p { margin: 12px 0 0; color: var(--secondary); font-size: 0.8125rem; }
+button { min-height: 44px; padding: 0 20px; border: 0; border-radius: 22px; background: var(--link); color: var(--on-link); font: inherit; font-weight: 600; cursor: pointer; }
+
+footer { margin-top: 64px; padding: 20px 0; border-top: 1px solid var(--line); color: var(--secondary); font-size: 0.8125rem; }
+
+@media (max-width: 700px) {
+  html { scroll-padding-top: 108px; }
+  .situations > div, .facts > div { display: block; }
+  .timeline { min-width: 0; }
+  .timeline thead { display: none; }
+  .timeline tr, .timeline td, .timeline th { display: block; padding: 0; border: 0; }
+  .timeline th { margin: 24px 0 4px; }
+  .timeline td:has(ul)::before { content: attr(data-family); display: block; margin-top: 8px; color: var(--secondary); }
+}
+
+/* A page with rule cards prints only the cards: the ticked ones, or all of them if none is ticked. */
+@media print {
+  @page { margin: 12mm; }
+  :root { --bg: #fff; --fill: #fff; --label: #000; --secondary: #444; --line: #888; --link: #000; }
+  body:has(.card) :is(header, footer, .skip, main > :not(.card, .rule-cards), .pick > :not(.card)) { display: none; }
+  .rule-cards:has(:checked) .pick:not(:has(:checked)) { display: none; }
+  .rule-cards { display: block; columns: 2; column-gap: 8mm; }
+  .card { margin: 0 0 6mm; border: 1px solid #000; break-inside: avoid; font-size: 11pt; }
+}

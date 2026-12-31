@@ -1,0 +1,2 @@
+{%- assign first = include.url | slice: 0 -%}
+<a href="{% if first == '/' %}{{ include.url | relative_url }}{% else %}{{ include.url }}{% endif %}">{{ include.text | escape }}</a>

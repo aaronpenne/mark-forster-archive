@@ -1,0 +1,13 @@
+# Which systems fit a situation. Every pick rests on the system's rules or on something Mark wrote about it.
+- { when: "A few tasks, all stuck", try: [3t, five-two] }
+- { when: "Overhauling projects", try: [spinning-plates, girkir, dit] }
+- { when: "Far behind", try: [girkir, dit] }
+- { when: "Deadline close", try: [panic-list, first-and-last] }
+- { when: "Putting things off", try: [resistance-zero, random, no-list-fvp] }
+- { when: "Unpredictable days", try: [next-hour, bounce] }
+- { when: "Many urgent tasks", try: [af2, superfocus] }
+- { when: "Starting but not finishing", try: [superfocus, af4-3t] }
+- { when: "Everything on one list", try: [fvp, nq-fvp, simple-scanning] }
+- { when: "List too long", try: [real-af, af1, dwm] }
+- { when: "Long lists don’t work", try: [five-two, no-list-fvp] }
+- { when: "Finishing each day’s work", try: [dit] }

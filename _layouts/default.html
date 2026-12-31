@@ -8,15 +8,16 @@
   {% feed_meta %}
 </head>
 <body>
+  <p class="archive-strip"><span class="wrap">You are in the copy of Mark Forster’s original blog. <a href="{{ '/' | relative_url }}">Go to the guide</a></span></p>
   <header class="site-header">
     <div class="wrap">
-      <p class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+      <p class="site-title"><a href="{{ '/blog/' | relative_url }}">{{ site.title }}</a></p>
       <p class="site-subtitle">{{ site.subtitle }}</p>
     </div>
   </header>
   <nav class="site-nav" aria-label="Main">
     <ul class="wrap">
-      <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Blog</a></li>
+      <li><a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a></li>
       <li><a href="{{ '/archive/' | relative_url }}"{% if page.url == '/archive/' %} aria-current="page"{% endif %}>Archive</a></li>
       <li><a href="{{ '/final-version-faqs/' | relative_url }}"{% if page.url contains '/final-version-faqs/' %} aria-current="page"{% endif %}>Final Version FAQs</a></li>
       <li><a href="{{ '/tm-systems/' | relative_url }}"{% if page.url == '/tm-systems/' %} aria-current="page"{% endif %}>TM Systems</a></li>
