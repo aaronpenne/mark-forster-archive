@@ -8,6 +8,7 @@ An unofficial archive of [markforster.squarespace.com](http://markforster.square
 
 - **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,031 posts we know of, with reader comments, in the look of the original site. Includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
 - **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each. Added later, and labelled so.
+- **[Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/)** and **[Topics](https://aaronpenne.github.io/mark-forster-archive/topics/)**: an introduction, and posts by subject. Added later, and labelled so.
 
 Still being restored from a fresh capture of the original:
 
@@ -26,8 +27,9 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `blog/`, `archive.html` | The blog's front page and the full list by year |
 | `_layouts/default.html`, `assets/style.css` | Look of the blog, as on the original site |
 | `_layouts/guide.html`, `assets/guide.css` | Look of the guide, based on Apple's Human Interface Guidelines |
-| `index.html`, `systems.html`, `cards.html`, `_systems/` | Guide pages |
+| `index.html`, `start-here.html`, `topics.html`, `systems.html`, `cards.html`, `_systems/` | Guide pages |
 | `_data/guide_nav.yml` | Guide menu and home page |
+| `_data/start_here.yml`, `_data/trails.yml` | Posts listed on Start here and Topics |
 | `_data/systems.yml`, `_data/system_*.yml` | Facts, rules and Mark's quotes for each system |
 | `pages/` | Standalone pages and category lists, generated |
 | `tools/capture.py` | Saves untouched copies of the original pages |

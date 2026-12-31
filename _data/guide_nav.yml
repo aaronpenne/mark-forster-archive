@@ -1,7 +1,13 @@
 # Menu and home page rows for the pages added around the original blog. Add one entry per page.
+- title: Start here
+  url: /start-here/
+  about: "Who Mark was, and what to try first."
 - title: Systems
   url: /systems/
   about: "Choose, compare and look up 43 systems."
+- title: Topics
+  url: /topics/
+  about: "Posts by subject."
 - title: Rule cards
   url: /systems/cards/
   about: "Print the steps of any system."
