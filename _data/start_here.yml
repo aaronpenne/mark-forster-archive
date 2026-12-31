@@ -1,0 +1,19 @@
+# Reading lists for the Start here page. Same format as trails.yml.
+core:
+  - post: 2006-10-24-can-we-really-manage-time
+    note: "Work comes from commitments. To do less, commit to less."
+  - post: 2016-02-14-working-in-the-present
+    note: "Work little and often."
+  - post: 2017-07-25-standing-out
+    note: "Let intuition pick the task."
+  - post: 2022-06-13-resistance-the-key-time-management-concept
+    note: "Use resistance. Don't fight it."
+  - post: 2012-01-28-urgency-and-importance
+    note: "Commit by importance. Act by urgency."
+first:
+  - post: 2008-07-30-ill-just-get-the-file-out-conquer-procrastination-for-ever
+    note: "To start anything, take one tiny step."
+  - post: 2007-03-01-how-to-get-any-project-up-and-running
+    note: "To move a project, act on it first thing every day."
+  - post: 2017-07-25-the-most-important-thing-ive-ever-written
+    note: "To feel better, score how you feel."

@@ -1,0 +1,150 @@
+# Reading lists for the Topics page. `post` is the file name in _posts/ without its extension.
+# `intro` and `systems` (ids from systems.yml) are optional.
+- id: procrastination
+  title: Procrastination
+  systems: [first-and-last, random]
+  posts:
+    - post: 2008-07-30-ill-just-get-the-file-out-conquer-procrastination-for-ever
+      note: "Commit only to the first tiny step."
+    - post: 2007-04-20-overcome-procrastination-with-checklists
+      note: "Break the job into small steps."
+    - post: 2008-10-15-how-to-crack-a-difficult-task
+      note: "Work in bursts of 5, 10, then 15 minutes."
+    - post: 2007-10-10-panic-stations
+      note: "Do the must-dos when you are overwhelmed."
+    - post: 2018-11-18-problem-4-wasting-time
+      note: "Write down one task, do it, repeat."
+    - post: 2007-10-23-procrastination-the-holistic-approach
+      note: "Fix the causes: wrong work and backlogs."
+- id: resistance
+  title: Resistance
+  intro: In date order. He changed his mind.
+  systems: [resistance-principle, random, resistance-zero]
+  posts:
+    - post: 2007-01-13-the-resistance-principle
+      note: "Do what you are resisting."
+    - post: 2009-01-13-reducing-resistance
+      note: "Rereading a list lowers resistance."
+    - post: 2010-09-30-using-resistance-as-a-guide
+      note: "Resistance points to what matters."
+    - post: 2014-01-19-a-new-concept-reducing-resistance-by-randomness
+      note: "Let a random number choose the task."
+    - post: 2016-07-10-a-thought-about-procrastination
+      note: "Passing over a task raises resistance."
+    - post: 2018-10-13-problem-3-resistance
+      note: "Resistance is intuition saying “not yet”."
+    - post: 2022-06-13-resistance-the-key-time-management-concept
+      note: "Rereading a list lowers resistance, again."
+- id: projects
+  title: Projects
+  systems: [spinning-plates]
+  posts:
+    - post: 2007-03-01-how-to-get-any-project-up-and-running
+      note: "Act on it first thing, every day."
+    - post: 2007-03-02-from-pipe-dream-to-project
+      note: "Ask what needs to happen now."
+    - post: 2006-08-14-little-and-often
+      note: "Start with the most distant deadline."
+    - post: 2008-03-01-dealing-with-projects-that-dont-have-a-deadline
+      note: "List them, order them, do one at a time."
+    - post: 2016-02-20-authorised-projects-list
+      note: "Keep a list of approved projects."
+    - post: 2020-09-24-the-somedaymaybe-list
+      note: "Start one project today. Tear up the list."
+- id: backlogs
+  title: Email and backlogs
+  posts:
+    - post: 2009-08-31-backlog-method
+      note: "Isolate it, fix the system, then clear it."
+    - post: 2008-07-28-its-like-walking-across-a-muddy-field-how-to-get-rid-of-back
+      note: "The same method, step by step."
+    - post: 2013-09-18-how-to-clear-an-email-backlog
+      note: "Sort by sender, subject, then date."
+- id: too-much-work
+  title: Too much work
+  posts:
+    - post: 2006-10-24-can-we-really-manage-time
+      note: "Work comes from commitments."
+    - post: 2016-02-22-overcommitment-and-what-you-can-do-to-prevent-it
+      note: "Daily work in must equal daily work out."
+    - post: 2008-03-11-too-much-work
+      note: "Audit projects, then cut some."
+    - post: 2016-02-24-overcommitment-and-no-list
+      note: "Use a short list to limit work."
+    - post: 2008-02-28-friction
+      note: "Allow time for interruptions."
+- id: priorities
+  title: Priorities
+  posts:
+    - post: 2012-01-26-urgency-the-natural-way-to-prioritize
+      note: "Order tasks by urgency, not importance."
+    - post: 2012-01-27-how-do-we-tell-how-urgent-a-task-is
+      note: "You set the urgency of most tasks."
+    - post: 2012-01-30-how-do-we-tell-how-important-a-task-is
+      note: "Ask how long you can put up with waiting."
+    - post: 2017-07-25-standing-out
+      note: "Let intuition pick the task."
+    - post: 2022-02-18-pressing-the-button
+      note: "An exercise in choosing fast."
+    - post: 2008-06-19-overcoming-procrastination-over-decisions
+      note: "Practise on small decisions."
+- id: lists
+  title: Long or short lists
+  intro: In date order. He changed his mind.
+  systems: [five-two, simple-scanning, fvp]
+  posts:
+    - post: 2016-01-30-types-of-list-vi-so-which-is-best
+      note: "Five kinds compared. He picks “no list”."
+    - post: 2016-02-12-what-is-a-no-list-system
+      note: "“No list” means five tasks or fewer."
+    - post: 2017-10-06-thoughts-on-the-long-list-accepting-that-it-wont-all-get-don
+      note: "A long list filters tasks. You need not finish it."
+    - post: 2018-09-08-top-10-things-to-remember-when-using-the-long-list
+      note: "Ten rules for a long list."
+    - post: 2020-08-02-which-is-the-best-system
+      note: "He picks the long list, run with FVP."
+- id: goals
+  title: Goals
+  posts:
+    - post: 2006-08-10-vague-goals
+      note: "Start from what you don't want."
+    - post: 2008-08-07-what-do-you-really-want-out-of-life
+      note: "Write ten wants a day for a week."
+    - post: 2007-05-07-how-to-get-where-you-want-to-be
+      note: "Describe your life in three to five years."
+    - post: 2007-10-18-is-this-the-way-i-want-it
+      note: "Find what isn't how you want it. Fix one thing."
+    - post: 2007-04-25-the-whats-better-list
+      note: "List what got better each day."
+    - post: 2016-06-06-ridiculous-goals
+      note: "Set a goal far beyond your ability."
+- id: routines
+  title: Routines
+  posts:
+    - post: 2016-04-23-building-good-routines
+      note: "Habits come from repetition, good or bad."
+    - post: 2016-07-01-how-to-set-up-routines
+      note: "Three ways to build one."
+    - post: 2016-06-29-the-same-old-routine
+      note: "His 14 steps for a daily blog post."
+    - post: 2006-09-28-its-not-an-option
+      note: "Make one daily task compulsory."
+    - post: 2007-04-12-keeping-going
+      note: "Take breaks mid-task."
+    - post: 2021-04-03-an-exercise-for-building-willpower
+      note: "Do one task, then two, then three."
+- id: learning
+  title: Ideas and learning
+  posts:
+    - post: 2014-03-29-how-to-have-wonderfully-creative-ideas
+      note: "Write five ideas a day without looking back."
+    - post: 2007-02-07-the-10-minute-writing-practice
+      note: "Write about a problem for ten minutes."
+    - post: 2017-10-11-how-to-get-a-book-read-revised
+      note: "Keep the current book on top of the pile."
+    - post: 2016-04-02-how-to-read-a-book-once-twice
+      note: "Read everything twice with two bookmarks."
+    - post: 2007-04-20-maximise-your-learning-power
+      note: "Write what you know before you read."
+    - post: 2018-07-03-a-simple-vocabulary-memorization-method
+      note: "Review vocabulary at growing intervals."
