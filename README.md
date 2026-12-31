@@ -6,7 +6,7 @@ An unofficial archive of [markforster.squarespace.com](http://markforster.square
 
 ## What is here
 
-- **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,031 posts and 10,682 comments, with images and downloads, in the look of the original site. It includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
+- **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,033 posts and 10,689 comments, with images and downloads, in the look of the original site. It includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
 - **[General Forum](https://aaronpenne.github.io/mark-forster-archive/forum/)** and **[FV and FVP Forum](https://aaronpenne.github.io/mark-forster-archive/fv-forum/)**: 3,988 topics and 46,330 replies. Recent spam is left out and listed in `tools/removed-spam*.tsv`.
 - **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each. Added later, and labelled so.
 - **[Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/)** and **[Topics](https://aaronpenne.github.io/mark-forster-archive/topics/)**: an introduction, and posts by subject. Added later, and labelled so.

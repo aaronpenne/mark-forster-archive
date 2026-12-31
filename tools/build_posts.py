@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 from build_forums import REPO, ROOT, Builder
 
 LONDON = ZoneInfo("Europe/London")
-POST = re.compile(r"^/blog/(?:\d{4}/\d+/\d+/)?[^/?]+\.html$")
+POST = re.compile(r"^/blog/(?:\d{4}/\d+/\d+/|NaN/NaN/NaN/)?[^/?]+\.html$")
 COMMENTS = '<h2 id="comments">Comments</h2>'
 
 
