@@ -24,6 +24,12 @@ Weeding is just tidying, to keep the list relevant. Dismissal is there to push y
 
 It takes you deeper into the list, where otherwise you would only skim the surface. Mark was after a balance between that depth and the freedom to move, and thought this got it “just about right” ([2017](/2017/01/09/flexible-autofocus/#comments:~:text=If%20weeding%20is%20enforced)).
 
+## Urgent tasks
+
+A new task is at the end of the list, and you can get there quickly. If you wouldn’t reach it in time, do it at once without writing it down. If that happens a lot in your job, Mark advised [Fast FVP](/systems/fast-fvp/) instead ([2017](/forum/post/2647373/#post2654276), [2017](/forum/post/2647373/#post2654316)).
+
 ## How it turned out
+
+After five days Mark had done 295 of 350 tasks. He found it much faster than Autofocus, more addictive and less stressful. Similar tasks gathered together, so he could clear them in one go ([2017](/forum/post/2653333/#post2653755)). Three days later he preferred Fast FVP ([2017](/forum/post/2647373/#post2654316)).
 
 It never became one of his standard methods ([2018](/2017/01/09/flexible-autofocus/#comments:~:text=FAF%20never%20established%20itself)). By the end of 2017 he preferred [Simple Scanning](/systems/simple-scanning/). Staying on a page had come to seem a drawback: it slows you down, and it makes you second-guess what you have already passed over ([2017](/2017/12/02/simple-scanning-the-rules/#comments:~:text=Because%20I%20don%27t%20think%20that%20is%20actually%20an%20advantage)).

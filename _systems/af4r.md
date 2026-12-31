@@ -35,3 +35,5 @@ Dismissing happens by rule. You are also free to delete any task whenever you li
 ## How it turned out
 
 In his 2011 review Mark called it powerful, but not good with urgent tasks, which can be in any of the four groups. He also found there wasn’t enough pressure to finish the Unfinished ones ([2011](/2011/01/29/review-of-the-systems-af4-revised/)). He put his next improvements into [SuperFocus](/systems/superfocus/) ([2011](/forum/post/1377365/#post1377587)).
+
+He tried it again in January 2022 and found it too restricting to stay in one group at a time ([2022](/forum/post/2787870/#post2787935)). He either did hardly anything in a group or carried on until he had done everything possible, while the other groups stood still. He didn’t remember this being a problem the first time ([2022](/forum/post/2787870/#post2787954)).

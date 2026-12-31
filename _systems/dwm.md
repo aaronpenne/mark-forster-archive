@@ -15,7 +15,7 @@ Mark published it with a diary, then found a simpler way to run it in a notebook
 3. When you have worked on a task, cross it out. If there is more to do, or it will come up again, write it at the end of the list without a dot.
 4. At the start of each day, leave a blank line and write the date. Then cross out any day more than a month old. In days more than a week old, dismiss every task without a dot.
 
-Instead of dates you can number each working day with a letter from A to G and a number from 1 to 30. When a letter comes round again, the undotted tasks from its last use expire. When a number comes round, the dotted ones do. Days off then need no adjusting ([2010](/2010/10/26/my-favourite-time-management-system/#comments:~:text=Your%20enthusiasm%20for)).
+Instead of dates you can number each working day with a letter from A to G and a number from 1 to 30. When a letter comes round again, the undotted tasks from its last use expire. When a number comes round, the dotted ones do. Days off then need no adjusting ([2010](/2010/10/26/my-favourite-time-management-system/#comments:~:text=Your%20enthusiasm%20for)). He went through an example page by page in 2023 ([2023](/forum/post/2794906/#post2794949)).
 
 **In a diary with a page for each day**
 
@@ -26,7 +26,7 @@ Instead of dates you can number each working day with a letter from A to G and a
 
 ## What the dates mean
 
-The dates are when tasks expire, not when you do them. You can do a new task the moment you reach it ([2010](/forum/post/1003073/#post1003073)). On any one day, most of the tasks Mark did were on the one-month page ([2010](/forum/post/1002011/#post1004989)). The month gives you time to decide whether to let something into your life. After that you have to keep it going at least every seven days ([2010](/2010/10/26/my-favourite-time-management-system/#comments:~:text=The%20rationale%20behind%20my%20method)).
+The dates are when tasks expire, not when you do them. You can do a new task the moment you reach it ([2010](/forum/post/1003073/#post1003073)). On any one day, most of the tasks Mark did were on the one-month page ([2010](/forum/post/1002011/#post1004989)). The month gives you time to decide whether to let something into your life. After that you have to keep it going at least every seven days ([2010](/2010/10/26/my-favourite-time-management-system/#comments:~:text=The%20rationale%20behind%20my%20method)). The idea came from BBC iPlayer, where a downloaded programme lasted 30 days, but only 7 once you began to watch it ([2014](/forum/post/2344775/#post2346403)).
 
 Expired tasks are gone. Don’t re-enter a task you haven’t worked on, or you undermine the system ([2010](/2010/02/01/dit2-af5-who-cares-what-its-called-this-is-what-im-working-o/#comments:~:text=Your%20summary%20of%20the)). Ignoring something for a month usually means you should ask why: you are resisting it, or it wasn’t as important as you thought ([2011](/forum/post/1681171/#post1685639)).
 
@@ -55,6 +55,6 @@ You are on top of your work if you are not close to the expiry date ([2010](/201
 
 ## How it turned out
 
-Mark liked the pressure of the deadlines and how clearly the diary showed what he was and wasn’t doing ([2010](/forum/post/1009454/#post1009950)). In his 2011 review he said they concentrate the mind and encourage working little and often, but called timed expiry a blunt instrument that doesn’t fit many tasks ([2011](/2011/01/26/review-of-the-systems-dwm-day-week-month/)).
+Mark liked the pressure of the deadlines and how clearly the diary showed what he was and wasn’t doing ([2010](/forum/post/1009454/#post1009950)). In his 2011 review he said they concentrate the mind and encourage working little and often, but called timed expiry a blunt instrument that doesn’t fit many tasks ([2011](/2011/01/26/review-of-the-systems-dwm-day-week-month/)). In 2014 he added that if he hadn’t started a new task within a week he very rarely started it at all, so the one-week limit might be enough by itself ([2014](/forum/post/2344775/#post2346403)).
 
 In 2012 he said [the Final Version](/systems/fv/) was better because it doesn’t rely on expiry dates, and doesn’t leave you with a lump of hard tasks to do or lose ([2012](/2012/02/08/a-good-question/#comments:~:text=1.%20It%20doesn%27t%20rely)). In 2016 he added that although DWM stops the list growing for ever, you are still working from a huge list that isn’t matched to the time you have ([2016](/2016/02/23/overcommitment-and-the-catch-all-list/#comments:~:text=DWM%20is%20a%20sort%20of)).

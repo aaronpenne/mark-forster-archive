@@ -29,6 +29,10 @@ In 2016 Mark asked two questions at each step. First, “Am I ready to do this n
 - Don’t star urgent tasks. That goes against how the method works ([2018](/2018/01/06/change-to-fast-fvp/#comments:~:text=No%2C%20this%20would%20be%20completely%20contrary)).
 - If a task has a deadline a few days away, you can write the date after it ([2018](/2018/01/06/change-to-fast-fvp/#comments:~:text=Yes%2C%20I%20sometimes%20do%20it%20that%20way%20too)).
 
+## If you can’t face anything
+
+If you don’t want to do the first task and nothing else appeals more, you are stuck. Mark suggested adding some tasks you do want to do, working on the first task for five minutes only, or taking a timed break of at least 30 minutes. If it happens often, ask whether you are doing the right sort of work ([2018](/fv-forum/post/2704253/#post2704299)).
+
 ## How it turned out
 
 Mark changed his mind about this one several times. In March 2017, when FVP became slow near the top of the list, he moved to the fast version and felt better at once ([2017](/2017/03/03/report-on-progress/)). In January 2018 he called it “everything I’ve been looking for” ([2018](/2018/01/06/change-to-fast-fvp/)).

@@ -21,6 +21,8 @@ The bigger a task is, the more you tend to resist it. In AF4 those tasks were le
 
 You don’t have to work on every unfinished task each time you pass it, as in [SuperFocus](/systems/superfocus/) ([2013](/2013/06/13/the-ultimate-time-management-system/#comments:~:text=The%20biggest%20practical%20difference)).
 
+The New List keeps everyday work up to date while the Old List gets the thorough attention. Your sense of progress comes from finishing major tasks, not from crossing things off ([2013](/forum/post/2142699/#post2142843)).
+
 ## Making it work
 
 - **Read both lists each morning**, so that you know what is there.
@@ -41,4 +43,4 @@ A few weeks later Mark tried some changes. They finish large tasks faster, but a
 
 ## How it turned out
 
-By August 2013 Mark was trying unrelated things, though he said that didn’t mean the system had failed ([2013](/2013/07/02/the-ultimate-time-management-system-improved/#comments:~:text=The%20answer%20is%20%22no%22%20to%20both%20questions)). He later preferred an unpublished version, in which unfinished tasks went to the end of the Old List with a dot. It still had the fault of everything based on AF4: it takes a very long time for the New List to become the Old List ([2013](/forum/post/2227611/#post2237038)).
+By August 2013 Mark was trying unrelated things, though he said that didn’t mean the system had failed ([2013](/2013/07/02/the-ultimate-time-management-system-improved/#comments:~:text=The%20answer%20is%20%22no%22%20to%20both%20questions)). He later preferred an unpublished version, in which unfinished tasks went to the end of the Old List with a dot. It still had the fault of everything based on AF4: it takes a very long time for the New List to become the Old List ([2013](/forum/post/2227611/#post2237038)). In December 2014 he was using the stricter version again and thought it pretty good ([2014](/forum/post/2443897/#post2444124)).

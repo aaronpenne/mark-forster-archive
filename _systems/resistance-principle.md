@@ -11,6 +11,8 @@ The Resistance Principle needs no list. You ask yourself what you are resisting 
 3. If the answer is nothing, you are already doing the right thing. Carry on.
 4. Keep asking through the day.
 
+Ask after you finish one task and before you start the next. You can also ask in the middle of a task, to see whether to go on with it ([2021](/forum/post/2786086/#post2786146)). Don’t think about the answer. Take the first thing that comes to mind ([2021](/forum/post/2786086/#post2786090)).
+
 ## Why it works
 
 Mark first described the idea in his book *Get Everything Done*: if you always tackle what you resist most, resistance falls and you end up on top of everything. That worked in some situations, but his mind fought back if he went on too long.
@@ -25,4 +27,4 @@ The 2007 trial went the same way as the earlier ones. After some early success h
 
 He then asked a different question: what am I resisting most in my life overall? He marked each task on a list out of 100 for resistance and worked from the top. That finished some big projects, but easy tasks never got their turn ([2007](/2007/02/05/the-resistance-principle-and-colleys-rule/)). His next step was [Colley’s Rule with resistance](/systems/colley/).
 
-He found the question gets less useful if you ask it all the time, and that using it together with a list helps ([2006](/forum/post/156419/#post162570)). In 2021 he came back to resistance with [Resistance Zero](/systems/resistance-zero/).
+He found the question gets less useful if you ask it all the time, and that using it together with a list helps ([2006](/forum/post/156419/#post162570)). In 2021 he said he had at times kept going for weeks with only this question. It worked for easy tasks too, and he didn’t know why ([2021](/forum/post/2786086/#post2786090)). In 2022 he came back to resistance with [Resistance Zero](/systems/resistance-zero/).

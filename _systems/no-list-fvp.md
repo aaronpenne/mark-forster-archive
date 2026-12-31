@@ -23,10 +23,13 @@ Follow these exactly. The few times Mark found himself drifting, it was because 
 - **Unfinished tasks** have no special rule. Write one again when it is the answer to the question ([2016](/2016/06/27/and-the-winner-is/#comments:~:text=There%27s%20no%20specific%20provision)).
 - **If your priorities change**, you can move a task to the end ([2016](/2016/06/27/and-the-winner-is/#comments:~:text=I%20think%20that%27s%20perfectly%20acceptable)).
 - **Emergencies** go last on the list, so you do them next ([2016](/2016/06/28/more-about-no-list-fvp/)).
+- **New ideas** during the day don’t go on the list or anywhere else. Trust that they will come to mind when you need them ([2018](/forum/post/2707859/#post2708023)).
+- **Projects.** Write the title of a project, and use it to think of the tasks that come before it ([2021](/fv-forum/post/2781631/#post2781645)).
+- **Towards the end of the day,** choose tasks so that you finish with nothing left ([2015](/fv-forum/post/2523093/#post2523093)).
 - **Work and home** need only one list, because it changes as you move ([2016](/2016/06/27/and-the-winner-is/#comments:~:text=No%2C%20there%27s%20no%20need)).
 
 Decide in advance when you will use the system and when you won’t. You will get more out of both ([2016](/2016/06/28/more-about-no-list-fvp/)).
 
 ## How it turned out
 
-Mark said procrastination dropped to almost nothing, and that he ended each day satisfied that he had used all his time well ([2016](/2016/06/27/and-the-winner-is/), [2016](/2016/06/28/more-about-no-list-fvp/)). That was after only a short trial. Within a week he was writing about [the Next Hour of Your Life](/systems/next-hour/), which became his favourite of this kind.
+Mark first described it on the forum in July 2015 ([2015](/fv-forum/post/2523093/#post2523093)). Mark said procrastination dropped to almost nothing, and that he ended each day satisfied that he had used all his time well ([2016](/2016/06/27/and-the-winner-is/), [2016](/2016/06/28/more-about-no-list-fvp/)). That was after only a short trial. Within a week he was writing about [the Next Hour of Your Life](/systems/next-hour/), which became his favourite of this kind. By 2021 he had forgotten this one. He tried it again before bed and did nine tasks in ten to fifteen minutes. It “worked like a dream” ([2021](/fv-forum/post/2781631/#post2781638)).

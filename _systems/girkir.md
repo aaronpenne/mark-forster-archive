@@ -22,6 +22,8 @@ When a task goes on the list, bring it up to date as fast as you can, however lo
 
 A task that is due once a week can sit on the list until its day ([2021](/2021/02/11/get-it-right-and-keep-it-right-revised-instructions/#comments:~:text=Yes%2C%20absolutely%20fine.)).
 
+This isn’t only about upkeep. Mark thought “Get Running, Stay Running” might have been a clearer name. If you want time for deep thinking, or to track your progress, put them on the list ([2021](/forum/post/2780410/#post2780416)).
+
 ## Choosing the next task
 
 Ask “What am I resisting not doing now?” Mark got better results with this question than without it ([2021](/2021/02/25/a-few-notes-on-get-it-right-keep-it-right/)).

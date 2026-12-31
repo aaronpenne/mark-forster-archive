@@ -41,3 +41,9 @@ You can’t add an urgent task to the list unless everything is up to date. Inst
 ## Compared with other systems
 
 It is close to the method in Mark’s first book, *Get Everything Done*, but without timing your work, and with a more gradual build-up ([2014](/2014/03/31/how-to-get-the-most-out-of-the-spinning-plates/#comments:~:text=the%20%22spinning%20plates%22%20is%20very%20similar)). It differs from [SuperFocus](/systems/superfocus/) because the list is limited, and everything on it has to be kept up to date ([2014](/2014/03/30/the-spinning-plates-method-of-project-control-experimental/#comments:~:text=I%20think%20the%20dissimilarities)).
+
+## How it turned out
+
+In 2016 Mark described it as basically a permanent list, which can get quite long. It is not meant to hold everything you might do ([2016](/forum/post/2619696/#post2620052)). In 2020 he said its advantage is the check on how much you take on. You work on each project until you reach your current target, and then set the next one ([2020](/forum/post/2759358/#post2760631)).
+
+In 2022 he described it differently. You throw the list away at the end of the day and start again with two tasks. Within a few days the same tasks go on in much the same order, and it becomes a ritual that carries you along. He knew no better system for that ([2022](/forum/post/2789240/#post2789366)).
