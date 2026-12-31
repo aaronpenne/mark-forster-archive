@@ -111,6 +111,7 @@ def gaps(numbers):
 
 
 def day(text):
+    text = text.split(" at ")[0]
     for form in ("%Y-%m-%d", "%B %d, %Y"):
         try:
             return (datetime.datetime.strptime(text.strip(), form).date() - EPOCH).days
