@@ -55,8 +55,6 @@ class PostBuilder(Builder):
         return list(seen.values())
 
     def build(self):
-        # Link to forum topics here only once they are published.
-        self.topics = {"/{}/post/{}".format(*f.stem.rsplit("-", 1)) for f in (REPO / "_topics").glob("*.html")}
         old, built, waiting, kept, shown = self.existing(), 0, 0, [], 0
         for url in sorted(u for u in self.saved if POST.match(u)):
             soup = self.page(url)
