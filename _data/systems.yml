@@ -1,5 +1,5 @@
 # Drives /systems/, the page for each system, and the system filter in search. `aka` lists other names people use.
-# Written for the archive. Only `quote` holds Mark Forster's words.
+# Written for the archive.
 # handles: strengths Mark wrote about (urgent, stuck, finish, projects, long, simple).
 # full_list: the rules keep everything on one list. prunes: the rules drop neglected tasks.
 # Links and `src` starting with / are archive pages. The rest are full addresses.
@@ -9,9 +9,6 @@
   date: 2007-01-13
   family: short
   how: "No list. Ask “What am I resisting?” and do the answer."
-  good: "Short spells of facing avoided tasks"
-  watch: "Mark could not keep it up for long"
-  quote: "I was never able to keep the Resistance Principle up for an extended period of time."
   src: /2007/01/13/the-resistance-principle/
 
 - id: first-and-last
@@ -19,9 +16,6 @@
   date: 2007-01-16
   family: long
   how: "Alternate between the first and last tasks, in bursts of 5, 10, 15 minutes and so on."
-  good: "A few days of catching up"
-  watch: "Not for everyday use"
-  quote: "This is not a method that I would normally use for longer than a few days at a time."
   src: /2007/01/16/high-intensity-to-do-list/
   full_list: true
   handles: [urgent, stuck, finish]
@@ -32,9 +26,6 @@
   date: 2007-02-05
   family: long
   how: "Take the first task as a benchmark. Do the first task you resist more. The next task becomes the benchmark."
-  good: "Lists full of avoided tasks"
-  watch: "Published as an experiment"
-  quote: "Using this method one can reduce the average resistance of one’s to do list very quickly."
   src: /2007/02/05/the-resistance-principle-and-colleys-rule/
   full_list: true
   handles: [stuck]
@@ -47,9 +38,6 @@
   when: "2006, book"
   family: day
   how: "Collect today’s new work and do it tomorrow, as one closed list. One project, the Current Initiative, comes first every day."
-  good: "Finishing each day’s work. Backlogs"
-  watch: "Needs discipline"
-  quote: "It works well for those who are prepared to work at it in a disciplined manner. However many find it too exacting."
   src: /2011/01/24/review-of-the-systems-do-it-tomorrow/
   links:
     - { text: "Mark’s review and summary", url: /2011/01/24/review-of-the-systems-do-it-tomorrow/ }
@@ -62,9 +50,6 @@
   date: 2008-08-03
   family: day
   how: "Write down what you think you will do today. Put the list away and work without it."
-  good: "A day with no list to follow"
-  watch: "Fails if the list becomes what you want or ought to do"
-  quote: "It can be very effective, provided that the list continues to be of the things you actually think you will do today."
   src: /2011/01/26/review-of-the-systems-predictive-to-do-list/
   links:
     - { text: "Original post", url: /2008/08/03/predicting-your-day/ }
@@ -78,9 +63,6 @@
   date: 2009-01-06
   family: autofocus
   how: "One long list in a notebook. Do what stands out on a page, then turn to the next. Dismiss a page if nothing on it stands out."
-  good: "Routine work, little and often"
-  watch: "Urgent tasks, and tasks in a fixed order"
-  quote: "The system was extremely simple, and was very conducive to working little and often."
   src: /2011/01/24/review-of-the-systems-autofocus-1/
   links:
     - { text: "Rules", url: /2009/01/06/autofocus-system-instructions/ }
@@ -96,9 +78,6 @@
   date: 2009-06-27
   family: autofocus
   how: "One long list. Work back from the end until a task stands out. The oldest tasks are dismissed if ignored for a day."
-  good: "Many urgent tasks"
-  watch: "Neglects old and hard tasks"
-  quote: "However if I was put into a situation where I had to juggle a lot of urgent tasks, I would certainly consider it as a method of keeping them under control."
   src: /2011/01/25/review-of-the-systems-autofocus-2/
   links:
     - { text: "Rules", url: /2009/06/27/autofocus-2-time-management-system-af2/ }
@@ -113,8 +92,6 @@
   date: 2009-07-28
   family: autofocus
   how: "Start the day as in AF2, then switch to AF1."
-  watch: "Mark found it no better than AF1 or AF2"
-  quote: "This system was not an improvement over either AF1 or AF2, and has been quietly forgotten."
   src: /2011/01/25/review-of-the-systems-autofocus-3/
   links:
     - { text: "Rules", url: /2009/07/28/the-revised-autofocus-system-autofocus-3/ }
@@ -128,9 +105,6 @@
   date: 2009-09-05
   family: autofocus
   how: "Draw a line under the list. Circle the old part until nothing stands out, then pass once through the new part."
-  good: "Urgent and hard tasks on one list"
-  watch: "Hard tasks can wait a long time in the new part"
-  quote: "AF4 is probably the most generally effective of the four Autofocus systems."
   src: /2011/01/25/review-of-the-systems-autofocus-4/
   links:
     - { text: "Rules", url: /2009/09/05/preliminary-instructions-for-autofocus-v-4/ }
@@ -145,9 +119,6 @@
   date: 2010-02-01
   family: day
   how: "New tasks expire after a month. Started tasks expire after a week without work."
-  good: "Clearing out old tasks"
-  watch: "The diary version is clumsy"
-  quote: "The automatic dismissal after one month for new tasks and seven days for re-entered tasks concentrates the mind."
   src: /2011/01/26/review-of-the-systems-dwm-day-week-month/
   links:
     - { text: "Rules", url: /2010/02/01/dit2-af5-who-cares-what-its-called-this-is-what-im-working-o/ }
@@ -162,9 +133,6 @@
   date: 2010-11-04
   family: short
   how: "Pick three tasks. Rotate until two are finished, then pick two more."
-  good: "A few stuck projects"
-  watch: "Slow if more than one task is large"
-  quote: "3-T is not really a complete system, but can be very effective in clearing projects which have got stuck."
   src: /2011/01/27/review-of-the-systems-three-task-method-3t/
   links:
     - { text: "Rules", url: /2010/11/04/live-demo-tomorrow-november-5/ }
@@ -178,9 +146,6 @@
   date: 2010-11-07
   family: autofocus
   how: "Keep an AF4 list. Use it to choose three tasks to rotate."
-  good: "Finishing tasks"
-  watch: "Slow if more than one task is large"
-  quote: "This is a very powerful method and represents a considerable step forward in the efficacy of these systems."
   src: /2011/01/28/review-of-the-systems-af4-3t/
   links:
     - { text: "Rules", url: /2010/11/07/the-rules-by-which-i-ran-the-demo/ }
@@ -195,9 +160,6 @@
   date: 2010-12-03
   family: autofocus
   how: "AF4 with separate pages for recurring and unfinished tasks."
-  good: "Seeing where work piles up"
-  watch: "Balance between the four kinds of task"
-  quote: "This is a powerful system but still has problems getting the right balance between tasks."
   src: /2011/01/29/review-of-the-systems-af4-revised/
   links:
     - { text: "Rules (forum)", url: "/forum/post/1325521/" }
@@ -212,9 +174,6 @@
   when: "February 2011, version 3"
   family: autofocus
   how: "Autofocus with a second column on each page for urgent and unfinished tasks. Clear the second column before leaving the page."
-  good: "Finishing tasks. Urgent work"
-  watch: "More rules than Autofocus"
-  quote: "SuperFocus is an advanced but simple time management system, which aims to give the best possible balance between easy and difficult tasks and urgent and non-urgent tasks."
   src: /2011/02/10/rules-for-superfocus/
   links:
     - { text: "Rules", url: /2011/02/10/rules-for-superfocus/ }
@@ -231,9 +190,6 @@
   date: 2012-03-13
   family: final
   how: "Dot the first task. Dot each task you want to do before the last one dotted. Do the dotted tasks in reverse order."
-  good: "Reaching the oldest tasks"
-  watch: "Replaced by FVP in 2015"
-  quote: "It’s shown itself to be resilient, responsive and very quick."
   src: /2017/04/24/systematic-next-hour/
   links:
     - { text: "Rules, published here in 2017", url: /2017/04/24/systematic-next-hour/ }
@@ -247,8 +203,6 @@
   date: 2013-03-07
   family: short
   how: "Write three tasks. Do the first two in order. Add two more."
-  watch: "Mark did not recommend it for others"
-  quote: "I’m describing it purely for interest as I do not recommend it for other people’s use."
   src: /2013/03/07/the-simplest-and-most-effective-method-of-all/
   handles: [simple]
 
@@ -259,9 +213,6 @@
   date: 2013-05-20
   family: long
   how: "Do any task. It splits the list in two. Do one task from each part. Keep splitting."
-  good: "Long lists"
-  watch: "Hard tasks are left once the easy ones are done"
-  quote: "It can cope with a large amount of work. In fact the bigger the list, the better it works."
   src: /2013/05/20/another-simple-and-effective-method/
   links:
     - { text: "Rules", url: /2013/05/20/another-simple-and-effective-method/ }
@@ -274,9 +225,6 @@
   date: 2013-06-09
   family: long
   how: "Halving, but do the task you resist most in each section."
-  good: "Avoided tasks"
-  watch: "Handle urgent tasks separately"
-  quote: "All one has to do is to change the criteria for selection of tasks so that instead of chosing the easiest task in each section you choose the task you are most resisting."
   src: /2013/06/09/a-simple-and-powerful-method/
   full_list: true
   handles: [stuck]
@@ -288,9 +236,6 @@
   date: 2013-06-13
   family: autofocus
   how: "AF4, but unfinished tasks stay in the old list until done."
-  good: "Finishing hard tasks"
-  watch: "Eleven rules"
-  quote: "It ensures that the difficult tasks - the ones that you tend to procrastinate over - get done, done quickly and done well."
   src: /2013/06/13/the-ultimate-time-management-system/
   links:
     - { text: "Rules", url: /2013/06/13/the-ultimate-time-management-system/ }
@@ -305,9 +250,6 @@
   date: 2013-10-29
   family: long
   how: "Choose between the first and last tasks. After the last, work backwards until you do the first."
-  good: "Reaching hard tasks"
-  watch: "List only what you can do now"
-  quote: "you will fairly quickly reach even the most difficult task."
   src: /2013/10/29/the-georgette-heyer-task-management-system/
   full_list: true
   handles: [stuck, simple]
@@ -319,9 +261,6 @@
   date: 2014-01-22
   family: long
   how: "Move down the list by a random number. Work on the task you land on."
-  good: "Resistance"
-  watch: "Ignores deadlines. Keep the list to about a day’s work"
-  quote: "What we are finding is that stress levels fall and resistance is reduced almost to zero."
   src: /2014/01/19/a-new-concept-reducing-resistance-by-randomness/
   links:
     - { text: "Rules", url: /2014/01/22/random-time-management/ }
@@ -334,9 +273,6 @@
   date: 2014-03-30
   family: project
   how: "Start with two projects. Add another only when everything is up to date."
-  good: "Rebuilding how you run projects"
-  watch: "Slow to build up. Experimental"
-  quote: "At that stage you either have to stop adding more projects, or remove old projects to allow for new ones."
   src: /2014/03/30/the-spinning-plates-method-of-project-control-experimental/
   links:
     - { text: "Rules", url: /2014/03/30/the-spinning-plates-method-of-project-control-experimental/ }
@@ -350,9 +286,6 @@
   date: 2015-05-21
   family: final
   how: "Dot the first task. Dot each task you want to do more than the last one dotted. Do the last dotted task, then compare only the tasks below it."
-  good: "One list for tasks and projects"
-  watch: "Long lists need a lot of scanning"
-  quote: "Once a task starts moving, the pressure is kept up on it until it is completed."
   src: /2020/08/02/which-is-the-best-system/
   links:
     - { text: "Rules", url: /2021/11/16/the-final-version-perfected-fvp-instructions-reposted/ }
@@ -368,10 +301,6 @@
   when: "2015, book"
   family: short
   how: "Write five tasks. Work round them until two are left. Add three more."
-  good: "Hard tasks"
-  watch: "No master list"
-  quote: "This is pretty much a brute force method for getting difficult tasks done."
-  quote_about: "on the 2/1 Hammer"
   src: /2016/04/12/no-list-types-i-the-hammer/
   links:
     - { text: "Rules", url: /2016/04/12/no-list-types-i-the-hammer/ }
@@ -383,8 +312,6 @@
   date: 2016-03-29
   family: autofocus
   how: "Autofocus, but a task goes on the list only when you start it."
-  watch: "Mark dropped it after three days"
-  quote: "Instead, for me at least, it fell rather uneasily between them."
   src: /2016/04/01/final-report-on-no-list-autofocus/
   links:
     - { text: "Rules", url: /2016/03/29/no-list-and-autofocus/ }
@@ -397,9 +324,6 @@
   date: 2016-04-13
   family: short
   how: "Write down a task and do it at once. Re-enter it if there is more to do today. Start a new list each day."
-  good: "Seeing what you do each day"
-  watch: "Mark tried several versions"
-  quote: "The effect of writing it down before you do it is to make you think about what you are going to do next rather than drift into it."
   src: /2016/04/13/no-list-types-ii-entry-by-doing/
   links:
     - { text: "Mark’s rules, May 2016", url: /2016/05/09/my-current-no-list-system/ }
@@ -413,9 +337,6 @@
   date: 2016-06-27
   family: final
   how: "Write a task. Ask “Is there anything I want to do first?” Write the answer below and ask again. Do the last task."
-  good: "Procrastination"
-  watch: "Keep reminders elsewhere"
-  quote: "Procrastination drops to virtually nil."
   src: /2016/06/27/and-the-winner-is/
   links:
     - { text: "Rules", url: /2016/06/27/and-the-winner-is/ }
@@ -428,9 +349,6 @@
   date: 2016-07-02
   family: short
   how: "List about an hour’s work. Do it in order and keep topping it up."
-  good: "Unpredictable days"
-  watch: "Does not hold all your commitments"
-  quote: "The really important thing is that the system can cope quite happily with the uncertainty."
   src: /2016/10/11/the-next-hour/
   links:
     - { text: "Rules", url: /2016/07/02/the-next-hour-of-your-life/ }
@@ -445,9 +363,6 @@
   when: "December 2016, simplified January 2018"
   family: final
   how: "FVP, but stop scanning when you reach a task you are ready to do."
-  good: "Less scanning than FVP"
-  watch: "Mark found it tiring"
-  quote: "This simple change saves an enormous amount of scanning time."
   src: /2016/12/21/fast-fvp/
   links:
     - { text: "Rules, 2018 version", url: /2018/01/06/change-to-fast-fvp/ }
@@ -459,9 +374,6 @@
   date: 2017-01-09
   family: autofocus
   how: "Scan the whole list until a task stands out. Work that task’s page as in AF1, then move on. Nothing is dismissed."
-  good: "Moving faster than AF1"
-  watch: "Published after a few days of testing"
-  quote: "I’ve been trying this out over the last few days and actually prefer it to Fast FVP."
   src: /2017/01/09/flexible-autofocus/
   full_list: true
 
@@ -472,9 +384,6 @@
   when: "Named February 2017, first described earlier on the forum"
   family: long
   how: "Scan until a task stands out. Do it, then scan the other way."
-  good: "Changing days"
-  watch: "Start with a short, new list"
-  quote: "It is very responsive to circumstances, time of day, etc"
   src: /2017/02/14/guess-which/
   links:
     - { text: "Rules (original forum)", url: "http://markforster.squarespace.com/forum/post/2006818#post2070863" }
@@ -489,9 +398,6 @@
   date: 2017-04-29
   family: final
   how: "Dot what stands out. Do the last dotted task first."
-  good: "Working through a full list"
-  watch: "New tasks can crowd out old ones"
-  quote: "It will sooner or later work through your whole list, even if you are constantly adding to it."
   src: /2022/04/22/some-aspects-of-nq-fvp-part-1/
   links:
     - { text: "Rules", url: /2017/04/29/no-question-fvp/ }
@@ -505,9 +411,6 @@
   date: 2017-06-25
   family: autofocus
   how: "AF2, but after each task you may do the one next to it."
-  good: "Reaching further up the list than AF2"
-  watch: "Not fully tested"
-  quote: "So far this has been working very well - but it’s early days yet."
   src: /2017/06/25/anchored-autofocus2/
   full_list: true
 
@@ -517,9 +420,6 @@
   date: 2017-07-19
   family: autofocus
   how: "Go round the list doing what stands out. Clear out tasks from before yesterday every day."
-  good: "A list that fits your time"
-  watch: "Start with a new list"
-  quote: "The list seemed to conform almost automatically to the amount of time I had available."
   src: /2017/07/19/real-autofocus/
   prunes: true
 
@@ -529,9 +429,6 @@
   date: 2017-10-05
   family: long
   how: "Put the main list aside. List everything due before the deadline. Work from the bottom up."
-  good: "Deadlines and emergencies"
-  watch: "For limited jobs only"
-  quote: "This is an extremely effective way of actioning a lot of stuff in a limited period of time."
   src: /2017/10/05/thoughts-on-the-long-list-the-panic-list/
   handles: [urgent]
 
@@ -541,9 +438,6 @@
   when: "Rules December 2017, used by Mark since 1997"
   family: long
   how: "Go round one long list. Do what stands out. Re-enter unfinished tasks at the end."
-  good: "One list with few rules"
-  watch: "Emergencies. Unfinished tasks"
-  quote: "So however long your list is, you should be doing only tasks which you feel you want to do now and only for as long as you want to do them."
   src: /2017/12/02/simple-scanning-the-rules/
   links:
     - { text: "Rules", url: /2017/12/02/simple-scanning-the-rules/ }
@@ -557,9 +451,6 @@
   date: 2020-02-11
   family: autofocus
   how: "After every task, go back to the start and scan until something stands out."
-  good: "Old tasks"
-  watch: "Best with a short list"
-  quote: "If anyone is looking for a very simple system which puts the emphasis on the oldest items on the list, but can still react to urgent stuff, then I recommend them to try it."
   src: /2020/04/27/reverse-af2/
   links:
     - { text: "Rules", url: /2020/02/11/reverse-af2/ }
@@ -571,9 +462,6 @@
   date: 2020-03-25
   family: autofocus
   how: "Circle the first ten tasks until nothing stands out. Move on to the next ten."
-  good: "Autofocus without fixed pages"
-  watch: "Shows only ten tasks at a time"
-  quote: "After long experience with “long list” systems I’ve found this one to be the best of the lot."
   src: /2020/03/25/ten-tasks/
   full_list: true
 
@@ -583,9 +471,6 @@
   when: "December 2020, Mark gave it no name"
   family: autofocus
   how: "Split the list into old and new. Take one task from each in turn, scanning from the end."
-  good: "Urgent and old tasks"
-  watch: "Published after a few days of testing"
-  quote: "I’ve found a very simple change which seems to solve the problem. Just divide the list into two."
   src: /2020/12/14/another-experiment/
   full_list: true
   handles: [urgent, stuck]
@@ -597,9 +482,6 @@
   date: 2021-02-11
   family: project
   how: "Start with two tasks. Work through the list, add one task, and go round again."
-  good: "Work that has fallen behind"
-  watch: "Slows as the list grows"
-  quote: "I amazed myself by the number of things which I only had to expend a minimum of effort on to keep right once I’d got them right."
   src: /2021/04/02/my-conclusions-about-girkir-get-it-right-keep-it-right/
   links:
     - { text: "Notes on using it", url: /2021/02/25/a-few-notes-on-get-it-right-keep-it-right/ }
@@ -613,9 +495,6 @@
   date: 2021-04-12
   family: long
   how: "List five to ten tasks and draw a line. Do what you want to, in order, up to the line. Draw a new line and restart."
-  good: "Simple Scanning with limits"
-  watch: "Not fully tested"
-  quote: "It is quicker than GIRKIR, and restrains Simple Scanning’s tendency to run on."
   src: /2021/04/12/a-simple-new-system-to-try-out/
   full_list: true
 
@@ -624,9 +503,6 @@
   date: 2021-08-24
   family: long
   how: "Halving, with a random number choosing the task in each section."
-  good: "Low resistance"
-  watch: "About a day’s work at most"
-  quote: "So far I’ve found it fast and efficient, and actually much more so than when the method is used with only my brain in charge."
   src: /2021/08/24/a-new-random-method/
   full_list: true
 
@@ -636,9 +512,6 @@
   date: 2022-06-14
   family: long
   how: "Scan the whole list, dotting tasks you feel no resistance to. Work on them from the end. Repeat."
-  good: "Resistance"
-  watch: "Scan the full list each time"
-  quote: "Basically what the new system offers over these systems is a much faster reduction of resistance, plus only having to do tasks for which there is no resistance at all."
   src: /2022/06/15/how-yesterdays-new-system-resistance-zero-compares-with-othe/
   links:
     - { text: "Rules", url: /2022/06/14/resistance-how-to-make-the-most-of-it-the-resistance-zero-sy/ }

@@ -29,10 +29,11 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `blog/`, `archive.html` | The blog's front page and the full list by year |
 | `_layouts/default.html`, `assets/style.css` | Look of the blog, as on the original site |
 | `_layouts/guide.html`, `assets/guide.css` | Look of the guide: plain, light, in the typefaces of the original site |
-| `index.html`, `start-here.html`, `topics.html`, `systems.html`, `cards.html`, `_systems/` | Guide pages |
+| `index.html`, `start-here.html`, `topics.html`, `systems.html`, `cards.html` | Guide pages |
 | `_data/guide_nav.yml` | Guide menu and home page |
 | `_data/start_here.yml`, `_data/trails.yml` | Posts listed on Start here and Topics |
-| `_data/systems.yml`, `_data/system_*.yml` | Facts, rules and Mark's quotes for each system |
+| `_systems/` | One account per system, written from Mark's posts, comments and forum replies, with links to each source |
+| `_data/systems.yml`, `_data/system_*.yml` | Facts and card rules for each system |
 | `search.html`, `assets/search.js` | Search page |
 | `assets/search/` | Search index, generated |
 | `_topics/`, `forum/`, `fv-forum/` | Forum topics and their lists, generated |

@@ -2,3 +2,50 @@
 title: "Real Autofocus"
 system: real-af
 ---
+You go round one list doing what stands out, and each day you clear whatever is left from the day before yesterday. That keeps the list to what you can do in a couple of days. It is [Simple Scanning](/systems/simple-scanning/) with a limit, and it answers the main trouble with long lists, which is that they never stop growing. When Mark published it in July 2017 he called it the most effective method he had found ([2017](/2017/07/19/real-autofocus/)).
+
+## Rules
+
+**First day**
+
+1. Start a new list. An old one will swamp the system before you begin.
+2. Add tasks at the end as they come up through the day.
+3. Go round the list doing what feels ready.
+4. When you have done enough on a task, cross it out. Write it again at the end if it isn’t finished, or if it will come up again today or tomorrow.
+5. When you finish for the day, draw a short line in the margin under the last task.
+
+**Second day**
+
+Start at the beginning of the list and work as on the first day. Draw another short line when you finish.
+
+**Every day after that**
+
+1. Extend the older of the two short lines right across the page. Everything above it is from the day before yesterday or earlier.
+2. Start below that line and go once through yesterday’s and today’s tasks, doing what stands out.
+3. Then go back to the beginning and clear everything above the line, in this order:
+   - **Delete** what you no longer want to do at all.
+   - **Defer** what you don’t want to do now. Put it on your calendar. Don’t just write it again at the end of the list.
+   - **Do** the rest, in order.
+4. Go round yesterday’s and today’s tasks for the rest of the day ([2017](/2017/07/19/real-autofocus/), [2017](/2017/07/19/real-autofocus/#comments:~:text=Yes%2C%20though%20%22evaluate%22%20is%20too%20strong%20a)).
+
+If nothing is left from the day before yesterday, just carry on ([2017](/2017/07/19/real-autofocus/#comments:~:text=That%27s%20actually%20happened%20to%20me%20a%20couple)).
+
+## Clearing the old tasks
+
+The order matters. It takes no more effort to delete or defer a hard task than an easy one, so your decisions are not swayed by how hard the task is. If you began by doing, you would do things because they were easy, and drop others because they were hard ([2017](/2017/07/19/real-autofocus/#comments:~:text=%22delete%2C%20defer%2C%20do%22)).
+
+Doing the last few strictly in order gave Mark a stronger sense of purpose, and that carried over into the deleting and deferring ([2017](/2017/07/19/real-autofocus/#comments:~:text=I%20tried%20various%20ways%20of%20doing%20this.)).
+
+When a deferred task comes up on your calendar, check that you still want to do it. Then put it on the list like any other task ([2017](/2017/07/19/real-autofocus/#comments:~:text=First%20I%27d%20check%20that%20I%20still%20wanted)). Don’t start a list for tasks you can’t face. It would fill up with things you will never do, which is what this method is meant to prevent ([2017](/2017/07/19/real-autofocus/#comments:~:text=I%20suspect%20all%20you%27d%20succeed%20in%20doing)).
+
+## The list
+
+- Thinking counts as a task. So do planning, research and discussion, and that is how large goals get on the list ([2017](/2017/07/19/real-autofocus/#comments:~:text=Every%20goal%20is%20made%20up%20of%20actions.), [2017](/2017/07/19/real-autofocus/#comments:~:text=The%20thing%20I%20wasn%27t%20expecting%20about%20this)).
+- Keep a separate list for each place you work ([2017](/2017/07/19/real-autofocus/#comments:~:text=I%20can%27t%20give%20individual%20advice%20on%20how)).
+- It works on paper or on screen. In Evernote, Mark would have used one note with a marker between days ([2017](/2017/07/19/real-autofocus/#comments:~:text=Being%20an%20Evernote%20man%20I%27ve%20never%20been)).
+
+## How it turned out
+
+Mark was surprised by how little he had to delete or defer. The list seemed to fit itself to the time he had ([2017](/2017/07/19/real-autofocus/)), and he became more aware of how much he could realistically take on ([2017](/2017/07/19/real-autofocus/#comments:~:text=The%20thing%20I%20wasn%27t%20expecting%20about%20this)). In a nine-day test just before he published it, he did 630 tasks, and the list stayed at about 40 to 45 ([2017](/2017/07/17/high-volume-high-speed-low-resistance-final-test-result/)).
+
+By October 2017 he had gone back to Simple Scanning with no fixed way of clearing old tasks. He now thought that any pressure on particular tasks got in the way of his intuition ([2017](/2017/10/04/thoughts-on-the-long-list-preliminary-what-system-to-use/), [2017](/2017/10/04/thoughts-on-the-long-list-preliminary-what-system-to-use/#comments:~:text=The%20key%20word%20there%20is)).

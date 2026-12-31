@@ -6,7 +6,6 @@ layout: guide
 <p class="crumb"><a href="{{ '/systems/' | relative_url }}">All systems</a> / {{ family.name }}</p>
 <h1>{{ s.name | escape }}{% if s.abbr %} ({{ s.abbr }}){% endif %}</h1>
 <p>{% if s.when %}{{ s.when }}{% else %}{{ s.date | date: "%B %Y" }}{% endif %}</p>
-{%- if content contains '<h2' %}
 {%- capture to_guide %}href="{{ '/' | relative_url }}{% endcapture %}
 <p>Written from Mark’s posts, comments and forum replies. The years in brackets link to his own words.</p>
 {{ content | replace: 'href="/', to_guide }}
@@ -20,40 +19,4 @@ layout: guide
 </ul>
 {%- if site.data.system_rules[s.id] %}
 <p><a href="{{ '/systems/cards/' | relative_url }}#card-{{ s.id }}">Rule card to print</a></p>
-{%- endif %}
-{%- else %}
-<p>{{ s.how | escape }}</p>
-<dl class="facts">
-  {%- if s.good %}
-  <div><dt>Good for</dt><dd>{{ s.good | escape }}</dd></div>
-  {%- endif %}
-  <div><dt>Limits</dt><dd>{{ s.watch | escape }}</dd></div>
-  <div><dt>Mark’s posts</dt><dd>
-    {%- if s.links %}{% for l in s.links %}{% include source-link.html url=l.url text=l.text %}{% unless forloop.last %}, {% endunless %}{% endfor %}
-    {%- else %}{% include source-link.html url=s.src text="Rules" %}{% endif %}</dd></div>
-</dl>
-<figure class="mark"><blockquote>{{ s.quote }}</blockquote><figcaption>Mark Forster{% if s.quote_about %} {{ s.quote_about }}{% endif %}, {% include source-link.html url=s.src text="original post" %}</figcaption></figure>
-{{ content }}
-{%- if site.data.system_rules[s.id] %}
-<h2>Rules</h2>
-<div class="rules">{% include system-card.html s=s %}</div>
-<p><button type="button" onclick="window.print()">Print card</button></p>
-{%- endif %}
-{%- assign comments = site.data.system_comments[s.id] %}
-{%- if comments %}
-{%- assign later = comments | where: "later", true %}
-{%- assign tips = comments | where_exp: "c", "c.later != true" %}
-<h2 id="comments">Mark’s comments</h2>
-<p>Quoted from his comments on the blog. The headings are ours.</p>
-{%- if tips.size > 0 %}{% include mark-comments.html title="Tips" list=tips %}{% endif %}
-{%- if later.size > 0 %}{% include mark-comments.html title="Later views" list=later %}{% endif %}
-{%- endif %}
-{%- assign forum = site.data.system_forum[s.id] %}
-{%- if forum %}
-<h2 id="forum">Mark’s forum posts</h2>
-<p>Quoted from his posts on the forum. The headings are ours.</p>
-<div class="quotes">{% for p in forum %}
-<details><summary>{{ p.heading | escape }}</summary><blockquote>{{ p.text | escape }}</blockquote><p class="from"><a href="{{ "/forum/post/" | append: p.topic | append: "/" | relative_url }}#post{{ p.post }}">Forum post, {{ p.date | date: "%-d %B %Y" }}</a></p></details>
-{% endfor %}</div>
-{%- endif %}
 {%- endif %}
