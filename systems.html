@@ -7,7 +7,7 @@ permalink: /systems/
 {%- assign all = site.data.systems | sort: "date" -%}
 {%- assign families = site.data.system_families -%}
 <h1>Systems</h1>
-<p>{{ all | size }} time management systems by Mark Forster, {{ all.first.date | date: "%Y" }} to {{ all.last.date | date: "%Y" }}. <a href="{{ '/systems/videos/' | relative_url }}">Watch {{ site.data.videos | size }} of them worked on paper</a>.</p>
+<p>{{ all | size }} time management systems by Mark Forster, {{ all.first.date | date: "%Y" }} to {{ all.last.date | date: "%Y" }}.{% if site.data.videos.size > 0 %} <a href="{{ '/systems/videos/' | relative_url }}">Watch {{ site.data.videos | size }} of them worked on paper</a>.{% endif %}</p>
 <ul class="jump"><li><a href="#choose">Choose</a></li><li><a href="#compare">Compare</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#list">List</a></li></ul>
 
 <h2 id="choose">Choose</h2>

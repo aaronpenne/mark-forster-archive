@@ -8,7 +8,7 @@ An unofficial archive of [markforster.squarespace.com](http://markforster.square
 
 - **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,033 posts and 10,689 comments, with images and downloads, in the look of the original site. It includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
 - **[General Forum](https://aaronpenne.github.io/mark-forster-archive/forum/)** and **[FV and FVP Forum](https://aaronpenne.github.io/mark-forster-archive/fv-forum/)**: 3,988 topics and 46,330 replies. Recent spam is left out and listed in `tools/removed-spam*.tsv`.
-- **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each, and [videos](https://aaronpenne.github.io/mark-forster-archive/systems/videos/) of eight worked on paper. Added later, and labelled so.
+- **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each. Added later, and labelled so.
 - **[Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/)** and **[Topics](https://aaronpenne.github.io/mark-forster-archive/topics/)**: an introduction, and posts by subject. Added later, and labelled so.
 - **[Search](https://aaronpenne.github.io/mark-forster-archive/search/)**: every post, comment, page and forum topic. It allows for misspellings. Added later, and labelled so.
 
@@ -29,7 +29,7 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `_data/start_here.yml`, `_data/trails.yml` | Posts and forum replies listed on Start here and Topics |
 | `_systems/` | One account per system, written from Mark's posts, comments and forum replies, with links to each source |
 | `_data/systems.yml`, `_data/system_*.yml` | Facts and card rules for each system |
-| `_data/videos.yml`, `assets/videos/` | The systems that have a video, and the videos |
+| `_data/videos.yml`, `assets/videos/` | The systems that have a video, and the videos. Off the site while they are redesigned |
 | `search.html`, `assets/search.js` | Search page |
 | `assets/search/` | Search index, generated |
 | `storage/` | Images and downloads, at their original addresses |

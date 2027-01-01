@@ -1,9 +1,3 @@
-# Systems with a video, in order of date. Files are in assets/videos/, made by tools/videos/.
-- dit
-- af1
-- af4
-- superfocus
-- fv
-- fvp
-- five-two
-- simple-scanning
+# Systems with a video, in order of date. Files go in assets/videos/, made by tools/videos/.
+# Empty while the videos are redesigned. To bring them back, list dit, af1, af4, superfocus, fv, fvp, five-two and simple-scanning.
+[]
