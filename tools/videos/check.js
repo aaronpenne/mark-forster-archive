@@ -84,7 +84,7 @@ out.push(replay('simple-scanning', rounds(() => () => true, { write: atEnd })));
     write(it, x, st) { if (it.col === 1) st.ok(urgent.has(it.text) ? it.sheet === r.page : true, 'urgent task on the wrong page'); else st.ok(st.items.filter(i => i.col === 0).every(i => i.sheet < it.sheet || i.row < it.row), `${it.text} is not at the end of column 1`); },
     dismiss(it, x, st) { st.ok(it.col === 0 && it.sheet === '1' && !did[it.sheet], `dismissed ${it.text} wrongly`); st.ok(!st.open(i => i.sheet === it.sheet && i.col === 1 && !worked.has(i)).length, 'column 2 was not worked on'); },
   });
-  const w = r.work; r.work = (it, x, st) => { w(it, x, st); worked.add(it); if (it.col === 0) did[it.sheet] = true; };
+  const w = r.work; r.work = (it, x, st) => { if (it.col === 0) w(it, x, st); worked.add(it); if (it.col === 0) did[it.sheet] = true; };
   const l = r.look; r.look = (it, h, st) => { if (it.sheet !== r.page) { if (r.page) st.ok(!st.open(i => i.sheet === r.page && i.col === 1 && !worked.has(i)).length, 'left a page before working on column 2'); r.page = it.sheet; did[it.sheet] = false; } l(it, h, st); };
   
   out.push(replay('superfocus', r));

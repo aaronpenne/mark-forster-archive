@@ -3,15 +3,17 @@
 python3 draw.py TIMELINE.json OUT_DIR ID...            makes ID.mp4 and ID.jpg
 python3 draw.py TIMELINE.json OUT_DIR ID --still 12.5  saves one frame
 """
-import json, math, os, subprocess, sys, wave
+import json, math, os, subprocess, sys
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from skimage.morphology import skeletonize
+import sound
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '../..')
 FPS, K, PW, PH = 30, 24, 1280, 1080          # K: drawing pixels per mm of paper
-INK, TINT = np.float32([.0105, .009, .009]), {'look': (.97, .90, .78), 'dismiss': (.25, .88, 1.)}   # BGR, linear
+INK, TINT = np.float32([.0105, .009, .009]), {'now': (.33, .83, 1.), 'dismiss': (.72, .52, 1.)}   # BGR, linear
+GREEN, GREY, BLUE, SPIN = '#1a7f37', '#444', '#0b4a99', '/tmp/spinnaker.ttf'
 HAND = os.path.join(HERE, 'nothing-you-could-do.ttf')
 SANS = '/usr/share/fonts/truetype/liberation/LiberationSans-%s.ttf'
 ease = lambda k: (lambda k: k * k * (3 - 2 * k))(min(1, max(0, k)))
@@ -56,9 +58,9 @@ class Film:
         slow = cv2.resize(self.rng.normal(0, 1, (20, 24)).astype('f4'), (PW, PH), interpolation=cv2.INTER_CUBIC)
         self.dens = np.clip(.95 + .04 * tooth + .03 * slow, .7, 1)[..., None]
         self.paper *= (1 + .012 * g)[..., None]
-        self.items, self.marks, self.bands, self.steps = {}, [], [], []
+        self.items, self.marks, self.bands, self.boxes, self.steps = {}, [], [], [], []
         for e in d['events']: getattr(self, 'do_' + e['kind'])(e)
-        self.marks.sort(key=lambda m: m['t']); self.sound = []
+        self.marks.sort(key=lambda m: m['t'])
 
     # ---- where things go, in mm from the top of the spiral ----
     def xy(self, sheet, row, col=0):
@@ -137,7 +139,8 @@ class Film:
         self.mark(e['t'], e['d'], (m * (.88 + .12 * np.cos(yy / h * 6.28))).astype('f4'), xx / w, it['x'] - 1.5, it['b'] - 3.9, 40, 'dismiss')
     def do_step(self, e): self.steps.append((e['t'], e['n']))
     def do_look(self, e): self.bands.append(e)
-    def do_work(self, e): self.bands.append(e)
+    do_work = do_verdict = do_look
+    def do_box(self, e): self.boxes.append(e)
 
     # ---- one frame ----
     def quad(self, it, k=1):
@@ -164,25 +167,36 @@ class Film:
         return out
     def shade(self, ink, hl, s): return self.paper[s] * (1 - hl * (1 - np.float32(TINT['dismiss']))) * (1 - ink * self.dens[s] * (1 - INK))
     def frame(self, t):
-        a = self.page(t); labels = []
+        a = self.page(t); cards = []
         for e in self.bands:
             if not e['t'] <= t < e['t'] + e['d']: continue
-            it = self.items[e['id']]; f = min(1, (t - e['t']) / .12, (e['t'] + e['d'] - t) / .1); work = e['kind'] == 'work'
-            def tint(k, s):
-                nonlocal a
-                q, x0, x1 = self.quad(it, k); m = np.zeros((PH, PW), 'u1'); cv2.fillConvexPoly(m, np.round(q * 16).astype(int), 255, cv2.LINE_AA, 4); x, y, w, h = cv2.boundingRect(q.astype('f4')); z = np.s_[max(0, y - 2):y + h + 3, max(0, x - 2):x + w + 3]
-                a = a.copy(); a[z] *= 1 - (m[z][..., None] / 255.) * s * (1 - np.float32(TINT['look']))
-            tint(1, f * (1.15 if e.get('hit') and t - e['t'] > .35 else .8))
-            if work: tint(max(.01, min(1, (t - e['t']) / e['busy']) * (1 if e['label'] == 'Finished' else .6)), f * 1.3)
-            lab = e['label'] if not work or t > e['t'] + e['busy'] else 'Working'
-            if lab and (work or t - e['t'] > .2): _, _, x1 = self.quad(it); labels.append((lab, self.px([[x1 - 2.2, it['b'] - .9]])[0], lab in ('Yes', 'Finished', 'Not finished'), f))
-        b = np.clip(a, 0, 1); b = np.where(b <= .0031308, b * 12.92, 1.055 * np.sqrt(np.sqrt(b)) ** (4 / 2.4) - .055); right = Image.fromarray((b[..., ::-1] * 255 + .5).astype('uint8'))
-        if labels:
-            d = ImageDraw.Draw(right, 'RGBA')
-            for s, (x, y), bold, f in labels: d.text((x, y), s, font=F('Bold' if bold else 'Regular', 34 if not self.two else 24), fill=(17, 17, 17, int(255 * max(0, f))), anchor='rs')
+            it = self.items[e['id']]; q = self.quad(it)[0]; m = np.zeros((PH, PW), 'u1'); cv2.fillConvexPoly(m, np.round(q * 16).astype(int), 255, cv2.LINE_AA, 4); x, y, w, h = cv2.boundingRect(q.astype('f4')); z = np.s_[max(0, y - 2):y + h + 3, max(0, x - 2):x + w + 3]
+            a = a.copy(); a[z] *= 1 - (m[z][..., None] / 255.) * min(1, (t - e['t']) / .08 + .3) * (1 - np.float32(TINT['now'])); cards.append((e, it, t - e['t']))
+        b = np.clip(a, 0, 1); b = np.where(b <= .0031308, b * 12.92, 1.055 * np.sqrt(np.sqrt(b)) ** (4 / 2.4) - .055); right = Image.fromarray((b[..., ::-1] * 255 + .5).astype('uint8')); d = ImageDraw.Draw(right)
+        for e in self.boxes:
+            if e['t'] <= t < e['t'] + e['d']: self.outline(d, self.items[e['id']])
+        for c in cards: self.card(d, *c)
         im = Image.new('RGB', (1920, 1080), '#fff'); im.paste(self.panel(t), (0, 0)); im.paste(right, (640, 0)); return im
+    def outline(self, d, it):
+        """Boxes the dotted task that the others are compared with."""
+        x, y = it['dot']; q = self.px([[x - 2, it['b'] - 5.1], [it['end'] + 2, it['b'] - 5.1], [it['end'] + 2, it['b'] + 1.7], [x - 2, it['b'] + 1.7]]); p = [tuple(v) for v in q]; d.line(p + p[:2], fill=BLUE, width=6, joint='curve')
+    def card(self, d, e, it, s):
+        """The question and its answer, or what is happening, printed beside the task."""
+        end, top, low = self.px([[it['end'], it['b'] - 1.75], [it['end'], it['b'] - 5.05], [it['end'], it['b'] + 1.6]]); mid, wide = (top[1] + low[1]) / 2, not self.two
+        said = e['label'] if s >= e.get('wait', 0) else ''
+        if e.get('ask'):
+            f, g, x1, w = F('Regular', 32), F('Bold', 58), 1264, max([236] + [int(F('Regular', 32).getlength(v)) + 32 for v in e['ask']]); x0, y0 = x1 - w, mid - 84; d.rectangle([x0, y0, x1, y0 + 168], fill='#fff', outline='#111', width=3)
+            for j, v in enumerate(e['ask']): d.text((x0 + w / 2, y0 + 25 + j * 36), v, font=f, fill='#111', anchor='mm')
+            if said: d.rectangle([x0, y0 + 84, x1, y0 + 168], fill=GREEN if said == 'Yes' else GREY); d.text((x0 + w / 2, y0 + 127), said, font=g, fill='#fff', anchor='mm')
+            return
+        if not said: return
+        f = F('Bold', 42 if wide else 32); w, h = f.getlength(said) + (44 if wide else 28), 72 if wide else 50; x0 = PW - 16 - w if wide else end[0] + 12; y0 = mid - h / 2
+        if x0 + w > PW - 8: x0, y0 = PW - 8 - w, low[1] + 4
+        fill = GREEN if e.get('hit') or said == 'Finished' else GREY if said == 'Not finished' else '#fff'; d.rectangle([x0, y0, x0 + w, y0 + h], fill=fill, outline='#111' if fill == '#fff' else fill, width=3)
+        if e['kind'] == 'work': d.rectangle([x0 + 3, y0 + h - 11, x0 + 3 + (w - 6) * min(1, s / (e['d'] - .2)), y0 + h - 3], fill=GREEN)
+        d.text((x0 + w / 2, y0 + h / 2 - (3 if e['kind'] == 'work' else 0)), said, font=f, fill='#111' if fill == '#fff' else '#fff', anchor='mm')
     def panel(self, t):
-        i = max([j for j, s in enumerate(self.steps) if s[0] <= t], default=-1); cur = self.steps[i][1] if i >= 0 else -1; top = max([s[1] for s in self.steps[:i + 1]], default=-1); k = ease((t - self.steps[i][0]) / .25) if i >= 0 else 1
+        i = max([j for j, s in enumerate(self.steps) if s[0] <= t], default=-1); cur = self.steps[i][1] if i >= 0 else -1; top = max([s[1] for s in self.steps[:i + 1]], default=-1); k = ease((t - self.steps[i][0]) / .12) if i >= 0 else 1
         key = (cur, top, round(k, 2)); c = getattr(self, 'cache', None)
         if c and c[0] == key: return c[1]
         im = Image.new('RGB', (640, 1080), '#fff'); d = ImageDraw.Draw(im); T = ImageFont.truetype(SPIN, 54); y = 50
@@ -201,14 +215,6 @@ class Film:
             for j, l in enumerate(r): d.text((102, ys[n][0] + j * lh), l, font=f, fill=col)
         d.text((56, 1036), f'Mark Forster, {self.d["year"]}. Explainer added later.', font=F('Regular', 22), fill='#666'); self.cache = (key, im); return im
 
-    def audio(self, path, rate=44100):
-        """A quiet pen scratch under each stroke."""
-        o = np.zeros(int(self.d['total'] * rate) + rate, 'f4'); rng = np.random.default_rng(1)
-        for m in self.marks:
-            n = max(600, int(m['d'] * rate)); x = rng.normal(0, 1, n + 400).astype('f4'); x = np.convolve(x, np.ones(5) / 5, 'same') - np.convolve(x, np.ones(22) / 22, 'same'); x = x[200:200 + n]
-            u = np.linspace(0, 1, n); env = np.minimum(1, np.minimum(u, 1 - u) * 9) * (.65 + .35 * np.sin(u * m['d'] * 55 + rng.uniform(0, 6))); i = int(m['t'] * rate); o[i:i + n] += x * env * (.05 if m['kind'] == 'ink' else .03)
-        with wave.open(path, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate); w.writeframes((np.clip(o, -1, 1) * 32767).astype('<i2').tobytes())
-
 
 def F(n, s, c={}): return c.setdefault((n, s), ImageFont.truetype(SANS % n, s))
 def wrap(t, f, w):
@@ -220,7 +226,6 @@ def wrap(t, f, w):
     return o + [l]
 
 
-SPIN = '/tmp/spinnaker.ttf'
 if __name__ == '__main__':
     from fontTools.ttLib import TTFont
     if not os.path.exists(SPIN): f = TTFont(os.path.join(ROOT, 'assets/spinnaker.woff2')); f.flavor = None; f.save(SPIN)
@@ -230,7 +235,7 @@ if __name__ == '__main__':
         sys.exit()
     os.makedirs(out, exist_ok=True)
     for vid in ids:
-        d = data[vid]; film = Film(vid, d); wav = f'/tmp/{vid}.wav'; film.audio(wav); n = int(d['total'] * FPS)
-        ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1920x1080', '-r', str(FPS), '-i', '-', '-i', wav, '-vf', 'scale=out_color_matrix=bt709', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '64k', '-shortest', '-movflags', '+faststart', f'{out}/{vid}.mp4'], stdin=subprocess.PIPE)
+        d = data[vid]; film = Film(vid, d); wav = f'/tmp/{vid}.wav'; sound.write(wav, film.marks, d['total']); n = int(d['total'] * FPS)
+        ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1920x1080', '-r', str(FPS), '-i', '-', '-i', wav, '-vf', 'scale=out_color_matrix=bt709', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', f'{out}/{vid}.mp4'], stdin=subprocess.PIPE)
         for i in range(n): im = film.frame(i / FPS); ff.stdin.write(im.tobytes())
         ff.stdin.close(); assert ff.wait() == 0; im.save(f'{out}/{vid}.jpg', quality=84); print(vid, f'{d["total"]:.0f}s', round(os.path.getsize(f'{out}/{vid}.mp4') / 1e6, 1), 'MB')
