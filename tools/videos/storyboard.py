@@ -39,7 +39,7 @@ def problems(film, d, ev):
         if e['kind'] in draw.Film.PEN and e['t'] + e['d'] > nx - .08: say(e, f'{e["say"]} is still being drawn when the next thing starts')
         if i + 1 < len(main) and gap > 6 * BEAT + .01 and e['kind'] != 'step': say(e, f'{e["say"]} holds for {gap:.1f} seconds')
         if e['kind'] == 'step' and not any(q['kind'] == 'step' and q['n'] == e['n'] for q in main[:i]) and len(d['steps'][e['n']].split()) / (e['d'] - .5) > 3.5: say(e, f'{e["say"]} is too quick to read')
-        if e['kind'] == 'step' and i + 1 < len(main) and main[i + 1]['kind'] == 'step' and not any(s[0] == e['t'] for s in film.stops): say(e, f'{e["say"]} lights up but nothing happens before {main[i + 1]["say"]}')
+        if e['kind'] == 'step' and i + 1 < len(main) and main[i + 1]['kind'] == 'step' and not any(e['t'] < s[0] < nx for s in film.stops): say(e, f'{e["say"]} lights up but nothing happens before {main[i + 1]["say"]}')
         if e['kind'] == 'step' and (p := [q for q in main[:i] if q['kind'] == 'step']) and p[-1]['n'] == e['n']: say(e, f'{e["say"]} lights up again straight after itself')
     for (a0, xa, ya), (t0, x0, y0), (t1, x1, y1) in zip(film.stops, film.stops[1:], film.stops[2:]):
         if t1 - t0 < film.glide(xa, ya, x0, y0): o.append((t1, 'The arrow is sent away before it arrives'))
@@ -48,7 +48,9 @@ def problems(film, d, ev):
             words = len(' '.join(e['ask']).split())
             if words / (e['wait'] - .6) > 3.5: say(e, 'The question is too quick to read')
             if film.aside(film.items[e['id']])[0] + 70 + max(draw.F(500, 42).getlength(q) for q in e['ask']) + 36 + draw.F(600, 92).getlength(e['label']) > 1900: say(e, 'The question runs off the page')
-        if e.get('label') and film.two and not film.cols and film.items[e['id']]['end'] > film.xy(film.items[e['id']]['sheet'], 1)[0] + (28 if film.two else 41) - 1: say(e, 'The note touches the task')
+        elif e.get('label') and film.two and not film.items[e['id']]['col']:
+            it = film.items[e['id']]; words = e['label'].split(' ') if ' ' in e['label'] else [e['label']]; edge = 1192 if film.sheets.index(it['sheet']) == 0 else 1900
+            if film.aside(it)[0] + 70 + max(draw.F(600, 35).getlength(q) for q in words) > edge: say(e, f'{e["label"]} runs into the spiral')
     runs, last = [], 0
     for e in main:
         if e['kind'] == 'step': runs.append((e['t'] - last, last)); last = e['t']

@@ -3,12 +3,12 @@ const { Video } = require('./timeline.js');
 const S = {};
 const again = (v, it, row, where = it.sheet) => { const n = v.write(where, row, it.text); v.cross(it); return n; };
 const list = (v, sheet, names, from = 1) => names.map((n, i) => v.write(sheet, from + i, n));
-const TASKS = ['Write report', 'Tidy desk', 'Email', 'Call plumber', 'Pay bills', 'Read a chapter'];
+const TASKS = ['Write report', 'Tidy desk', 'Email', 'Pay bills', 'Read book'];
 const CROSS = 'Cross it out. If it isn’t finished, write it again at the end first.';
 
 S.fvp = () => {
   const v = new Video('fvp', ['Final Version', 'Perfected'], 2015, 'one', ['List your tasks.', 'Dot the first one.', 'Go down the list. Do I want to do this more than the last dotted task?', 'If yes, dot it.', 'At the end of the list, do the last dotted task.', 'Cross it out. If it isn’t finished, write it again at the end first.', 'Go back to the previous dot. Ask again, only below the task you just did.', 'First task done? Dot the next one left.', 'Urgent? Write it at the end.']).pages('p');
-  v.step(1); const [rep, desk, mail, bills, read] = list(v, 'p', ['Write report', 'Tidy desk', 'Email', 'Pay bills', 'Read book']);
+  v.step(1); const [rep, desk, mail, bills, read] = list(v, 'p', TASKS);
   v.step(2).dot(rep);
   v.step(3).ask(rep, [desk, mail], { yes: true }).step(4).dot(mail);
   v.step(3).ask(mail, [bills], { yes: true }).step(4).dot(bills);
@@ -23,18 +23,18 @@ S.fvp = () => {
 
 S.fv = () => {
   const word = 'Before', v = new Video('fv', ['The Final Version'], 2012, 'one', ['List your tasks.', 'Dot the first one. Don’t do it yet.', 'Go down the list. Do I want to do this before the last dotted task?', 'Yes? Dot it.', 'At the end of the list, do the dotted tasks in reverse order.', CROSS, 'All the dots done? Start again from the first task left.', 'Urgent? Write it at the end, dot it and do it next.']).pages('p');
-  v.step(1); const [rep, desk, mail, call, bills, read] = list(v, 'p', TASKS);
+  v.step(1); const [rep, desk, mail, bills, read] = list(v, 'p', TASKS);
   v.step(2).dot(rep);
   v.step(3).ask(rep, [desk, mail], { yes: true, word }).step(4).dot(mail);
-  v.step(3).ask(mail, [call, bills], { yes: true, word }).step(4).dot(bills);
+  v.step(3).ask(mail, [bills], { yes: true, word }).step(4).dot(bills);
   v.step(3).ask(bills, [read], { word });
   v.step(5).work(bills).done(bills, 6).cross(bills);
-  v.step(5).work(mail, { more: true }).done(mail, 6); const mail2 = again(v, mail, 7);
-  v.step(5).work(rep, { more: true }).done(rep, 6); const rep2 = again(v, rep, 8);
-  v.step(7).dot(desk).step(3).ask(desk, [call], { yes: true, word }).step(4).dot(call).step(3).ask(call, [read, mail2, rep2], { word });
-  v.step(8); const bank = v.write('p', 9, 'Call the bank'); v.dot(bank).work(bank).done(bank, 6).cross(bank);
-  v.step(5).work(call).done(call, 6).cross(call).step(5).work(desk).done(desk, 6).cross(desk);
-  v.step(7).dot(read);
+  v.step(5).work(mail, { more: true }).done(mail, 6); const mail2 = again(v, mail, 6);
+  v.step(5).work(rep, { more: true }).done(rep, 6); const rep2 = again(v, rep, 7);
+  v.step(7).dot(desk).step(3).ask(desk, [read], { yes: true, word }).step(4).dot(read).step(3).ask(read, [mail2, rep2], { word });
+  v.step(8); const bank = v.write('p', 8, 'Call bank'); v.dot(bank).work(bank).done(bank, 6).cross(bank);
+  v.step(5).work(read).done(read, 6).cross(read).step(5).work(desk).done(desk, 6).cross(desk);
+  v.step(7).dot(mail2);
   return v.end();
 };
 
@@ -102,13 +102,13 @@ S.superfocus = () => {
 
 S.dit = () => {
   const v = new Video('dit', ['Do It Tomorrow'], 2006, 'two', ['Keep a page for each day.', 'Start the day by drawing a line under today’s list.', 'Do some work on your Current Initiative. This is one project you start every day with.', 'Then finish everything above the line, in any order.', 'Write new work on tomorrow’s page.', 'Can’t wait until tomorrow? Write it below the line and do it today.', 'More than a few days behind? Find out why and cut your work.']).pages(['m', 't']);
-  v.step(1).head('m', 'Monday').head('t', 'Tuesday'); const [garage, mail, rep, bills] = list(v, 'm', ['Plan trip', 'Email', 'Write report', 'Pay bills']);
+  v.step(1).head('m', 'Monday').head('t', 'Tuesday'); const [garage, mail, rep, bills] = list(v, 'm', ['Plan trip', 'Email', 'Fix bike', 'Pay bills']);
   v.step(2).line('m', 4);
   v.step(3).work(garage, { more: true }).done(garage); again(v, garage, 1, 't');
   v.step(4).work(mail).done(mail).cross(mail);
   v.step(5); v.write('t', 2, 'Call plumber'); v.write('t', 3, 'Buy stamps');
   v.step(4).work(bills).done(bills).cross(bills);
-  v.step(6); const bank = v.write('m', 5, 'Call bank'); v.work(bank).done(bank).cross(bank);
+  v.step(6); const bank = v.write('m', 5, 'Call vet'); v.work(bank).done(bank).cross(bank);
   v.step(4).work(rep, ).done(rep).cross(rep);
   v.step(2).line('t', 3).step(7);
   return v.end();

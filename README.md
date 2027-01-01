@@ -29,7 +29,7 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `_data/start_here.yml`, `_data/trails.yml` | Posts and forum replies listed on Start here and Topics |
 | `_systems/` | One account per system, written from Mark's posts, comments and forum replies, with links to each source |
 | `_data/systems.yml`, `_data/system_*.yml` | Facts and card rules for each system |
-| `_data/videos.yml`, `assets/videos/` | The systems that have a video, and the videos. Off the site while they are redesigned |
+| `_data/videos.yml`, `assets/videos/` | The systems that have a video, and the videos |
 | `search.html`, `assets/search.js` | Search page |
 | `assets/search/` | Search index, generated |
 | `storage/` | Images and downloads, at their original addresses |
@@ -59,7 +59,7 @@ jekyll build && python3 tools/build_search.py   # after any change to content or
 pip install numpy scipy opencv-python-headless scikit-image pillow fonttools   # videos, also needs ffmpeg
 cd tools/videos && node check.js && node timeline.js > /tmp/timeline.json
 python3 storyboard.py /tmp/timeline.json /tmp/storyboards    # look at these before drawing
-python3 draw.py /tmp/timeline.json ../../assets/videos fvp    # 2 minutes each
+python3 draw.py /tmp/timeline.json ../../assets/videos fvp    # 3 minutes each
 ```
 
 Type in the videos: Figtree. Handwriting: Nothing You Could Do by Kimberly Geswein. Both SIL Open Font License.

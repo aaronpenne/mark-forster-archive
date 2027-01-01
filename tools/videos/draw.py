@@ -75,7 +75,7 @@ class Film:
         for i, e in enumerate(ev):                # a Yes stays up until the dot it leads to is on the page
             if e.get('ask') and e['hit']:
                 dot = next(q for q in ev[i:] if q['kind'] == 'dot' and q['id'] == e['id']); box = next(q for q in ev[i::-1] if q['kind'] == 'box'); e['d'] = dot['t'] + dot['d'] + .15 - e['t']; box['d'] = e['t'] + e['d'] - box['t']
-        for i, e in enumerate(ev): e['fade'] = e['t'] - (.5 if i and ev[i - 1]['kind'] == 'step' else 0)       # the page holds still while a step is read
+        for i, e in enumerate(ev): step = i and ev[i - 1]['kind'] == 'step'; e['lead'] = ev[i - 1]['t'] if step and ev[i - 2]['kind'] == 'step' else e['t']; e['fade'] = e['lead'] - .5 * bool(step)       # the page holds still while a step is read
         for i, e in reversed(list(enumerate(ev))):                # tasks stay faded from one look to the next, so that the page does not flicker
             n = next((q for q in ev[i + 1:] if q['kind'] != 'step'), None); own = e['t'] + e['d']
             e['until'] = own if n is None or n['kind'] not in ('box', 'look', 'work', 'dot', 'verdict') else max(n['until'], own) if e['kind'] == 'box' and n['kind'] == 'look' and n['hit'] else own if e['kind'] == 'box' else max(own, n['fade'])
@@ -83,7 +83,7 @@ class Film:
         self.marks.sort(key=lambda m: m['t']); self.ink, self.hl = np.zeros((H, W - LEFT), 'f4'), np.zeros((H, W - LEFT), 'f4'); self.panels()
 
     # ---- marks on the page, in mm from its top left corner ----
-    def xy(self, sheet, row, col=0): return (28.6 if not self.two else (-51, 19)[self.sheets.index(sheet)] + 26 * col), 13 + row * 7.1 - .5
+    def xy(self, sheet, row, col=0): return (28.6 if not self.two else (-51, 19)[self.sheets.index(sheet)] + 24 * col), 13 + row * 7.1 - .5
 
     def mark(self, t, d, mask, when, ox, oy, n, kind='ink'):
         h, w = mask.shape; u, v = self.page[0] - LEFT + ox * self.Z, self.page[1] + oy * self.Z; x0, y0 = int(u) - 1, int(v) - 1; x1, y1 = int(u + w * self.Z / K) + 3, int(v + h * self.Z / K) + 3
@@ -127,7 +127,7 @@ class Film:
         room = 20 if self.cols else 29.5 if self.two else 40
         if end - x > room: raise ValueError(f'{self.id}: {e["text"]} is {end - x:.0f} mm wide, and there is room for {room}')
     def do_head(self, e): x, b = self.xy(e['sheet'], 0); self.text(e['text'], x, b, e['t'], e['d'])
-    def do_columns(self, e): x = self.xy(e['sheet'], 1)[0] + 20.5; self.stroke([(x + .10 * math.sin(j / 8), 7 + 62 * j / 90) for j in range(91)], .31, e['t'], e['d'])
+    def do_columns(self, e): x = self.xy(e['sheet'], 1)[0] + 19; self.stroke([(x + .10 * math.sin(j / 8), 7 + 62 * j / 90) for j in range(91)], .31, e['t'], e['d'])
     def do_dismiss(self, e):
         it = self.items[e['id']]; w, h = int((it['end'] - it['x'] + 2.4) * K), int(4.8 * K); yy, xx = np.mgrid[0:h, 0:w].astype('f4'); edge = 10 * np.sin(xx / 120 + it['b']) + 5 * np.sin(xx / 34)
         m = np.clip((yy - 16 - edge) / 6, 0, 1) * np.clip((h - 16 + edge - yy) / 6, 0, 1) * np.clip((xx - 8) / 6, 0, 1) * np.clip((w - 8 - xx) / 6, 0, 1); self.mark(e['t'], e['d'], (m * (.9 + .1 * np.cos(yy / h * 6.28))).astype('f4'), xx / w, it['x'] - 1.2, it['b'] - 4.1, 40, 'dismiss')
@@ -166,62 +166,53 @@ class Film:
         up = lambda e: ease((t - e['fade']) / .28) * ease((e['until'] + .22 - t) / .22); on = [(k, self.items[e['id']]) for e in self.focus if (k := up(e)) > 0]
         if not on: return 1
         a = np.full((H, W - LEFT), 1 - .68 * min(1, 1.25 * sum(k for k, _ in on)), 'f4')
-        for k, it in on: x0, y0, y1 = int(self.page[0] - LEFT + (it['dot'][0] - (1 if it['col'] else 2)) * self.Z), int(self.page[1] + (it['b'] - 5.0) * self.Z), int(self.page[1] + (it['b'] + 2.05) * self.Z); z = a[y0:y1, x0:x0 + int((24 if self.cols else 46 if self.two else 72) * self.Z)]; z += (1 - z) * k
+        for k, it in on: x0, y0, y1 = int(self.page[0] - LEFT + (it['dot'][0] - (.5 if it['col'] else 2)) * self.Z), int(self.page[1] + (it['b'] - 5.0) * self.Z), int(self.page[1] + (it['b'] + 2.05) * self.Z); z = a[y0:y1, x0:x0 + int((22 if self.cols else 46 if self.two else 72) * self.Z)]; z += (1 - z) * k
         return a
 
-    def aside(self, it): return (self.page[0] + (it['end'] + 1.9) * self.Z + 10, self.page[1] + (it['b'] - 1.9) * self.Z)      # the tip of the arrow, when it points from the right
+    def aside(self, it): return self.page[0] + (it['end'] + (1.5 if self.two else 1.9)) * self.Z + (5 if it['col'] else 10), self.page[1] + (it['b'] - 1.9) * self.Z      # the tip of the arrow
     def note(self, t):
-        """What you are asking yourself, and the answer, set in type beside the task."""
-        now = [(e, b) for e, b in self.notes if e['t'] <= t < e['t'] + e['d'] and e.get('label')]
+        """What you are asking yourself, and the answer, set in type right behind the arrow, so that the eye stays in one place."""
+        now = [e for e, _ in self.notes if e['t'] <= t < e['t'] + e['d'] and e.get('label')]
         if not now: return None
-        S = 2; im = Image.new('L', ((W - LEFT) * S, H * S)); d = ImageDraw.Draw(im); px = lambda x, y: ((self.page[0] - LEFT + x * self.Z) * S, (self.page[1] + y * self.Z) * S)
-        for e, box in now:
-            s, it = t - e['t'], self.items[e['id']]; out = ease((e['d'] - s) / .16); tone = lambda k, q=1: int(255 * q * ease(k) * out); x, y = px(*((self.xy(it['sheet'], 0)[0], 12.5) if self.cols else (self.xy(it['sheet'], 1)[0] + (28 if self.two else 41), it['b']))); big = 28 if self.two else 42
-            said = s - e.get('wait', 0); rise = lambda k: 10 * S * (1 - ease(k))
-            if not self.two:                       # right behind the arrow, so that the eye stays in one place
-                x, y = self.aside(it); x = (x - LEFT + 70) * S; y *= S
-                if e.get('ask'):
-                    f = F(500, 42 * S); k = (s - .5) / .25; w = max(f.getlength(q) for q in e['ask'])
-                    for j, q in enumerate(e['ask']): d.text((x, y + (-9 + 47 * j) * S), q, font=f, fill=tone(k), anchor='ls')
-                    d.text((x + w + 36 * S, y + 32 * S + rise(said / .25)), e['label'], font=F(600, 92 * S), fill=tone(said / .25), anchor='ls')
-                else:
-                    f = F(600, 50 * S); k = said / .25 if e['kind'] != 'work' else s / .25; d.text((x, y + 17 * S + rise(k)), e['label'], font=f, fill=tone(k), anchor='ls')
-                    if e['kind'] == 'work' and (k := (s - .15) / (e['d'] - .45)) > 0: d.line([(x, y + 32 * S), (x + f.getlength('Working') * min(1, k), y + 32 * S)], fill=tone(1), width=5 * S)      # time passes
-                continue
+        S = 2; im = Image.new('L', ((W - LEFT) * S, H * S)); d = ImageDraw.Draw(im)
+        for e in now:
+            s, it = t - e['t'], self.items[e['id']]; out = ease((e['d'] - s) / .2); tone = lambda k, q=1: int(255 * q * ease(k) * out); said = s - e.get('wait', 0); rise = lambda k: 10 * S * (1 - ease(k))
+            x, y = self.aside(it); x = (x - LEFT + 70) * S; y *= S; k = s / .25 if e['kind'] == 'work' else said / .25
             if e.get('ask'):
-                d.text((x, y - 7.1 * self.Z * S), ' '.join(e['ask']), font=F(500, 32 * S), fill=tone(s / .25, .93), anchor='ls')
-                d.text((x, y + rise(said / .22)), e['label'], font=F(600, 74 * S), fill=tone(said / .22, 1 if e['hit'] else .93), anchor='ls')
-            elif e['kind'] == 'work':
-                k = (s - .15) / (e['d'] - .35); u = y + .5 * self.Z * S; d.text((x, y), 'Working', font=F(600, big * S), fill=tone(s / .2), anchor='ls')
-                if k > 0: d.line([(x, u), (x + (17 if self.two else 27) * self.Z * S * min(1, k), u)], fill=tone(1), width=5 * S)      # time passes along the ruled line
-            else: d.text((x, y + rise(said / .2)), e['label'], font=F(600, big * S), fill=tone(said / .2, .93 if e['label'] == 'Not finished' else 1), anchor='ls')
+                f = F(500, 42 * S); w = max(f.getlength(q) for q in e['ask'])
+                for j, q in enumerate(e['ask']): d.text((x, y + (-9 + 47 * j) * S), q, font=f, fill=tone((s - .5) / .25), anchor='ls')
+                d.text((x + w + 36 * S, y + 32 * S + rise(k)), e['label'], font=F(600, 92 * S), fill=tone(k, 1 if e['hit'] else .72), anchor='ls')      # a Yes stands out more than a No
+                continue
+            f = F(600, (35 if self.two else 50) * S); words, low = [e['label']], 12 if self.two else 17
+            if it['col']: x = (self.page[0] + it['x'] * self.Z - LEFT) * S; y += 7.1 * self.Z * S                       # no room beside column 2, so under the task
+            elif self.two and ' ' in e['label']: words, low = e['label'].split(' '), -6
+            for j, q in enumerate(words): d.text((x, y + (low + 37 * j) * S + rise(k)), q, font=f, fill=tone(k), anchor='ls')
+            if e['kind'] == 'work' and (k := (s - .15) / (e['d'] - .45)) > 0: u = y + (low + 15) * S; d.line([(x, u), (x + f.getlength('Working') * min(1, k), u)], fill=tone(1), width=5 * S)      # time passes
         return cv2.resize(np.asarray(im).astype('f4') / 255, (W - LEFT, H), interpolation=cv2.INTER_AREA)
 
     def path(self):
-        """Where the arrow goes. It sets off when a step lights up and is waiting at the task when the pen gets there."""
-        stops, ev, led = [], self.d['events'], None
-        for e in ev:
-            if e['kind'] == 'step': led = e['t'] if led is None else led; continue
-            if e['kind'] in ('join', 'columns') or (not self.two and not stops and e['kind'] == 'write'): continue       # the first list needs no pointing
-            x, y = self.items[e['id']]['dot'] if 'id' in e else (self.xy(e['sheet'], r := e.get('row', 0))[0] - self.gap, self.xy(e['sheet'], r)[1] + (1.9 if e['kind'] == 'line' else -1.9))
-            if 'id' in e and self.items[e['id']]['col']: x += 1.4                  # clear of the word in column 1
-            if not self.two: x = (self.aside(self.items[e['id']])[0] - 10 - self.page[0]) / self.Z if 'id' in e else x + 62
-            at = e['t'] - (.65 if led is not None else {'look': 0, 'dismiss': .12}.get(e['kind'], .3)); led = None      # it waits while a step is read
-            if stops and abs(stops[-1][1] - x) < 1 and abs(stops[-1][2] - y) < 1: continue
+        """Where the arrow goes. It waits while a step is read, or the first of two steps, and is at the task when the pen gets there."""
+        stops, led = [], False
+        for e in self.d['events']:
+            if e['kind'] == 'step': led = True; continue
+            last = [i for i in self.items.values() if i['sheet'] == e.get('sheet') and not i['col']] if e['kind'] == 'line' else [self.items[e['id']]] if 'id' in e else []
+            if not last or (not stops and e['kind'] in ('write', 'line')): continue       # the first list needs no pointing
+            (x, y), at = self.aside(max((i for i in last if e['kind'] != 'line' or i['b'] < self.xy(e['sheet'], e['row'])[1] + 1), key=lambda i: i['b'])), e['lead'] - (.65 if led else {'look': 0, 'dismiss': .12}.get(e['kind'], .3)); led = False
+            if stops and math.hypot(stops[-1][1] - x, stops[-1][2] - y) < 9: continue
             stops.append((at, x, y))
         return stops
-    def glide(self, x0, y0, x1, y1): return .46 + .03 * min(math.hypot(x1 - x0, y1 - y0) / 7.1, 6)
+    def glide(self, x0, y0, x1, y1): return .46 + .03 * min(math.hypot(x1 - x0, y1 - y0) / 7.1 / self.Z, 6)
     def arrow(self, im, t):
         """A pointer that floats above the page. Its shadow falls further away as it lifts off to move."""
         if not hasattr(self, 'stops'): self.stops = self.path()
         end = self.d['total'] - 2; i = max([j for j, s in enumerate(self.stops) if s[0] <= t], default=-1)
         if i < 0 or t > end + .5: return
-        (t0, x1, y1), (_, x0, y0) = self.stops[i], self.stops[max(0, i - 1)]; far = math.hypot(x1 - x0, y1 - y0) / 7.1; D = self.glide(x0, y0, x1, y1); u = min(1, (t - t0) / D);
+        (t0, x1, y1), (_, x0, y0) = self.stops[i], self.stops[max(0, i - 1)]; far = math.hypot(x1 - x0, y1 - y0) / 7.1 / self.Z; D = self.glide(x0, y0, x1, y1); u = min(1, (t - t0) / D);
         k = u * u * u * (u * (u * 6 - 15) + 10); lift = math.sin(math.pi * u) * min(1, .5 + far * .15) if u < 1 else 0; idle = math.sin(t * math.pi / 1.5)      # one slow sway every four beats
-        x, y = self.page[0] + (x0 + (x1 - x0) * k) * self.Z + (-17 - 13 * lift + 2.2 * idle if self.two else 10 + 13 * lift - 2.2 * idle), self.page[1] + (y0 + (y1 - y0) * k) * self.Z; turn = math.copysign(7 * lift, y1 - y0) if y1 != y0 else 0; size = 1 + .10 * lift; show = ease((t - self.stops[0][0]) / .3) * (1 - ease((t - end) / .4))
-        M = cv2.getRotationMatrix2D((0, 0), -turn, size / 4); M[0] *= 1 if self.two else -1; M[:, 2] += (x, y) - M[:, :2] @ (300, 210); hi = 2 + 7 * lift
+        x, y = x0 + (x1 - x0) * k + 13 * lift - 2.2 * idle, y0 + (y1 - y0) * k; turn = math.copysign(7 * lift, y1 - y0) if y1 != y0 else 0; size = 1 + .10 * lift; show = ease((t - self.stops[0][0]) / .3) * (1 - ease((t - end) / .4))
+        M = cv2.getRotationMatrix2D((0, 0), -turn, size / 4); M[0] *= -1; M[:, 2] += (x, y) - M[:, :2] @ (300, 210); hi = 2 + 7 * lift
         for shape, colour, a, dx, dy, blur in ((POINTER[0], np.float32([.015, .018, .012]), .34, 4 + hi, 7 + hi * 1.3, 3 + hi * .7), (POINTER[0], np.float32([1, 1, 1]), 1, 0, 0, 0), (POINTER[1], GREEN, 1, 0, 0, 0)):
-            N = M.copy(); N[:, 2] += (dx, dy); x0_, y0_ = int(x) - (110 if self.two else 60), int(y) - 70; N[:, 2] -= (x0_, y0_); m = cv2.warpAffine(shape, N, (170, 160), flags=cv2.INTER_LINEAR)
+            N = M.copy(); N[:, 2] += (dx, dy); x0_, y0_ = int(x) - 60, int(y) - 70; N[:, 2] -= (x0_, y0_); m = cv2.warpAffine(shape, N, (170, 160), flags=cv2.INTER_LINEAR)
             if blur: m = cv2.GaussianBlur(m, (0, 0), blur)
             u0, u1 = max(0, -y0_), min(160, H - y0_); z = im[y0_ + u0:y0_ + u1, x0_:x0_ + 170]; z += (colour - z) * (m[u0:u1] * a * show)[..., None]
 
