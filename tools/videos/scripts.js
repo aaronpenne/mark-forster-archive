@@ -7,7 +7,7 @@ const TASKS = ['Write report', 'Tidy desk', 'Email', 'Call plumber', 'Pay bills'
 const CROSS = 'Cross it out. If it isn’t finished, write it again at the end first.';
 
 S.fvp = () => {
-  const v = new Video('fvp', ['Final Version', 'Perfected'], 2015, 'one', ['List your tasks.', 'Dot the first one. Don’t do it yet.', 'Go down the list. Do I want to do this more than the last dotted task?', 'Yes? Dot it.', 'At the end of the list, do the last dotted task.', CROSS, 'Go back to the dot before it. Ask again, only below the task you just did.', 'First task done? Dot the next one left.', 'Urgent? Write it at the end.']).pages('p');
+  const v = new Video('fvp', ['Final Version', 'Perfected'], 2015, 'one', ['List your tasks.', 'Dot the first one.', 'Go down the list. Do I want to do this more than the last dotted task?', 'If yes, dot it.', 'At the end of the list, do the last dotted task.', 'Cross it out. If it isn’t finished, write it again at the end first.', 'Go back to the previous dot. Ask again, only below the task you just did.', 'First task done? Dot the next one left.', 'Urgent? Write it at the end.']).pages('p');
   v.step(1); const [rep, desk, mail, call, bills, read] = list(v, 'p', TASKS);
   v.step(2).dot(rep);
   v.step(3).ask(rep, [desk, mail], { yes: true }).step(4).dot(mail);

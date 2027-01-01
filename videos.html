@@ -6,10 +6,9 @@ permalink: /systems/videos/
 published: false # while the videos are redesigned
 ---
 <h1>Videos</h1>
-<p>Eight of Mark’s main systems, each worked on paper with example tasks. The steps are our summary. The sound is quiet piano, with no speech.</p>
+<p>Eight of Mark’s main systems, each worked on paper with example tasks. The steps are our summary. The only sound is the pen.</p>
 {%- for id in site.data.videos %}{% assign s = site.data.systems | where: "id", id | first %}
 <h2 id="{{ id }}">{{ s.name | escape }}{% if s.abbr %} ({{ s.abbr }}){% endif %}</h2>
 {% include system-video.html s=s %}
 <p><a href="{{ '/systems/' | append: id | append: '/' | relative_url }}">Full account of {{ s.name | escape }}</a></p>
 {%- endfor %}
-<p>Piano notes: Salamander Grand Piano by Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, arranged and softened for these videos.</p>

@@ -39,7 +39,7 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `tools/build_posts.py` | Rebuilds blog posts from the capture, with links and formatting |
 | `tools/build_pages.py` | Rebuilds the standalone pages and category lists |
 | `tools/build_forums.py` | Turns captured forum topics into archive pages |
-| `tools/videos/` | Makes the videos: `scripts.js` says what happens, `check.js` checks it against the rules, `draw.py` draws it, `sound.py` adds the sound |
+| `tools/videos/` | Makes the videos: `scripts.js` says what happens, `check.js` checks it against the rules, `draw.py` draws it, `sound.py` adds the sound of the pen |
 | `tools/build_search.py` | Rebuilds the search index from the built site |
 
 Other Python files in the root belong to the first crawl in 2025 and are no longer used.
@@ -61,6 +61,6 @@ cd tools/videos && node check.js && node timeline.js > /tmp/timeline.json
 python3 draw.py /tmp/timeline.json ../../assets/videos fvp    # 2 minutes each
 ```
 
-Piano notes in the videos: Salamander Grand Piano by Alexander Holm, CC BY 3.0. Handwriting: Nothing You Could Do by Kimberly Geswein, SIL Open Font License.
+Type in the videos: Figtree. Handwriting: Nothing You Could Do by Kimberly Geswein. Both SIL Open Font License.
 
 All writing belongs to Mark Forster and the people who commented. This project is not affiliated with his estate.
