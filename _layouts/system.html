@@ -8,6 +8,10 @@ layout: guide
 <p>{% if s.when %}{{ s.when }}{% else %}{{ s.date | date: "%B %Y" }}{% endif %}</p>
 {%- capture to_guide %}href="{{ '/' | relative_url }}{% endcapture %}
 <p>Written from Mark’s posts, comments and forum replies. The years in brackets link to his own words.</p>
+{%- if site.data.videos contains s.id %}
+{% include system-video.html s=s %}
+<p>The system worked on paper. Added later, like the rest of this page. <a href="{{ '/systems/videos/' | relative_url }}">All videos</a></p>
+{%- endif %}
 {{ content | replace: 'href="/', to_guide }}
 <h2>Mark’s posts</h2>
 <ul>
