@@ -65,6 +65,8 @@ input[type="checkbox"] { width: 20px; height: 20px; margin: 0; accent-color: var
 .timeline ul { margin: 0; padding: 0; list-style: none; }
 .timeline li { margin-bottom: 6px; }
 
+video { display: block; width: 100%; max-width: 860px; height: auto; margin: 20px 0; }
+
 .mark { max-width: 680px; margin: 20px 0; padding-left: 24px; }
 .mark blockquote { margin: 0; }
 .mark blockquote::before { content: "“"; }
