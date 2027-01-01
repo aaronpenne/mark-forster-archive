@@ -39,6 +39,7 @@ a:focus-visible { outline: 2px solid #c32020; outline-offset: 2px; }
 
 .page { display: grid; grid-template-columns: minmax(0, 650px) 260px; justify-content: space-between; padding-top: 51px; padding-bottom: 40px; }
 main { line-height: 2; overflow-wrap: break-word; }
+main td { overflow-wrap: anywhere; }
 main p { margin: 0 0 14px; }
 main img { max-width: 100%; height: auto; border-radius: 5px; }
 
@@ -82,5 +83,6 @@ aside p { margin: 0; }
 .topics { width: 100%; border-collapse: collapse; line-height: 1.5; }
 .topics th { text-align: left; color: #333; }
 .topics th, .topics td { padding: 8px 10px 8px 0; border-bottom: 1px dotted #cdcdcd; vertical-align: top; }
+.topics td:first-child { overflow-wrap: anywhere; }
 .topics td:last-child { white-space: nowrap; }
 .topics span { display: block; font-size: 11px; }

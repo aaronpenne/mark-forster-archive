@@ -24,11 +24,11 @@ dit:
   - "Start each day with a line under today’s list. The list is now closed."
   - "Do your Current Initiative first."
   - "Then finish everything above the line, in any order."
-  - "Anything that truly can’t wait until tomorrow goes below the line."
+  - "Anything that can’t wait until tomorrow goes below the line."
   - "If you fall more than a few days behind, cut your commitments."
 
 predict:
-  - "In the morning, write what you think you will actually do today, not what you ought to do."
+  - "In the morning, write what you think you will do today, not what you ought to do."
   - "Put the list out of sight."
   - "Work through the day without looking at it."
   - "Check it in the evening."
@@ -37,7 +37,7 @@ af1:
   - "Write everything in one list in a lined notebook. Add new tasks at the end."
   - "Read quickly through the first page without doing anything."
   - "Go through it again slowly until a task stands out. Work on it for as long as you feel like."
-  - "Cross it off. If it isn’t finished, or it recurs, write it again at the end."
+  - "Cross it out. If it isn’t finished, or it recurs, write it again at the end."
   - "Keep going round the same page until nothing stands out, then turn to the next."
   - "If nothing stands out on your first pass of a page, dismiss everything left on it with a highlighter. The last page is exempt."
   - "After the last page, go back to the first active page."
@@ -45,7 +45,7 @@ af1:
 af2:
   - "Keep one list. Add new tasks at the end."
   - "Start at the last task and work backwards until one stands out."
-  - "Do some work on it. Cross it off, and write it again at the end if needed."
+  - "Do some work on it. Cross it out, and write it again at the end if needed."
   - "Go back to the end of the list every time."
   - "Each morning, dismiss any tasks above yesterday’s line that you haven’t touched."
   - "Then draw a new line under the oldest block of tasks. They have until tomorrow."
@@ -143,7 +143,7 @@ random:
   - "Set a random number generator from 1 to the number of lines on a page."
   - "Move down that many lines. Count crossed-out lines too."
   - "If you land on a crossed-out line, slide to the next open task on the same page, going back to the top if you need to."
-  - "Do some work on it. Cross it off, and write it again at the end if needed."
+  - "Do some work on it. Cross it out, and write it again at the end if needed."
   - "If something needs doing now, do it."
 
 spinning-plates:
@@ -289,8 +289,8 @@ simple-new:
 
 random-2021:
   - "Set a random number generator from 1 to the number of tasks on your list."
-  - "Count down to that task and do some work on it. Cross it off, and write it again at the end if needed."
-  - "The gap splits the list in two. Do the same in the first part, then in the second."
+  - "Count down to that task and do some work on it. Cross it out, and write it again at the end if needed."
+  - "That task splits the list in two. Do the same in the first part, then in the second."
   - "Keep dividing the list this way."
 
 resistance-zero:
@@ -302,7 +302,7 @@ resistance-zero:
 af4r:
   - "Head three pages New, Recurring and Unfinished. On New, write 10 to 20 tasks and draw a line under them. Those are your Old tasks. Add new ones below the line."
   - "Go round the Old tasks, working on any that feel ready, until no more do."
-  - "Cross off each task you work on. If it comes round again, write it under Recurring. If it isn’t finished, write it under Unfinished."
+  - "Cross out each task you work on. If it comes round again, write it under Recurring. If it isn’t finished, write it under Unfinished."
   - "Do the same with the New tasks, then the Recurring page, then the Unfinished page."
   - "Go back to the Old tasks and do at least one. If you can’t, dismiss all that are left. Only Old tasks are ever dismissed."
   - "When no Old tasks are left, draw a new line. The New tasks become the Old ones."

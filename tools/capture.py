@@ -18,7 +18,7 @@ import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import unquote, urljoin, urlparse
+from urllib.parse import quote, unquote, urljoin, urlparse
 
 from bs4 import BeautifulSoup
 
@@ -42,7 +42,7 @@ SEEDS = [
 ]
 # Forum topics started after this date are almost all spam. Their list rows are
 # still saved, and any that drew a reply are captured for later review.
-SPAM_ERA = datetime(2025, 6, 1)
+SPAM_ERA = datetime(2026, 3, 20)
 
 
 class Throttled(Exception):
@@ -54,8 +54,7 @@ class Capture:
         self.out = Path(out)
         (self.out / "raw").mkdir(parents=True, exist_ok=True)
         self.manifest = self.out / "manifest.jsonl"
-        self.delay = self.fastest = delay
-        self.calm = 0
+        self.delay = delay
         self.done = {}
         if self.manifest.exists():
             for line in self.manifest.read_text(encoding="utf-8").splitlines():
@@ -70,14 +69,12 @@ class Capture:
         if url in self.done:
             row = self.done[url]
             return gzip.decompress(self.path(url).read_bytes()) if row["status"] == 200 else b""
-        for attempt in range(5):
+        for attempt in range(8):
             time.sleep(self.delay)
-            status, ctype, final, body = self.request(ROOT + url)
+            status, ctype, final, wait, body = self.request(ROOT + url)
             if status == 429 or b"429 Too Many Requests" in body[:1500]:
-                pause = 60 * 2 ** min(attempt, 2)
-                self.delay = min(self.delay + 1, 12)
-                self.calm = 0
-                print(f"throttled, waiting {pause}s, then {self.delay:.1f}s apart", flush=True)
+                pause = (int(wait) if wait.isdigit() else 30) * 2 ** attempt + 5
+                print(f"throttled, resting {pause}s", flush=True)
                 time.sleep(pause)
                 continue
             if status == 0 or status >= 500:
@@ -98,22 +95,19 @@ class Capture:
         with self.manifest.open("a", encoding="utf-8") as f:
             f.write(json.dumps(row) + "\n")
         self.done[url] = row
-        self.calm += 1
-        if self.calm % 40 == 0:
-            self.delay = max(self.delay - 0.5, self.fastest)
         return body if status == 200 else b""
 
     @staticmethod
     def request(url):
         cmd = ["curl", "-sSL", "--compressed", "-m", "60", "-A", "archive-capture/1.0",
-               "-w", "\n%{http_code}\t%{content_type}\t%{url_effective}"]
+               "-w", "\n%{http_code}\t%{content_type}\t%{url_effective}\t%header{retry-after}"]
         proxy = os.environ.get("HTTPS_PROXY")
         if proxy:
             cmd += ["--proxytunnel", "-x", proxy]
-        out = subprocess.run(cmd + [url], capture_output=True).stdout
+        out = subprocess.run(cmd + [quote(url, safe="%/:?&=#+,;@!$'()*~")], capture_output=True).stdout
         body, _, tail = out.rpartition(b"\n")
-        status, ctype, final = (tail.decode(errors="replace").split("\t") + ["", "", ""])[:3]
-        return int(status or 0), ctype, final, body
+        status, ctype, final, wait = (tail.decode(errors="replace").split("\t") + [""] * 4)[:4]
+        return int(status or 0), ctype, final, wait, body
 
 
 def normalise(href, base):

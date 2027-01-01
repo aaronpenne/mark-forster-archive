@@ -6,17 +6,13 @@ An unofficial archive of [markforster.squarespace.com](http://markforster.square
 
 ## What is here
 
-- **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,031 posts we know of, with reader comments, in the look of the original site. Includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
+- **[Original blog](https://aaronpenne.github.io/mark-forster-archive/blog/)**: all 1,033 posts and 10,689 comments, with images and downloads, in the look of the original site. It includes TM Systems, the Final Version FAQs, the Autofocus instructions and their translations.
+- **[General Forum](https://aaronpenne.github.io/mark-forster-archive/forum/)** and **[FV and FVP Forum](https://aaronpenne.github.io/mark-forster-archive/fv-forum/)**: 3,988 topics and 46,330 replies. Recent spam is left out and listed in `tools/removed-spam*.tsv`.
 - **[Systems](https://aaronpenne.github.io/mark-forster-archive/systems/)**: a guide to 43 of Mark's systems, with a page and a [rule card](https://aaronpenne.github.io/mark-forster-archive/systems/cards/) for each. Added later, and labelled so.
 - **[Start here](https://aaronpenne.github.io/mark-forster-archive/start-here/)** and **[Topics](https://aaronpenne.github.io/mark-forster-archive/topics/)**: an introduction, and posts by subject. Added later, and labelled so.
-- **[Search](https://aaronpenne.github.io/mark-forster-archive/search/)**: every post, comment and page. Allows for misspellings. Also added later.
+- **[Search](https://aaronpenne.github.io/mark-forster-archive/search/)**: every post, comment, page and forum topic. It allows for misspellings. Added later, and labelled so.
 
-Still being restored from a fresh capture of the original:
-
-- Comments beyond the first 50 on 29 posts
-- Links, bold text and images inside many posts
-- Both forums
-- Downloads such as PDFs
+The copy was checked against the original on 31 December 2026. Left out: spam, member profiles, feeds and the original's contact and sign-up forms.
 
 ## How it works
 
@@ -27,13 +23,16 @@ GitHub Pages builds the site with Jekyll from the `main` branch.
 | `_posts/` | Blog posts and comments |
 | `blog/`, `archive.html` | The blog's front page and the full list by year |
 | `_layouts/default.html`, `assets/style.css` | Look of the blog, as on the original site |
-| `_layouts/guide.html`, `assets/guide.css` | Look of the guide, based on Apple's Human Interface Guidelines |
-| `index.html`, `start-here.html`, `topics.html`, `systems.html`, `cards.html`, `_systems/` | Guide pages |
+| `_layouts/guide.html`, `assets/guide.css` | Look of the guide: plain, light, in the typefaces of the original site |
+| `index.html`, `start-here.html`, `topics.html`, `systems.html`, `cards.html` | Guide pages |
 | `_data/guide_nav.yml` | Guide menu and home page |
-| `_data/start_here.yml`, `_data/trails.yml` | Posts listed on Start here and Topics |
-| `_data/systems.yml`, `_data/system_*.yml` | Facts, rules and Mark's quotes for each system |
+| `_data/start_here.yml`, `_data/trails.yml` | Posts and forum replies listed on Start here and Topics |
+| `_systems/` | One account per system, written from Mark's posts, comments and forum replies, with links to each source |
+| `_data/systems.yml`, `_data/system_*.yml` | Facts and card rules for each system |
 | `search.html`, `assets/search.js` | Search page |
 | `assets/search/` | Search index, generated |
+| `storage/` | Images and downloads, at their original addresses |
+| `_topics/`, `forum/`, `fv-forum/` | Forum topics and their lists, generated |
 | `pages/` | Standalone pages and category lists, generated |
 | `tools/capture.py` | Saves untouched copies of the original pages |
 | `tools/build_posts.py` | Rebuilds blog posts from the capture, with links and formatting |

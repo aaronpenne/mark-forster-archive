@@ -6,7 +6,7 @@ permalink: /systems/cards/
 ---
 {%- assign all = site.data.systems | sort: "date" -%}
 <h1>Rule cards</h1>
-<p class="lead">Select cards to print, or print them all.</p>
+<p>Select cards to print, or print them all.</p>
 <p><button type="button" onclick="window.print()">Print cards</button></p>
 <div class="rule-cards">
 {%- for s in all %}{% if site.data.system_rules[s.id] %}

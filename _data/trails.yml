@@ -1,10 +1,11 @@
 # Reading lists for the Topics page. `post` is the file name in _posts/ without its extension.
+# `replies` are Mark's forum replies: `topic` is the thread's address and `reply` is the number in #postNNN.
 # `intro` and `systems` (ids from systems.yml) are optional.
 - id: procrastination
   title: Procrastination
   systems: [first-and-last, random]
   posts:
-    - post: 2008-07-30-ill-just-get-the-file-out-conquer-procrastination-for-ever
+    - post: 2008-07-31-ill-just-get-the-file-out-conquer-procrastination-for-ever
       note: "Commit only to the first tiny step."
     - post: 2007-04-20-overcome-procrastination-with-checklists
       note: "Break the job into small steps."
@@ -16,9 +17,14 @@
       note: "Write down one task, do it, repeat."
     - post: 2007-10-23-procrastination-the-holistic-approach
       note: "Fix the causes: wrong work and backlogs."
+  replies:
+    - topic: /forum/post/782750/
+      reply: 782805
+      date: 2009-05-27
+      note: "How four of Mark’s systems deal with it."
 - id: resistance
   title: Resistance
-  intro: In date order. He changed his mind.
+  intro: These are in date order, because Mark changed his mind over the years.
   systems: [resistance-principle, random, resistance-zero]
   posts:
     - post: 2007-01-13-the-resistance-principle
@@ -26,15 +32,24 @@
     - post: 2009-01-13-reducing-resistance
       note: "Rereading a list lowers resistance."
     - post: 2010-09-30-using-resistance-as-a-guide
-      note: "Resistance points to what matters."
+      note: "Do the task you resist most first."
     - post: 2014-01-19-a-new-concept-reducing-resistance-by-randomness
       note: "Let a random number choose the task."
     - post: 2016-07-10-a-thought-about-procrastination
       note: "Passing over a task raises resistance."
     - post: 2018-10-13-problem-3-resistance
-      note: "Resistance is intuition saying “not yet”."
+      note: "Resisting a task means it does not suit this moment."
     - post: 2022-06-13-resistance-the-key-time-management-concept
-      note: "Rereading a list lowers resistance, again."
+      note: "Each scan of a list lowers resistance."
+  replies:
+    - topic: /forum/post/2693646/
+      reply: 2694035
+      date: 2017-11-11
+      note: "You are not resisting the task. The time isn’t right."
+    - topic: /forum/post/2790061/
+      reply: 2790438
+      date: 2022-07-11
+      note: "If it needs doing now, do it. You don’t need a system."
 - id: projects
   title: Projects
   systems: [spinning-plates]
@@ -51,6 +66,15 @@
       note: "Keep a list of approved projects."
     - post: 2020-09-24-the-somedaymaybe-list
       note: "Start one project today. Tear up the list."
+  replies:
+    - topic: /forum/post/193890/
+      reply: 200195
+      date: 2007-03-06
+      note: "Three kinds of project and how to handle each."
+    - topic: /forum/post/2786173/
+      reply: 2786331
+      date: 2021-10-15
+      note: "Doing some work moves a project more than planning it."
 - id: backlogs
   title: Email and backlogs
   posts:
@@ -60,6 +84,15 @@
       note: "The same method, step by step."
     - post: 2013-09-18-how-to-clear-an-email-backlog
       note: "Sort by sender, subject, then date."
+  replies:
+    - topic: /forum/post/2142699/
+      reply: 2148697
+      date: 2013-06-25
+      note: "Five steps for email, and how to get less of it."
+    - topic: /forum/post/2785911/
+      reply: 2785917
+      date: 2021-09-21
+      note: "When to list “Email”, and when to list one message."
 - id: too-much-work
   title: Too much work
   posts:
@@ -73,6 +106,15 @@
       note: "Use a short list to limit work."
     - post: 2008-02-28-friction
       note: "Allow time for interruptions."
+  replies:
+    - topic: /forum/post/2089604/
+      reply: 2091743
+      date: 2013-03-20
+      note: "Moving work to a later day can hide the overload."
+    - topic: /forum/post/2489416/
+      reply: 2489454
+      date: 2015-04-08
+      note: "What to do when you fall behind."
 - id: priorities
   title: Priorities
   posts:
@@ -83,26 +125,44 @@
     - post: 2012-01-30-how-do-we-tell-how-important-a-task-is
       note: "Ask how long you can put up with waiting."
     - post: 2017-07-25-standing-out
-      note: "Let intuition pick the task."
+      note: "Scan the list. Do the task that stands out."
     - post: 2022-02-18-pressing-the-button
       note: "An exercise in choosing fast."
     - post: 2008-06-19-overcoming-procrastination-over-decisions
       note: "Practise on small decisions."
+  replies:
+    - topic: /forum/post/2640420/
+      reply: 2640454
+      date: 2016-11-02
+      note: "Why to start a project before it is urgent."
+    - topic: /forum/post/2715250/
+      reply: 2715327
+      date: 2018-06-29
+      note: "Seven points. First ask if you should do it at all."
 - id: lists
   title: Long or short lists
-  intro: In date order. He changed his mind.
+  intro: These are in date order, because Mark changed his mind over the years.
   systems: [five-two, simple-scanning, fvp]
   posts:
     - post: 2016-01-30-types-of-list-vi-so-which-is-best
-      note: "Five kinds compared. He picks “no list”."
+      note: "Five kinds compared. Mark picks “no list”."
     - post: 2016-02-12-what-is-a-no-list-system
       note: "“No list” means five tasks or fewer."
     - post: 2017-10-06-thoughts-on-the-long-list-accepting-that-it-wont-all-get-don
-      note: "A long list filters tasks. You need not finish it."
+      note: "List all you might do. You need not finish it."
     - post: 2018-09-08-top-10-things-to-remember-when-using-the-long-list
       note: "Ten rules for a long list."
     - post: 2020-08-02-which-is-the-best-system
-      note: "He picks the long list, run with FVP."
+      note: "Mark picks the long list, run with FVP."
+  replies:
+    - topic: /forum/post/2609966/
+      reply: 2610902
+      date: 2016-06-13
+      note: "Working with no list is like playing jazz."
+    - topic: /forum/post/2785911/
+      reply: 2785918
+      date: 2021-09-21
+      note: "What belongs on a long list, with examples."
 - id: goals
   title: Goals
   posts:
@@ -113,11 +173,24 @@
     - post: 2007-05-07-how-to-get-where-you-want-to-be
       note: "Describe your life in three to five years."
     - post: 2007-10-18-is-this-the-way-i-want-it
-      note: "Find what isn't how you want it. Fix one thing."
+      note: "List what you want to change. Fix one thing."
     - post: 2007-04-25-the-whats-better-list
       note: "List what got better each day."
     - post: 2016-06-06-ridiculous-goals
       note: "Set a goal far beyond your ability."
+  replies:
+    - topic: /forum/post/789178/
+      reply: 789296
+      date: 2009-06-01
+      note: "Three modes of living: push, drift and pull."
+    - topic: /forum/post/2707251/
+      reply: 2707353
+      date: 2018-03-24
+      note: "Look back at what you did to find your real goal."
+    - topic: /forum/post/2720475/
+      reply: 2720528
+      date: 2018-09-07
+      note: "Break a ridiculous goal into steps you can reach."
 - id: routines
   title: Routines
   posts:
@@ -133,6 +206,15 @@
       note: "Take breaks mid-task."
     - post: 2021-04-03-an-exercise-for-building-willpower
       note: "Do one task, then two, then three."
+  replies:
+    - topic: /forum/post/2425903/
+      reply: 2426217
+      date: 2014-10-27
+      note: "Routines free your mind for harder work."
+    - topic: /forum/post/2750832/
+      reply: 2750972
+      date: 2019-10-15
+      note: "Everyday examples, from car keys to pilots."
 - id: learning
   title: Ideas and learning
   posts:
@@ -144,7 +226,12 @@
       note: "Keep the current book on top of the pile."
     - post: 2016-04-02-how-to-read-a-book-once-twice
       note: "Read everything twice with two bookmarks."
-    - post: 2007-04-20-maximise-your-learning-power
+    - post: 2007-04-22-maximise-your-learning-power
       note: "Write what you know before you read."
     - post: 2018-07-03-a-simple-vocabulary-memorization-method
       note: "Review vocabulary at growing intervals."
+  replies:
+    - topic: /forum/post/2785443/
+      reply: 2785474
+      date: 2021-09-01
+      note: "List your points and come back to them daily."
