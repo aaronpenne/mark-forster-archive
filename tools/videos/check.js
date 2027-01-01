@@ -94,7 +94,7 @@ out.push(replay('simple-scanning', rounds(() => () => true, { write: atEnd })));
   out.push(replay('dit', {
     line(it, x, st) { if (line) st.ok(!st.open(i => i.sheet === line.sheet).length, 'the next day started with tasks left'); line = line || it; },
     write(it, x, st) { if (line && it.sheet === line.sheet) st.ok(it.row > line.row, 'added to a closed list'); },
-    work(it, x, st) { if (first) { st.ok(line && it.text === 'Clear garage', 'the Current Initiative was not first'); first = false; } },
+    work(it, x, st) { if (first) { st.ok(line && it.text === 'Plan trip', 'the Current Initiative was not first'); first = false; } },
   }));
 }
 {

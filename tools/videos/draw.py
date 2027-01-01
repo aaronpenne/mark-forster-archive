@@ -1,9 +1,14 @@
-"""Draws the videos: pen on a spiral notebook, with the steps down the left.
+"""Draws the videos: a pen writing in a spiral notebook, on a desk that carries the steps.
 
 python3 draw.py TIMELINE.json OUT_DIR ID...            makes ID.mp4 and ID.jpg
 python3 draw.py TIMELINE.json OUT_DIR ID --still 12.5  saves one frame
+
+Three rules keep the picture calm. Handwriting is what you would put on paper. Type is the explanation, in the green of
+the desk. To point at a task, an arrow floats over to it and the rest of the page fades; nothing is boxed.
 """
 import json, math, os, subprocess, sys
+from concurrent.futures import ProcessPoolExecutor
+from multiprocessing import get_context
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from skimage.morphology import skeletonize
@@ -11,13 +16,14 @@ import sound
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '../..')
-FPS, K, PW, PH = 30, 24, 1280, 1080          # K: drawing pixels per mm of paper
-INK, TINT = np.float32([.0105, .009, .009]), {'now': (.33, .83, 1.), 'dismiss': (.72, .52, 1.)}   # BGR, linear
-GREEN, GREY, BLUE, SPIN = '#1a7f37', '#444', '#0b4a99', '/tmp/spinnaker.ttf'
-HAND = os.path.join(HERE, 'nothing-you-could-do.ttf')
-SANS = '/usr/share/fonts/truetype/liberation/LiberationSans-%s.ttf'
+FPS, K, W, H, LEFT = 30, 48, 1920, 1080, 640       # K: drawing pixels per mm of paper, LEFT: where the notebook starts
+LAYOUT = {'one': (12, (700, 44)), 'long': (12, (700, -150)), 'two': (9.6, (1244, 44))}   # video pixels per mm, and the top of the spiral
+INK, GREEN, PINK = np.float32([.008, .006, .006]), np.float32([.070, .082, .016]), np.float32([.72, .52, 1.])   # BGR, linear
+HAND, SPIN = os.path.join(HERE, 'type/handwriting.ttf'), '/tmp/spinnaker.ttf'
 ease = lambda k: (lambda k: k * k * (3 - 2 * k))(min(1, max(0, k)))
 lin = lambda a: np.where(a <= .04045, a / 12.92, ((np.maximum(a, 0) + .055) / 1.055) ** 2.4).astype('f4')
+CURVE = (np.where((v := np.linspace(0, 1, 4097)) <= .0031308, v * 12.92, 1.055 * v ** (1 / 2.4) - .055) * 255 + .5).astype('u1')
+F = lambda w, s, c={}: c.setdefault((w, s), ImageFont.truetype(os.path.join(HERE, f'type/fig{w}.ttf'), s))
 
 
 def trace(mask):
@@ -46,44 +52,45 @@ def trace(mask):
     return look[lb], len(path)
 
 
+def pointer():
+    """The arrow, tip at the corner of the array, four times its size: first with its white edge, then without."""
+    P = np.float32([[0, 0], [-46, -22], [-36, 0], [-46, 22]]); out = []
+    for edge in (9, 0):
+        im = np.zeros((420, 420), 'u1'); q = np.round((P * 4 + (300, 210)) * 16).astype(int); cv2.fillPoly(im, [q], 255, cv2.LINE_AA, 4); cv2.polylines(im, [q], True, 255, 14 + edge * 3, cv2.LINE_AA, 4); out.append(cv2.GaussianBlur(im, (0, 0), 1.6).astype('f4') / 255)
+    return out
+POINTER = pointer()
+
+
 class Film:
+    PEN = ('write', 'head', 'dot', 'cross', 'join', 'line', 'columns', 'dismiss')
     def __init__(self, vid, d):
-        self.id, self.d, self.rng = vid, d, np.random.default_rng(11)
-        self.two = d['layout'] == 'two'; a = os.path.join(HERE, 'paper', d['layout'])
-        im = cv2.imread(a + '.png', cv2.IMREAD_UNCHANGED); self.paper = lin(im[..., :3].astype('f4') / np.iinfo(im.dtype).max)
-        m = json.load(open(a + '.json')); k = list(m)
-        self.H = cv2.getPerspectiveTransform(np.float32([[float(v) * 10 for v in q.split(',')] for q in k]), np.float32([[m[q][0] * PW, m[q][1] * PH] for q in k]))
-        self.size = 98 if not self.two else 96; self.font = ImageFont.truetype(HAND, self.size)
-        g = self.rng.normal(0, 1, (PH, PW)).astype('f4'); tooth = cv2.GaussianBlur(g, (0, 0), .9); tooth /= tooth.std()
-        slow = cv2.resize(self.rng.normal(0, 1, (20, 24)).astype('f4'), (PW, PH), interpolation=cv2.INTER_CUBIC)
-        self.dens = np.clip(.95 + .04 * tooth + .03 * slow, .7, 1)[..., None]
-        self.paper *= (1 + .012 * g)[..., None]
-        self.items, self.marks, self.bands, self.boxes, self.steps = {}, [], [], [], []
-        for e in d['events']: getattr(self, 'do_' + e['kind'])(e)
-        self.marks.sort(key=lambda m: m['t'])
+        self.id, self.d, self.rng = vid, d, np.random.default_rng(11); self.Z, self.page = LAYOUT[d['layout']]; self.two = d['layout'] == 'two'
+        self.cols, self.sheets, self.gap = any(e['kind'] == 'columns' for e in d['events']), list(dict.fromkeys(e['sheet'] for e in d['events'] if 'sheet' in e)), 4 if self.two else 7.2
+        im = cv2.imread(os.path.join(HERE, 'paper', d['layout'] + '.png'), cv2.IMREAD_UNCHANGED); self.scene = lin(im[..., :3].astype('f4') / np.iinfo(im.dtype).max)
+        self.size = 208; self.font = ImageFont.truetype(HAND, self.size)
+        g = self.rng.normal(0, 1, (H, W)).astype('f4'); self.scene *= (1 + .010 * g)[..., None]; self.paper = self.scene[:, LEFT:]
+        tooth = cv2.GaussianBlur(g, (0, 0), .8); self.dens = np.clip(.975 + .02 * tooth / tooth.std(), .85, 1)[:, LEFT:, None]
+        self.items, self.marks, self.focus, self.notes, self.steps = {}, [], [], [], []
+        ev = d['events']
+        for i, e in enumerate(ev):                # a Yes stays up until the dot it leads to is on the page
+            if e.get('ask') and e['hit']:
+                dot = next(q for q in ev[i:] if q['kind'] == 'dot' and q['id'] == e['id']); box = next(q for q in ev[i::-1] if q['kind'] == 'box'); e['d'] = dot['t'] + dot['d'] + .15 - e['t']; box['d'] = e['t'] + e['d'] - box['t']
+        for i, e in enumerate(ev): step = i and ev[i - 1]['kind'] == 'step'; e['lead'] = ev[i - 1]['t'] if step and ev[i - 2]['kind'] == 'step' else e['t']; e['fade'] = e['lead'] - .5 * bool(step)       # the page holds still while a step is read
+        for i, e in reversed(list(enumerate(ev))):                # tasks stay faded from one look to the next, so that the page does not flicker
+            n = next((q for q in ev[i + 1:] if q['kind'] != 'step'), None); own = e['t'] + e['d']
+            e['until'] = own if n is None or n['kind'] not in ('box', 'look', 'work', 'dot', 'verdict') else max(n['until'], own) if e['kind'] == 'box' and n['kind'] == 'look' and n['hit'] else own if e['kind'] == 'box' else max(own, n['fade'])
+        for e in ev: getattr(self, 'do_' + e['kind'])(e)
+        self.marks.sort(key=lambda m: m['t']); self.ink, self.hl = np.zeros((H, W - LEFT), 'f4'), np.zeros((H, W - LEFT), 'f4'); self.panels()
 
-    # ---- where things go, in mm from the top of the spiral ----
-    def xy(self, sheet, row, col=0):
-        b = 6 + row * 7.1 - .45
-        if not self.two: return 35, b
-        n = list(dict.fromkeys(e['sheet'] for e in self.d['events'] if 'sheet' in e)).index(sheet) if not hasattr(self, 'order') else self.order.index(sheet)
-        split = any(e['kind'] == 'columns' for e in self.d['events'])
-        return ((16 if split else 19) + 21.3 * col if n else (-51.5 if split else -48.5) + 21.3 * col), b + 7.1 * (any(e['kind'] in ('head', 'columns') for e in self.d['events']))
+    # ---- marks on the page, in mm from its top left corner ----
+    def xy(self, sheet, row, col=0): return (28.6 if not self.two else (-51, 19)[self.sheets.index(sheet)] + 24 * col), 13 + row * 7.1 - .5
 
-    def px(self, pts): return cv2.perspectiveTransform(np.float32(pts).reshape(-1, 1, 2), self.H).reshape(-1, 2)
+    def mark(self, t, d, mask, when, ox, oy, n, kind='ink'):
+        h, w = mask.shape; u, v = self.page[0] - LEFT + ox * self.Z, self.page[1] + oy * self.Z; x0, y0 = int(u) - 1, int(v) - 1; x1, y1 = int(u + w * self.Z / K) + 3, int(v + h * self.Z / K) + 3
+        if x0 < 0 or y0 < 0 or x1 > W - LEFT or y1 > H: raise ValueError('off the page: ' + self.id)
+        q = 4; M = np.float32([[q * self.Z / K, 0, (u - x0) * q], [0, q * self.Z / K, (v - y0) * q]]); sz = ((x1 - x0) * q, (y1 - y0) * q); small = lambda a, b: cv2.resize(cv2.warpAffine(a, M, sz, borderMode=b), (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA)
+        self.marks.append(dict(t=t, d=d, a=small(mask, cv2.BORDER_CONSTANT), tm=small(when, cv2.BORDER_REPLICATE), at=np.s_[y0:y1, x0:x1], kind=kind, n=n, done=False))
 
-    def mark(self, t, d, mask, when, ox, oy, n, kind='ink', order=0):
-        """Warps a patch drawn at K px per mm, with its top left at (ox, oy) mm, on to the photographed page."""
-        h, w = mask.shape; c = self.px([[ox, oy], [ox + w / K, oy], [ox + w / K, oy + h / K], [ox, oy + h / K]])
-        x0, y0 = np.floor(c.min(0)).astype(int) - 2; x1, y1 = np.ceil(c.max(0)).astype(int) + 2
-        x0, y0, x1, y1 = max(0, x0), max(0, y0), min(PW, x1), min(PH, y1)
-        if x1 <= x0 or y1 <= y0: raise ValueError('off the page: ' + self.id)
-        M = np.float64([[3, 0, -3 * x0], [0, 3, -3 * y0], [0, 0, 1]]) @ self.H @ np.float64([[1 / K, 0, ox], [0, 1 / K, oy], [0, 0, 1]])
-        sz = ((x1 - x0) * 3, (y1 - y0) * 3); small = lambda a: cv2.resize(a, (x1 - x0, y1 - y0), interpolation=cv2.INTER_AREA)
-        a = cv2.GaussianBlur(small(cv2.warpPerspective(mask, M, sz)), (0, 0), .42) ** .85; tm = small(cv2.warpPerspective(when, M, sz, borderMode=cv2.BORDER_REPLICATE))
-        self.marks.append(dict(t=t, d=d, a=a, tm=tm, box=(x0, y0, x1, y1), kind=kind, n=n, done=False))
-
-    # ---- marks on the page ----
     def text(self, t, x, b, t0, dur):
         rng, S, f = self.rng, self.size, self.font; x = x * K + rng.normal(0, 7); y = b * K; x0 = x; drift = rng.normal(-.006, .008); got = []
         for ch in t:
@@ -93,7 +100,7 @@ class Film:
                 A = cv2.getRotationMatrix2D((S * 1.3, S * 2), rng.normal(0, 1.5), 1 + rng.normal(0, .035)); A[0, 1] += rng.normal(0, .03); g = cv2.warpAffine(g, A, (n, n), flags=cv2.INTER_CUBIC)
                 yy, xx = np.mgrid[0:n, 0:n].astype('f4'); wob = lambda: cv2.resize(rng.normal(0, 1, (11, 11)).astype('f4'), (n, n), interpolation=cv2.INTER_CUBIC) * S * .016
                 g = np.clip(cv2.remap(g, xx + wob(), yy + wob(), cv2.INTER_LINEAR), 0, 1); when, ln = trace(g)
-                g = cv2.GaussianBlur(cv2.dilate(g, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (6, 6))), (0, 0), 1.4) ** .6 * np.clip(rng.normal(.96, .03), .88, 1)
+                g = cv2.GaussianBlur(cv2.dilate(g, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13, 13))), (0, 0), 1.6) ** .6 * np.clip(rng.normal(.96, .03), .88, 1)
                 ys, xs = np.where(g > .02); q = np.s_[max(0, ys.min() - 4):ys.max() + 5, max(0, xs.min() - 4):xs.max() + 5]
                 got.append((g[q], when[q], (x - S + q[1].start) / K, (y - S * 2 + rng.normal(0, S * .018) + drift * (x - x0) + q[0].start) / K, ln))
             else: got.append(None)
@@ -116,107 +123,125 @@ class Film:
 
     def do_write(self, e):
         x, b = self.xy(e['sheet'], e['row'], e.get('col', 0)); end = self.text(e['text'], x, b, e['t'], e['d'])
-        gap = 7.3 if not self.two else 3.4
-        self.items[e['id']] = dict(x=x, b=b, end=end, dot=(x - gap + self.rng.normal(0, .25), b - 1.75 + self.rng.normal(0, .2)), sheet=e['sheet'], col=e.get('col', 0))
-        limit = (21 if any(q['kind'] == 'columns' for q in self.d['events']) else 38) if self.two else 62
-        if end - x > limit: raise ValueError(f'{self.id}: {e["text"]} is too wide')
-    def do_head(self, e): x, b = self.xy(e['sheet'], 0); self.text(e['text'], x + 7, b, e['t'], e['d'])
-    def do_dot(self, e): cx, cy = self.items[e['id']]['dot']; self.stroke([(cx + .36 * (1 - j / 40) * math.cos(j * .7), cy + .32 * (1 - j / 40) * math.sin(j * .7)) for j in range(41)], .5, e['t'], e['d'])
+        self.items[e['id']] = dict(x=x, b=b, end=end, sheet=e['sheet'], col=e.get('col', 0), dot=(x - self.gap + self.rng.normal(0, .2), b - 1.85 + self.rng.normal(0, .15)))
+        room = 20 if self.cols else 29.5 if self.two else 40
+        if end - x > room: raise ValueError(f'{self.id}: {e["text"]} is {end - x:.0f} mm wide, and there is room for {room}')
+    def do_head(self, e): x, b = self.xy(e['sheet'], 0); self.text(e['text'], x, b, e['t'], e['d'])
+    def do_columns(self, e): x = self.xy(e['sheet'], 1)[0] + 19; self.stroke([(x + .10 * math.sin(j / 8), 7 + 62 * j / 90) for j in range(91)], .31, e['t'], e['d'])
+    def do_dismiss(self, e):
+        it = self.items[e['id']]; w, h = int((it['end'] - it['x'] + 2.4) * K), int(4.8 * K); yy, xx = np.mgrid[0:h, 0:w].astype('f4'); edge = 10 * np.sin(xx / 120 + it['b']) + 5 * np.sin(xx / 34)
+        m = np.clip((yy - 16 - edge) / 6, 0, 1) * np.clip((h - 16 + edge - yy) / 6, 0, 1) * np.clip((xx - 8) / 6, 0, 1) * np.clip((w - 8 - xx) / 6, 0, 1); self.mark(e['t'], e['d'], (m * (.9 + .1 * np.cos(yy / h * 6.28))).astype('f4'), xx / w, it['x'] - 1.2, it['b'] - 4.1, 40, 'dismiss')
+    # A dot grows from its middle, so that it never looks like a ring. The other tasks stay back while it is made.
+    def do_dot(self, e):
+        if e is not [q for q in self.d['events'] if q['kind'] != 'step'][-1]: self.focus.append(e)
+        cx, cy = self.items[e['id']]['dot']; self.stroke([(cx + .40 * j / 40 * math.cos(j * .7), cy + .37 * j / 40 * math.sin(j * .7)) for j in range(41)], .5, e['t'], e['d'])
     # The line runs from the dot, or from where a dot would be, right across the task.
     def do_cross(self, e):
         it = self.items[e['id']]; (x, y), end, n, r = it['dot'], it['end'] + 1.2, 70, self.rng.uniform(0, 6)
-        self.stroke([(x + (end - x) * j / n, y - .35 * j / n + .10 * math.sin(j / n * 6 + r) * min(1, j / 9) + .025 * math.sin(j * .9)) for j in range(n + 1)], .29, e['t'], e['d'])
-    def do_join(self, e): (xa, ya), (xb, yb) = sorted((self.items[i]['dot'] for i in e['ids']), key=lambda q: q[1]); self.stroke([(xa + (xb - xa) * j / 24 + .09 * math.sin(j / 24 * 3.1), ya + (yb - ya) * j / 24) for j in range(25)], .29, e['t'], e['d'])
-    def do_line(self, e):
-        x, b = self.xy(e['sheet'], e['row']); w = 52 if not self.two else 42; x -= 7.5 if not self.two else 5
-        self.stroke([(x + w * j / 70, b + 1.75 + .12 * math.sin(j / 6)) for j in range(71)], .34, e['t'], e['d'])
-    def do_columns(self, e):
-        x, b = self.xy(e['sheet'], 1, 1); x -= 4.9
-        self.stroke([(x + .10 * math.sin(j / 8), b - 5 + 60 * j / 90) for j in range(91)], .30, e['t'], e['d'])
-    def do_dismiss(self, e):
-        it = self.items[e['id']]; w, h = int((it['end'] - it['x'] + 3) * K), int(4.6 * K); m = np.ones((h, w), 'f4'); yy, xx = np.mgrid[0:h, 0:w].astype('f4')
-        edge = 5 * np.sin(xx / 60 + it['b']) + 3 * np.sin(xx / 17); m = np.clip((yy - 8 - edge) / 3, 0, 1) * np.clip((h - 8 + edge - yy) / 3, 0, 1) * np.clip((xx - 4) / 3, 0, 1) * np.clip((w - 4 - xx) / 3, 0, 1)
-        self.mark(e['t'], e['d'], (m * (.88 + .12 * np.cos(yy / h * 6.28))).astype('f4'), xx / w, it['x'] - 1.5, it['b'] - 3.9, 40, 'dismiss')
+        self.stroke([(x + (end - x) * j / n, y - .35 * j / n + .10 * math.sin(j / n * 6 + r) * min(1, j / 9) + .02 * math.sin(j * .9)) for j in range(n + 1)], .31, e['t'], e['d'])
+    def do_join(self, e): (xa, ya), (xb, yb) = sorted((self.items[i]['dot'] for i in e['ids']), key=lambda q: q[1]); self.stroke([(xa + (xb - xa) * j / 24 + .09 * math.sin(j / 24 * 3.1), ya + (yb - ya) * j / 24) for j in range(25)], .31, e['t'], e['d'])
+    def do_line(self, e): x, b = self.xy(e['sheet'], e['row']); self.stroke([(x - self.gap + (46 if self.two else 60) * j / 70, b + 1.9 + .12 * math.sin(j / 6)) for j in range(71)], .34, e['t'], e['d'])
     def do_step(self, e): self.steps.append((e['t'], e['n']))
-    def do_look(self, e): self.bands.append(e)
+    def do_box(self, e): self.focus.append(e)
+    def do_look(self, e): self.focus.append(e); self.notes.append((e, next((q for q in self.focus[::-1] if q['kind'] == 'box'), None)))
     do_work = do_verdict = do_look
-    def do_box(self, e): self.boxes.append(e)
 
     # ---- one frame ----
-    def quad(self, it, k=1):
-        if not self.two: x0, x1 = 24.6, 85 if self.d['layout'] == 'one' else 97
-        elif any(e['kind'] == 'columns' for e in self.d['events']): x0 = it['x'] - 4.4; x1 = x0 + 20.6
-        else: x0 = it['x'] - 5.5; x1 = x0 + 43
-        b = it['b']; return self.px([[x0, b - 5.05], [x0 + (x1 - x0) * k, b - 5.05], [x0 + (x1 - x0) * k, b + 1.6], [x0, b + 1.6]]), x0, x1
-    def page(self, t):
-        if not hasattr(self, 'base'): self.ink = np.zeros((PH, PW, 1), 'f4'); self.hl = np.zeros((PH, PW, 1), 'f4'); self.base = None
-        dirty = self.base is None; live = []
-        for m in self.marks:
-            if m['done'] or m['t'] > t: continue
-            x0, y0, x1, y1 = m['box']; to = self.ink if m['kind'] == 'ink' else self.hl
-            if t >= m['t'] + m['d']: r = to[y0:y1, x0:x1, 0]; np.maximum(r, m['a'], out=r); m['done'] = True; live.append(m['box'])
-            else: live.append((m, m['a'] * np.clip(((t - m['t']) / m['d'] - m['tm']) / .05 + .5, 0, 1)))
-        if dirty: self.base = self.shade(self.ink, self.hl, np.s_[:, :])
-        for q in live:
-            if len(q) == 4: s = np.s_[q[1]:q[3], q[0]:q[2]]; self.base[s] = self.shade(self.ink[s], self.hl[s], s)
-        out = self.base; part = [q for q in live if len(q) == 2]
-        if part:
-            out = out.copy(); ink, hl = self.ink.copy(), self.hl.copy()
-            for m, a in part: x0, y0, x1, y1 = m['box']; to = (ink if m['kind'] == 'ink' else hl)[y0:y1, x0:x1, 0]; np.maximum(to, a, out=to)
-            for m, _ in part: x0, y0, x1, y1 = m['box']; s = np.s_[y0:y1, x0:x1]; out[s] = self.shade(ink[s], hl[s], s)
-        return out
-    def shade(self, ink, hl, s): return self.paper[s] * (1 - hl * (1 - np.float32(TINT['dismiss']))) * (1 - ink * self.dens[s] * (1 - INK))
     def frame(self, t):
-        a = self.page(t); cards = []
-        for e in self.bands:
-            if not e['t'] <= t < e['t'] + e['d']: continue
-            it = self.items[e['id']]; q = self.quad(it)[0]; m = np.zeros((PH, PW), 'u1'); cv2.fillConvexPoly(m, np.round(q * 16).astype(int), 255, cv2.LINE_AA, 4); x, y, w, h = cv2.boundingRect(q.astype('f4')); z = np.s_[max(0, y - 2):y + h + 3, max(0, x - 2):x + w + 3]
-            a = a.copy(); a[z] *= 1 - (m[z][..., None] / 255.) * min(1, (t - e['t']) / .08 + .3) * (1 - np.float32(TINT['now'])); cards.append((e, it, t - e['t']))
-        b = np.clip(a, 0, 1); b = np.where(b <= .0031308, b * 12.92, 1.055 * np.sqrt(np.sqrt(b)) ** (4 / 2.4) - .055); right = Image.fromarray((b[..., ::-1] * 255 + .5).astype('uint8')); d = ImageDraw.Draw(right)
-        for e in self.boxes:
-            if e['t'] <= t < e['t'] + e['d']: self.outline(d, self.items[e['id']])
-        for c in cards: self.card(d, *c)
-        im = Image.new('RGB', (1920, 1080), '#fff'); im.paste(self.panel(t), (0, 0)); im.paste(right, (640, 0)); return im
-    def outline(self, d, it):
-        """Boxes the dotted task that the others are compared with."""
-        x, y = it['dot']; q = self.px([[x - 2, it['b'] - 5.1], [it['end'] + 2, it['b'] - 5.1], [it['end'] + 2, it['b'] + 1.7], [x - 2, it['b'] + 1.7]]); p = [tuple(v) for v in q]; d.line(p + p[:2], fill=BLUE, width=6, joint='curve')
-    def card(self, d, e, it, s):
-        """The question and its answer, or what is happening, printed beside the task."""
-        end, top, low = self.px([[it['end'], it['b'] - 1.75], [it['end'], it['b'] - 5.05], [it['end'], it['b'] + 1.6]]); mid, wide = (top[1] + low[1]) / 2, not self.two
-        said = e['label'] if s >= e.get('wait', 0) else ''
-        if e.get('ask'):
-            f, g, x1, w = F('Regular', 32), F('Bold', 58), 1264, max([236] + [int(F('Regular', 32).getlength(v)) + 32 for v in e['ask']]); x0, y0 = x1 - w, mid - 84; d.rectangle([x0, y0, x1, y0 + 168], fill='#fff', outline='#111', width=3)
-            for j, v in enumerate(e['ask']): d.text((x0 + w / 2, y0 + 25 + j * 36), v, font=f, fill='#111', anchor='mm')
-            if said: d.rectangle([x0, y0 + 84, x1, y0 + 168], fill=GREEN if said == 'Yes' else GREY); d.text((x0 + w / 2, y0 + 127), said, font=g, fill='#fff', anchor='mm')
-            return
-        if not said: return
-        f = F('Bold', 42 if wide else 32); w, h = f.getlength(said) + (44 if wide else 28), 72 if wide else 50; x0 = PW - 16 - w if wide else end[0] + 12; y0 = mid - h / 2
-        if x0 + w > PW - 8: x0, y0 = PW - 8 - w, low[1] + 4
-        fill = GREEN if e.get('hit') or said == 'Finished' else GREY if said == 'Not finished' else '#fff'; d.rectangle([x0, y0, x0 + w, y0 + h], fill=fill, outline='#111' if fill == '#fff' else fill, width=3)
-        if e['kind'] == 'work': d.rectangle([x0 + 3, y0 + h - 11, x0 + 3 + (w - 6) * min(1, s / (e['d'] - .2)), y0 + h - 3], fill=GREEN)
-        d.text((x0 + w / 2, y0 + h / 2 - (3 if e['kind'] == 'work' else 0)), said, font=f, fill='#111' if fill == '#fff' else '#fff', anchor='mm')
-    def panel(self, t):
-        i = max([j for j, s in enumerate(self.steps) if s[0] <= t], default=-1); cur = self.steps[i][1] if i >= 0 else -1; top = max([s[1] for s in self.steps[:i + 1]], default=-1); k = ease((t - self.steps[i][0]) / .12) if i >= 0 else 1
-        key = (cur, top, round(k, 2)); c = getattr(self, 'cache', None)
-        if c and c[0] == key: return c[1]
-        im = Image.new('RGB', (640, 1080), '#fff'); d = ImageDraw.Draw(im); T = ImageFont.truetype(SPIN, 54); y = 50
-        for s in self.d['title']: d.text((56, y), s, font=T, fill='#111'); y += 64
-        y += 42; size = 35
+        for m in self.marks:
+            if not m['done'] and t >= m['t'] + m['d']: to = (self.ink if m['kind'] == 'ink' else self.hl)[m['at']]; np.maximum(to, m['a'], out=to); m['done'] = True
+        ink, hl, live = self.ink, self.hl, [m for m in self.marks if not m['done'] and m['t'] <= t]
+        if live:
+            ink, hl = ink.copy(), hl.copy()
+            for m in live: to = (ink if m['kind'] == 'ink' else hl)[m['at']]; np.maximum(to, m['a'] * np.clip(((t - m['t']) / m['d'] - m['tm']) / .04 + .5, 0, 1), out=to)
+        ink = ink * self.faded(t); im = self.scene.copy(); p = im[:, LEFT:]
+        p *= (1 - hl[..., None] * (1 - PINK)) * (1 - ink[..., None] * self.dens * (1 - INK)); n = self.note(t)
+        if n is not None: p *= 1 - n[..., None] * (1 - GREEN)
+        s = im[:, :LEFT]; a = self.panel(t)[..., None]; s += (np.float32([.93, .96, .95]) - s) * a
+        self.arrow(im, t)
+        return CURVE[(np.clip(im, 0, 1) * 4096).astype('i2')]
+
+    def faded(self, t):
+        """Everything but the tasks in question fades back."""
+        up = lambda e: ease((t - e['fade']) / .28) * ease((e['until'] + .22 - t) / .22); on = [(k, self.items[e['id']]) for e in self.focus if (k := up(e)) > 0]
+        if not on: return 1
+        a = np.full((H, W - LEFT), 1 - .68 * min(1, 1.25 * sum(k for k, _ in on)), 'f4')
+        for k, it in on: x0, y0, y1 = int(self.page[0] - LEFT + (it['dot'][0] - (.5 if it['col'] else 2)) * self.Z), int(self.page[1] + (it['b'] - 5.0) * self.Z), int(self.page[1] + (it['b'] + 2.05) * self.Z); z = a[y0:y1, x0:x0 + int((22 if self.cols else 46 if self.two else 72) * self.Z)]; z += (1 - z) * k
+        return a
+
+    def aside(self, it): return self.page[0] + (it['end'] + (1.5 if self.two else 1.9)) * self.Z + (5 if it['col'] else 10), self.page[1] + (it['b'] - 1.9) * self.Z      # the tip of the arrow
+    def note(self, t):
+        """What you are asking yourself, and the answer, set in type right behind the arrow, so that the eye stays in one place."""
+        now = [e for e, _ in self.notes if e['t'] <= t < e['t'] + e['d'] and e.get('label')]
+        if not now: return None
+        S = 2; im = Image.new('L', ((W - LEFT) * S, H * S)); d = ImageDraw.Draw(im)
+        for e in now:
+            s, it = t - e['t'], self.items[e['id']]; out = ease((e['d'] - s) / .2); tone = lambda k, q=1: int(255 * q * ease(k) * out); said = s - e.get('wait', 0); rise = lambda k: 10 * S * (1 - ease(k))
+            x, y = self.aside(it); x = (x - LEFT + 70) * S; y *= S; k = s / .25 if e['kind'] == 'work' else said / .25
+            if e.get('ask'):
+                f = F(500, 42 * S); w = max(f.getlength(q) for q in e['ask'])
+                for j, q in enumerate(e['ask']): d.text((x, y + (-9 + 47 * j) * S), q, font=f, fill=tone((s - .5) / .25), anchor='ls')
+                d.text((x + w + 36 * S, y + 32 * S + rise(k)), e['label'], font=F(600, 92 * S), fill=tone(k, 1 if e['hit'] else .72), anchor='ls')      # a Yes stands out more than a No
+                continue
+            f = F(600, (35 if self.two else 50) * S); words, low = [e['label']], 12 if self.two else 17
+            if it['col']: x = (self.page[0] + it['x'] * self.Z - LEFT) * S; y += 7.1 * self.Z * S                       # no room beside column 2, so under the task
+            elif self.two and ' ' in e['label']: words, low = e['label'].split(' '), -6
+            for j, q in enumerate(words): d.text((x, y + (low + 37 * j) * S + rise(k)), q, font=f, fill=tone(k), anchor='ls')
+            if e['kind'] == 'work' and (k := (s - .15) / (e['d'] - .45)) > 0: u = y + (low + 15) * S; d.line([(x, u), (x + f.getlength('Working') * min(1, k), u)], fill=tone(1), width=5 * S)      # time passes
+        return cv2.resize(np.asarray(im).astype('f4') / 255, (W - LEFT, H), interpolation=cv2.INTER_AREA)
+
+    def path(self):
+        """Where the arrow goes. It waits while a step is read, or the first of two steps, and is at the task when the pen gets there."""
+        stops, led = [], False
+        for e in self.d['events']:
+            if e['kind'] == 'step': led = True; continue
+            last = [i for i in self.items.values() if i['sheet'] == e.get('sheet') and not i['col']] if e['kind'] == 'line' else [self.items[e['id']]] if 'id' in e else []
+            if not last or (not stops and e['kind'] in ('write', 'line')): continue       # the first list needs no pointing
+            (x, y), at = self.aside(max((i for i in last if e['kind'] != 'line' or i['b'] < self.xy(e['sheet'], e['row'])[1] + 1), key=lambda i: i['b'])), e['lead'] - (.65 if led else {'look': 0, 'dismiss': .12}.get(e['kind'], .3)); led = False
+            if stops and math.hypot(stops[-1][1] - x, stops[-1][2] - y) < 9: continue
+            stops.append((at, x, y))
+        return stops
+    def glide(self, x0, y0, x1, y1): return .46 + .03 * min(math.hypot(x1 - x0, y1 - y0) / 7.1 / self.Z, 6)
+    def arrow(self, im, t):
+        """A pointer that floats above the page. Its shadow falls further away as it lifts off to move."""
+        if not hasattr(self, 'stops'): self.stops = self.path()
+        end = self.d['total'] - 2; i = max([j for j, s in enumerate(self.stops) if s[0] <= t], default=-1)
+        if i < 0 or t > end + .5: return
+        (t0, x1, y1), (_, x0, y0) = self.stops[i], self.stops[max(0, i - 1)]; far = math.hypot(x1 - x0, y1 - y0) / 7.1 / self.Z; D = self.glide(x0, y0, x1, y1); u = min(1, (t - t0) / D);
+        k = u * u * u * (u * (u * 6 - 15) + 10); lift = math.sin(math.pi * u) * min(1, .5 + far * .15) if u < 1 else 0; idle = math.sin(t * math.pi / 1.5)      # one slow sway every four beats
+        x, y = x0 + (x1 - x0) * k + 13 * lift - 2.2 * idle, y0 + (y1 - y0) * k; turn = math.copysign(7 * lift, y1 - y0) if y1 != y0 else 0; size = 1 + .10 * lift; show = ease((t - self.stops[0][0]) / .3) * (1 - ease((t - end) / .4))
+        M = cv2.getRotationMatrix2D((0, 0), -turn, size / 4); M[0] *= -1; M[:, 2] += (x, y) - M[:, :2] @ (300, 210); hi = 2 + 7 * lift
+        for shape, colour, a, dx, dy, blur in ((POINTER[0], np.float32([.015, .018, .012]), .34, 4 + hi, 7 + hi * 1.3, 3 + hi * .7), (POINTER[0], np.float32([1, 1, 1]), 1, 0, 0, 0), (POINTER[1], GREEN, 1, 0, 0, 0)):
+            N = M.copy(); N[:, 2] += (dx, dy); x0_, y0_ = int(x) - 60, int(y) - 70; N[:, 2] -= (x0_, y0_); m = cv2.warpAffine(shape, N, (170, 160), flags=cv2.INTER_LINEAR)
+            if blur: m = cv2.GaussianBlur(m, (0, 0), blur)
+            u0, u1 = max(0, -y0_), min(160, H - y0_); z = im[y0_ + u0:y0_ + u1, x0_:x0_ + 170]; z += (colour - z) * (m[u0:u1] * a * show)[..., None]
+
+    # ---- the steps, set on the desk ----
+    def panels(self):
+        """Each step is drawn twice, light and bold, so that it can fade from one to the other."""
+        self.head = np.asarray(self.sheet(lambda d: ([d.text((72, 92 + 62 * i), s, font=ImageFont.truetype(SPIN, 52), fill=255, anchor='ls') for i, s in enumerate(self.d['title'])], d.text((72, 92 + 62 * len(self.d['title']) - 14), f'Mark Forster, {self.d["year"]}', font=F(400, 25), fill=165, anchor='ls'), d.text((72, 1036), 'Explainer added later', font=F(400, 21), fill=135, anchor='ls'))))
+        top, size = 92 + 62 * len(self.d['title']) + 60, 32
         while True:
-            rows = [wrap(s, F('Bold', size), 505) for s in self.d['steps']]; lh, gap = round(size * 1.24), round(size * .78); h = sum(len(r) * lh + gap for r in rows)
-            if y + h < 1020: break
+            rows = [even(s, F(600, size), 486) for s in self.d['steps']]; lh = round(size * 1.25); gap = min(34, (985 - top - sum(map(len, rows)) * lh) / (len(rows) - 1))
+            if gap >= size * .62: break
             size -= 1
-        ys = []
-        for r in rows: ys.append((y, y + len(r) * lh)); y += len(r) * lh + gap
-        if cur >= 0:
-            a = ys[cur]; p = ys[self.steps[i - 1][1]] if i > 0 else a; d.rectangle([0, a[0] * k + p[0] * (1 - k) - gap * .46, 640, a[1] * k + p[1] * (1 - k) + gap * .36], fill='#ffeb99')
+        self.at, self.text2, y = [], [], top
         for n, r in enumerate(rows):
-            f = F('Bold' if n <= top else 'Regular', size); col = '#111' if n <= top else '#666'; d.text((56, ys[n][0]), str(n + 1), font=f, fill=col)
-            for j, l in enumerate(r): d.text((102, ys[n][0] + j * lh), l, font=f, fill=col)
-        d.text((56, 1036), f'Mark Forster, {self.d["year"]}. Explainer added later.', font=F('Regular', 22), fill='#666'); self.cache = (key, im); return im
+            def one(w): return lambda d: (d.text((72, y), str(n + 1), font=F(w, size), fill=255, anchor='ls'), [d.text((114, y + j * lh), l, font=F(w, size), fill=255, anchor='ls') for j, l in enumerate(r)])
+            self.at.append(y - size * .35); self.text2.append([self.sheet(one(w)) for w in (400, 500, 600)]); y += len(r) * lh + gap
+    def sheet(self, f): im = Image.new('L', (LEFT, H)); f(ImageDraw.Draw(im)); return np.asarray(im).astype('f4') / 255
+    def panel(self, t):
+        i = max([j for j, s in enumerate(self.steps) if s[0] <= t], default=-1); k = ease((t - self.steps[i][0]) / .3) if i >= 0 else 1
+        if getattr(self, 'kept', (None,))[0] == (i, k): return self.kept[1]
+        def look(i):   # how strongly each step shows: not yet, done before, now
+            cur, seen = (self.steps[i][1], max(s[1] for s in self.steps[:i + 1])) if i >= 0 else (-1, -1)
+            return np.float32([(0, 0, 1) if n == cur else (0, .80, 0) if n <= seen else (.54, 0, 0) for n in range(len(self.at))])
+        c = look(i) * k + look(i - 1) * (1 - k); a = self.head.copy()
+        for n, q in enumerate(self.text2): a = np.maximum(a, sum(c[n][j] * q[j] for j in range(3) if c[n][j]))
+        if i >= 0: y = self.at[self.steps[i][1]] * k + (self.at[self.steps[i - 1][1]] if i else self.at[self.steps[i][1]]) * (1 - k); a = np.maximum(a, cv2.warpAffine(POINTER[1], np.float32([[.125, 0, 56 - 37.5], [0, .125, y - 26.25]]), (LEFT, H), flags=cv2.INTER_AREA))
+        self.kept = ((i, k), a); return a
 
 
-def F(n, s, c={}): return c.setdefault((n, s), ImageFont.truetype(SANS % n, s))
 def wrap(t, f, w):
     o, l = [], ''
     for q in t.split():
@@ -226,16 +251,35 @@ def wrap(t, f, w):
     return o + [l]
 
 
-if __name__ == '__main__':
+def even(t, f, w):
+    """Wraps to lines of about the same length, breaking after a sentence or a comma where it can."""
+    n = len(wrap(t, f, w)); o = [q for m in range(120, w + 1, 6) if len(q := wrap(t, f, m)) == n and all(f.getlength(l) <= w for l in q)]
+    return max(o, key=lambda q: (sum(l[-1] in '.?,' for l in q[:-1]), -max(map(f.getlength, q))) if min(map(f.getlength, q)) > w * .25 else (-1, 0))
+
+
+def fonts():
     from fontTools.ttLib import TTFont
     if not os.path.exists(SPIN): f = TTFont(os.path.join(ROOT, 'assets/spinnaker.woff2')); f.flavor = None; f.save(SPIN)
-    data, out, ids = json.load(open(sys.argv[1])), sys.argv[2], sys.argv[3:]
+
+
+def part(a):
+    """Encodes one stretch of a video, so that several can run at once."""
+    vid, d, i0, i1, path = a; cv2.setNumThreads(1); film = Film(vid, d)
+    ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709', '-c:v', 'libx264', '-threads', '1', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', path], stdin=subprocess.PIPE)
+    for i in range(i0, i1): ff.stdin.write(film.frame(i / FPS).tobytes())
+    ff.stdin.close(); assert ff.wait() == 0
+
+
+if __name__ == '__main__':
+    fonts()
+    data, out, ids = json.load(open(sys.argv[1])), sys.argv[2], sys.argv[3:]; os.makedirs(out, exist_ok=True)
     if '--still' in ids:
-        for t in ids[2:]: Film(ids[0], data[ids[0]]).frame(float(t)).save(f'{out}/{ids[0]}-{t}.png')
+        film = Film(ids[0], data[ids[0]])
+        for t in sorted(map(float, ids[2:])): cv2.imwrite(f'{out}/{ids[0]}-{t:06.2f}.png', film.frame(t))
         sys.exit()
-    os.makedirs(out, exist_ok=True)
     for vid in ids:
-        d = data[vid]; film = Film(vid, d); wav = f'/tmp/{vid}.wav'; sound.write(wav, film.marks, d['total']); n = int(d['total'] * FPS)
-        ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1920x1080', '-r', str(FPS), '-i', '-', '-i', wav, '-vf', 'scale=out_color_matrix=bt709', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', f'{out}/{vid}.mp4'], stdin=subprocess.PIPE)
-        for i in range(n): im = film.frame(i / FPS); ff.stdin.write(im.tobytes())
-        ff.stdin.close(); assert ff.wait() == 0; im.save(f'{out}/{vid}.jpg', quality=84); print(vid, f'{d["total"]:.0f}s', round(os.path.getsize(f'{out}/{vid}.mp4') / 1e6, 1), 'MB')
+        d = data[vid]; n, c = int(d['total'] * FPS), os.cpu_count(); cut = [n * i // c for i in range(c + 1)]; parts = [f'/tmp/{vid}-{i}.mp4' for i in range(c)]
+        with ProcessPoolExecutor(c, get_context('spawn')) as p: list(p.map(part, [(vid, d, cut[i], cut[i + 1], parts[i]) for i in range(c)]))
+        film = Film(vid, d); sound.write(f'/tmp/{vid}.wav', film.marks, d['total']); open(f'/tmp/{vid}.txt', 'w').writelines(f"file '{q}'\n" for q in parts)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'/tmp/{vid}.txt', '-i', f'/tmp/{vid}.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '96k', '-shortest', '-movflags', '+faststart', f'{out}/{vid}.mp4'], check=True)
+        cv2.imwrite(f'{out}/{vid}.jpg', film.frame(d['total']), [cv2.IMWRITE_JPEG_QUALITY, 88]); print(vid, f'{d["total"]:.0f}s', round(os.path.getsize(f'{out}/{vid}.mp4') / 1e6, 1), 'MB')

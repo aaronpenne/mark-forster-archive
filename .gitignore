@@ -32,3 +32,6 @@ Thumbs.db
 
 # Claude Code workspace files
 .claude/
+tools/videos/paper/page.png
+tools/videos/paper/left.png
+tools/videos/paper/right.png
