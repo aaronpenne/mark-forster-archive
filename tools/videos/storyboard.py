@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw
 import draw
 from draw import F
 
-BEAT, ROW, M = .5, 32, 60                          # seconds in a beat, beats in a row of the chart, margin
+BEAT, ROW, M = .75, 32, 60                          # seconds in a beat, beats in a row of the chart, margin
 NAME = dict(write='Write:', head='Write:', dot='Dot', cross='Cross out', join='Join', line='Draw line', columns='Rule columns', dismiss='Highlight', work='Work on')
 COLOUR = dict(write='#cfe0ee', head='#cfe0ee', line='#cfe0ee', columns='#cfe0ee', dot='#9dbfda', cross='#9dbfda', join='#9dbfda', dismiss='#f3c6dd', look='#f6df9b', work='#bfdcc8', verdict='#bfdcc8')
 
@@ -37,18 +37,23 @@ def problems(film, d, ev):
         if abs(e['t'] / BEAT - round(e['t'] / BEAT)) > .01: say(e, f'{e["say"]} is off the beat')
         if e['kind'] in ('step', 'write', 'dot', 'work', 'verdict', 'cross', 'line') and round(e['t'] / BEAT) % 2: say(e, f'{e["say"]} starts on an odd beat')
         if e['kind'] in draw.Film.PEN and e['t'] + e['d'] > nx - .08: say(e, f'{e["say"]} is still being drawn when the next thing starts')
-        if i + 1 < len(main) and gap > 4 * BEAT + .01: say(e, f'{e["say"]} holds for {gap:.1f} seconds')
+        if i + 1 < len(main) and gap > 6 * BEAT + .01 and e['kind'] != 'step': say(e, f'{e["say"]} holds for {gap:.1f} seconds')
+        if e['kind'] == 'step' and not any(q['kind'] == 'step' and q['n'] == e['n'] for q in main[:i]) and len(d['steps'][e['n']].split()) / (e['d'] - .5) > 3.5: say(e, f'{e["say"]} is too quick to read')
         if e['kind'] == 'step' and i + 1 < len(main) and main[i + 1]['kind'] == 'step' and not any(s[0] == e['t'] for s in film.stops): say(e, f'{e["say"]} lights up but nothing happens before {main[i + 1]["say"]}')
         if e['kind'] == 'step' and (p := [q for q in main[:i] if q['kind'] == 'step']) and p[-1]['n'] == e['n']: say(e, f'{e["say"]} lights up again straight after itself')
     for (a0, xa, ya), (t0, x0, y0), (t1, x1, y1) in zip(film.stops, film.stops[1:], film.stops[2:]):
         if t1 - t0 < film.glide(xa, ya, x0, y0): o.append((t1, 'The arrow is sent away before it arrives'))
     for e, _ in film.notes:
-        if e.get('label') and not film.cols and film.items[e['id']]['end'] > film.xy(film.items[e['id']]['sheet'], 1)[0] + (28 if film.two else 41) - 1: say(e, 'The note touches the task')
+        if e.get('ask'):                          # three and a half words a second, once the arrow has arrived
+            words = len(' '.join(e['ask']).split())
+            if words / (e['wait'] - .6) > 3.5: say(e, 'The question is too quick to read')
+            if film.aside(film.items[e['id']])[0] + 70 + max(draw.F(500, 42).getlength(q) for q in e['ask']) + 36 + draw.F(600, 92).getlength(e['label']) > 1900: say(e, 'The question runs off the page')
+        if e.get('label') and film.two and not film.cols and film.items[e['id']]['end'] > film.xy(film.items[e['id']]['sheet'], 1)[0] + (28 if film.two else 41) - 1: say(e, 'The note touches the task')
     runs, last = [], 0
     for e in main:
         if e['kind'] == 'step': runs.append((e['t'] - last, last)); last = e['t']
     for g, t in runs:
-        if g > 24: o.append((t, f'The same step stays lit for {g:.0f} seconds'))
+        if g > 36: o.append((t, f'The same step stays lit for {g:.0f} seconds'))
     return sorted(o)
 
 
@@ -59,7 +64,7 @@ def board(a):
         nx = main[i + 1]['t'] if i + 1 < len(main) else d['total'] - 1; say = e['say'] + ''.join(f', {q["say"].lower()}' for q in ev if q['kind'] == 'verdict' and q['t'] == e['t'] and q['say'] != e['say'])
         cells.append((e, say, nx - e['t'], cv2.cvtColor(cv2.resize(film.frame(nx - .2), (480, 270), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2RGB)))
     per = 6; W = M * 2 + per * 500 - 20; rows = int(np.ceil(d['total'] / BEAT / ROW)); top = 190 + 24 * max(1, len(bad)); chart = top + rows * 118 + 40; im = Image.new('RGB', (W, chart + int(np.ceil(len(cells) / per)) * 340 + 40), '#fff'); p = ImageDraw.Draw(im)
-    p.text((M, 50), ' '.join(d['title']), font=F(600, 54), fill='#111'); p.text((M, 122), f'{d["total"]:.0f} seconds, {d["total"] / BEAT:.0f} beats of half a second. Dark blocks are steps lighting up on the left. Coloured blocks are what happens on the page.', font=F(400, 24), fill='#333')
+    p.text((M, 50), ' '.join(d['title']), font=F(600, 54), fill='#111'); p.text((M, 122), f'{d["total"]:.0f} seconds, {d["total"] / BEAT:.0f} beats of three quarters of a second. Dark blocks are steps lighting up on the left. Coloured blocks are what happens on the page.', font=F(400, 24), fill='#333')
     if not bad: p.text((M, 160), 'No timing problems found.', font=F(500, 22), fill='#1a5c45')
     for i, (t, s) in enumerate(bad): p.text((M, 160 + 24 * i), f'{t:.1f} s: {s}', font=F(500, 20), fill='#b3261e')
     u = (W - 2 * M) / ROW

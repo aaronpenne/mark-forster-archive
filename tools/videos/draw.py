@@ -75,9 +75,10 @@ class Film:
         for i, e in enumerate(ev):                # a Yes stays up until the dot it leads to is on the page
             if e.get('ask') and e['hit']:
                 dot = next(q for q in ev[i:] if q['kind'] == 'dot' and q['id'] == e['id']); box = next(q for q in ev[i::-1] if q['kind'] == 'box'); e['d'] = dot['t'] + dot['d'] + .15 - e['t']; box['d'] = e['t'] + e['d'] - box['t']
-        for i, e in enumerate(ev):                # the page starts to fade as the step lights up, so that it does not flicker
-            e['fade'] = ev[i - 1]['t'] if i and ev[i - 1]['kind'] == 'step' and e['kind'] in ('box', 'look', 'work', 'dot') else e['t']
-            e['until'] = ev[i + 1]['t'] if e['kind'] == 'dot' and i + 1 < len(ev) else e['t'] + e['d']
+        for i, e in enumerate(ev): e['fade'] = e['t'] - (.5 if i and ev[i - 1]['kind'] == 'step' else 0)       # the page holds still while a step is read
+        for i, e in reversed(list(enumerate(ev))):                # tasks stay faded from one look to the next, so that the page does not flicker
+            n = next((q for q in ev[i + 1:] if q['kind'] != 'step'), None); own = e['t'] + e['d']
+            e['until'] = own if n is None or n['kind'] not in ('box', 'look', 'work', 'dot', 'verdict') else max(n['until'], own) if e['kind'] == 'box' and n['kind'] == 'look' and n['hit'] else own if e['kind'] == 'box' else max(own, n['fade'])
         for e in ev: getattr(self, 'do_' + e['kind'])(e)
         self.marks.sort(key=lambda m: m['t']); self.ink, self.hl = np.zeros((H, W - LEFT), 'f4'), np.zeros((H, W - LEFT), 'f4'); self.panels()
 
@@ -168,6 +169,7 @@ class Film:
         for k, it in on: x0, y0, y1 = int(self.page[0] - LEFT + (it['dot'][0] - (1 if it['col'] else 2)) * self.Z), int(self.page[1] + (it['b'] - 5.0) * self.Z), int(self.page[1] + (it['b'] + 2.05) * self.Z); z = a[y0:y1, x0:x0 + int((24 if self.cols else 46 if self.two else 72) * self.Z)]; z += (1 - z) * k
         return a
 
+    def aside(self, it): return (self.page[0] + (it['end'] + 1.9) * self.Z + 10, self.page[1] + (it['b'] - 1.9) * self.Z)      # the tip of the arrow, when it points from the right
     def note(self, t):
         """What you are asking yourself, and the answer, set in type beside the task."""
         now = [(e, b) for e, b in self.notes if e['t'] <= t < e['t'] + e['d'] and e.get('label')]
@@ -176,6 +178,16 @@ class Film:
         for e, box in now:
             s, it = t - e['t'], self.items[e['id']]; out = ease((e['d'] - s) / .16); tone = lambda k, q=1: int(255 * q * ease(k) * out); x, y = px(*((self.xy(it['sheet'], 0)[0], 12.5) if self.cols else (self.xy(it['sheet'], 1)[0] + (28 if self.two else 41), it['b']))); big = 28 if self.two else 42
             said = s - e.get('wait', 0); rise = lambda k: 10 * S * (1 - ease(k))
+            if not self.two:                       # right behind the arrow, so that the eye stays in one place
+                x, y = self.aside(it); x = (x - LEFT + 70) * S; y *= S
+                if e.get('ask'):
+                    f = F(500, 42 * S); k = (s - .5) / .25; w = max(f.getlength(q) for q in e['ask'])
+                    for j, q in enumerate(e['ask']): d.text((x, y + (-9 + 47 * j) * S), q, font=f, fill=tone(k), anchor='ls')
+                    d.text((x + w + 36 * S, y + 32 * S + rise(said / .25)), e['label'], font=F(600, 92 * S), fill=tone(said / .25), anchor='ls')
+                else:
+                    f = F(600, 50 * S); k = said / .25 if e['kind'] != 'work' else s / .25; d.text((x, y + 17 * S + rise(k)), e['label'], font=f, fill=tone(k), anchor='ls')
+                    if e['kind'] == 'work' and (k := (s - .15) / (e['d'] - .45)) > 0: d.line([(x, y + 32 * S), (x + f.getlength('Working') * min(1, k), y + 32 * S)], fill=tone(1), width=5 * S)      # time passes
+                continue
             if e.get('ask'):
                 d.text((x, y - 7.1 * self.Z * S), ' '.join(e['ask']), font=F(500, 32 * S), fill=tone(s / .25, .93), anchor='ls')
                 d.text((x, y + rise(said / .22)), e['label'], font=F(600, 74 * S), fill=tone(said / .22, 1 if e['hit'] else .93), anchor='ls')
@@ -190,25 +202,26 @@ class Film:
         stops, ev, led = [], self.d['events'], None
         for e in ev:
             if e['kind'] == 'step': led = e['t'] if led is None else led; continue
-            if e['kind'] in ('join', 'columns'): continue
+            if e['kind'] in ('join', 'columns') or (not self.two and not stops and e['kind'] == 'write'): continue       # the first list needs no pointing
             x, y = self.items[e['id']]['dot'] if 'id' in e else (self.xy(e['sheet'], r := e.get('row', 0))[0] - self.gap, self.xy(e['sheet'], r)[1] + (1.9 if e['kind'] == 'line' else -1.9))
             if 'id' in e and self.items[e['id']]['col']: x += 1.4                  # clear of the word in column 1
-            at = led if led is not None else e['t'] - {'look': 0, 'dismiss': .12}.get(e['kind'], .3); led = None
+            if not self.two: x = (self.aside(self.items[e['id']])[0] - 10 - self.page[0]) / self.Z if 'id' in e else x + 62
+            at = e['t'] - (.65 if led is not None else {'look': 0, 'dismiss': .12}.get(e['kind'], .3)); led = None      # it waits while a step is read
             if stops and abs(stops[-1][1] - x) < 1 and abs(stops[-1][2] - y) < 1: continue
             stops.append((at, x, y))
         return stops
-    def glide(self, x0, y0, x1, y1): return .34 + .025 * min(math.hypot(x1 - x0, y1 - y0) / 7.1, 6)
+    def glide(self, x0, y0, x1, y1): return .46 + .03 * min(math.hypot(x1 - x0, y1 - y0) / 7.1, 6)
     def arrow(self, im, t):
         """A pointer that floats above the page. Its shadow falls further away as it lifts off to move."""
         if not hasattr(self, 'stops'): self.stops = self.path()
         end = self.d['total'] - 2; i = max([j for j, s in enumerate(self.stops) if s[0] <= t], default=-1)
         if i < 0 or t > end + .5: return
         (t0, x1, y1), (_, x0, y0) = self.stops[i], self.stops[max(0, i - 1)]; far = math.hypot(x1 - x0, y1 - y0) / 7.1; D = self.glide(x0, y0, x1, y1); u = min(1, (t - t0) / D);
-        k = u * u * u * (u * (u * 6 - 15) + 10); lift = math.sin(math.pi * u) * min(1, .5 + far * .15) if u < 1 else 0; idle = math.sin(t * math.pi)      # one slow sway every four beats
-        x, y = self.page[0] + (x0 + (x1 - x0) * k) * self.Z - 17 - 13 * lift + 2.2 * idle, self.page[1] + (y0 + (y1 - y0) * k) * self.Z; turn = math.copysign(7 * lift, y1 - y0) if y1 != y0 else 0; size = 1 + .10 * lift; show = ease((t - self.stops[0][0]) / .3) * (1 - ease((t - end) / .4))
-        M = cv2.getRotationMatrix2D((0, 0), -turn, size / 4); M[:, 2] += (x, y) - M[:, :2] @ (300, 210); hi = 2 + 7 * lift
+        k = u * u * u * (u * (u * 6 - 15) + 10); lift = math.sin(math.pi * u) * min(1, .5 + far * .15) if u < 1 else 0; idle = math.sin(t * math.pi / 1.5)      # one slow sway every four beats
+        x, y = self.page[0] + (x0 + (x1 - x0) * k) * self.Z + (-17 - 13 * lift + 2.2 * idle if self.two else 10 + 13 * lift - 2.2 * idle), self.page[1] + (y0 + (y1 - y0) * k) * self.Z; turn = math.copysign(7 * lift, y1 - y0) if y1 != y0 else 0; size = 1 + .10 * lift; show = ease((t - self.stops[0][0]) / .3) * (1 - ease((t - end) / .4))
+        M = cv2.getRotationMatrix2D((0, 0), -turn, size / 4); M[0] *= 1 if self.two else -1; M[:, 2] += (x, y) - M[:, :2] @ (300, 210); hi = 2 + 7 * lift
         for shape, colour, a, dx, dy, blur in ((POINTER[0], np.float32([.015, .018, .012]), .34, 4 + hi, 7 + hi * 1.3, 3 + hi * .7), (POINTER[0], np.float32([1, 1, 1]), 1, 0, 0, 0), (POINTER[1], GREEN, 1, 0, 0, 0)):
-            N = M.copy(); N[:, 2] += (dx, dy); x0_, y0_ = int(x) - 110, int(y) - 70; N[:, 2] -= (x0_, y0_); m = cv2.warpAffine(shape, N, (170, 160), flags=cv2.INTER_LINEAR)
+            N = M.copy(); N[:, 2] += (dx, dy); x0_, y0_ = int(x) - (110 if self.two else 60), int(y) - 70; N[:, 2] -= (x0_, y0_); m = cv2.warpAffine(shape, N, (170, 160), flags=cv2.INTER_LINEAR)
             if blur: m = cv2.GaussianBlur(m, (0, 0), blur)
             u0, u1 = max(0, -y0_), min(160, H - y0_); z = im[y0_ + u0:y0_ + u1, x0_:x0_ + 170]; z += (colour - z) * (m[u0:u1] * a * show)[..., None]
 

@@ -8,19 +8,16 @@ const CROSS = 'Cross it out. If it isn’t finished, write it again at the end f
 
 S.fvp = () => {
   const v = new Video('fvp', ['Final Version', 'Perfected'], 2015, 'one', ['List your tasks.', 'Dot the first one.', 'Go down the list. Do I want to do this more than the last dotted task?', 'If yes, dot it.', 'At the end of the list, do the last dotted task.', 'Cross it out. If it isn’t finished, write it again at the end first.', 'Go back to the previous dot. Ask again, only below the task you just did.', 'First task done? Dot the next one left.', 'Urgent? Write it at the end.']).pages('p');
-  v.step(1); const [rep, desk, mail, call, bills, read] = list(v, 'p', TASKS);
+  v.step(1); const [rep, desk, mail, bills, read] = list(v, 'p', ['Write report', 'Tidy desk', 'Email', 'Pay bills', 'Read book']);
   v.step(2).dot(rep);
   v.step(3).ask(rep, [desk, mail], { yes: true }).step(4).dot(mail);
-  v.step(3).ask(mail, [call, bills], { yes: true }).step(4).dot(bills);
+  v.step(3).ask(mail, [bills], { yes: true }).step(4).dot(bills);
   v.step(3).ask(bills, [read]);
   v.step(5).work(bills).done(bills, 6).cross(bills);
-  v.step(7).ask(mail, [read]).step(5).work(mail, { more: true }).done(mail, 6); const mail2 = again(v, mail, 7);
-  v.step(7).ask(rep, [call], { yes: true }).step(4).dot(call).step(3).ask(call, [read, mail2]);
-  v.step(5).work(call).done(call, 6).cross(call);
-  v.step(7).ask(rep, [read, mail2]).step(5).work(rep, { more: true }).done(rep, 6); const rep2 = again(v, rep, 8);
+  v.step(7).ask(mail, [read]).step(5).work(mail, { more: true }).done(mail, 6); const mail2 = again(v, mail, 6);
+  v.step(7).ask(rep, [read, mail2]).step(5).work(rep, { more: true }).done(rep, 6); again(v, rep, 7);
   v.step(8).dot(desk);
-  v.step(9); const bank = v.write('p', 9, 'Call the bank');
-  v.step(3).ask(desk, [read, mail2, rep2, bank], { yes: true }).step(4).dot(bank).step(5).work(bank).done(bank, 6).cross(bank);
+  v.step(9).write('p', 8, 'Call bank');
   return v.end();
 };
 

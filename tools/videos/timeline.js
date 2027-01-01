@@ -1,14 +1,15 @@
 // Turns a script into a list of timed events. draw.py draws them.
 // Everything happens on a steady beat. Each kind of action always takes the same time, and a step or a stroke of the pen starts on every other beat.
 // Only one thing happens at a time: a step lights up, there is time to read it, and then it happens on the page.
-const BEAT = .5, TAKES = { newStep: 4, step: 2, write: 2, head: 2, dot: 2, cross: 2, join: 1, line: 2, columns: 2, dismiss: 2, scan: 1, chosen: 2, ask: 4, work: 4, verdict: 2 };
+// Words decide how long a step stays: three a second, and half of that when it comes round again.
+const BEAT = .75, READ = s => 2 * Math.ceil((.9 + s.split(' ').length * .3) / BEAT / 2), TAKES = { write: 2, head: 2, dot: 2, cross: 2, join: 1, line: 2, columns: 2, dismiss: 2, scan: 1, chosen: 2, ask: 6, work: 4, verdict: 2 };
 
 class Video {
   constructor(id, title, year, layout, steps, ready = 'Stands out') { Object.assign(this, { id, title, year, layout, steps, ready, beat: 2, sheets: {}, events: [], log: [], seen: new Set(), lines: {} }); }
   // Adds an event that is drawn in d seconds, and moves on by the beats that its kind takes.
   add(kind, takes, o = {}, d = takes * BEAT) { if (kind !== 'look' && kind !== 'join') this.even(); const e = { kind, t: +(this.beat * BEAT).toFixed(3), d: +d.toFixed(3), ...o }; this.events.push(e); this.beat += takes; return e; }
   even() { this.beat += this.beat % 2; return this; }
-  step(n) { this.even(); if (this.now === n) return this; this.now = n; const first = !this.seen.has(n); this.seen.add(n); this.add('step', first ? TAKES.newStep : TAKES.step, { n: n - 1 }); return this; }
+  step(n) { this.even(); if (this.now === n) return this; this.now = n; const first = !this.seen.has(n); this.seen.add(n); this.add('step', first ? Math.max(4, READ(this.steps[n - 1])) : Math.max(2, 2 * Math.round(READ(this.steps[n - 1]) / 4)), { n: n - 1 }); return this; }
   pages(ids) { [].concat(ids).forEach(i => { this.sheets[i] = { id: i }; }); this.log.push(['view', [].concat(ids)]); return this; }
   write(sheet, row, text, { col = 0 } = {}) {
     const item = { sheet, row, col, text, id: this.events.length };
@@ -35,15 +36,15 @@ class Video {
     items.forEach((it, i) => { const hit = yes && i === items.length - 1; this.add('look', hit ? TAKES.chosen : TAKES.scan, { id: it.id, hit, label: hit ? this.ready : '', wait: BEAT / 2 }); this.log.push(['look', it, hit]); });
     return this.stretch();
   }
-  // Compares each task with the last dotted one: two beats to wonder, two beats for the answer.
+  // Compares each task with the last dotted one: four beats to read the question, two for the answer.
   ask(than, items, { yes = false, word = 'More than' } = {}) {
     this.add('box', 0, { id: than.id }, items.length * TAKES.ask * BEAT);
-    items.forEach((it, i) => { const hit = yes && i === items.length - 1; this.add('look', TAKES.ask, { id: it.id, hit, ask: [word, than.text + '?'], label: hit ? 'Yes' : 'No', wait: TAKES.ask / 2 * BEAT }); this.log.push(['look', it, hit]); });
+    items.forEach((it, i) => { const hit = yes && i === items.length - 1; this.add('look', TAKES.ask, { id: it.id, hit, ask: [word, than.text + '?'], label: hit ? 'Yes' : 'No', wait: 4 * BEAT }); this.log.push(['look', it, hit]); });
     return this;
   }
   work(it, { more = false } = {}) { this.add('work', TAKES.work, { id: it.id, label: 'Working' }); it.more = more; this.log.push(['work', it, more]); return this; }
-  // Says whether the task is finished, as the step that deals with it lights up.
-  done(it, n) { const o = { id: it.id, label: it.more ? 'Not finished' : 'Finished' }; if (!n) { this.add('verdict', TAKES.verdict, o); return this; } const at = this.beat; this.step(n); const to = this.beat; this.beat = at; this.add('verdict', to - at, o); return this; }
+  // Says whether the task is finished. The word stays while the step that deals with it is read, and goes when the arrow does.
+  done(it, n) { const o = { id: it.id, label: it.more ? 'Not finished' : 'Finished' }; const e = this.add('verdict', TAKES.verdict, o); if (n) { this.step(n); e.d = +(this.beat * BEAT - e.t - .65).toFixed(3); } return this; }
   end() { this.beat += 6; this.total = this.beat * BEAT; return this; }
 }
 module.exports = { Video };
