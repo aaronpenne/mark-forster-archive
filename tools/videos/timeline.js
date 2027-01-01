@@ -1,47 +1,50 @@
 // Turns a script into a list of timed events. draw.py draws them.
-// Only one thing moves at a time: a step lights up, there is time to read it, and then it happens on the page.
+// Everything happens on a steady beat. Each kind of action always takes the same time, and a step or a stroke of the pen starts on every other beat.
+// Only one thing happens at a time: a step lights up, there is time to read it, and then it happens on the page.
+const BEAT = .5, TAKES = { newStep: 4, step: 2, write: 2, head: 2, dot: 2, cross: 2, join: 1, line: 2, columns: 2, dismiss: 2, scan: 1, chosen: 2, ask: 4, work: 4, verdict: 2 };
+
 class Video {
-  constructor(id, title, year, layout, steps, ready = 'Stands out') { Object.assign(this, { id, title, year, layout, steps, ready, T: .5, sheets: {}, events: [], log: [], seen: new Set(), lines: {}, asks: 0 }); }
-  add(kind, d, o = {}) { const e = { kind, t: +this.T.toFixed(3), d: +d.toFixed(3), ...o }; this.events.push(e); return e; }
-  wait(s) { this.T += s; return this; }
-  hold(n) { const first = !this.seen.has(n); this.seen.add(n); return first ? .7 + this.steps[n - 1].split(/\s+/).length * .21 : .6; }
-  step(n) { this.add('step', 0, { n: n - 1 }); this.T += this.hold(n); return this; }
+  constructor(id, title, year, layout, steps, ready = 'Stands out') { Object.assign(this, { id, title, year, layout, steps, ready, beat: 2, sheets: {}, events: [], log: [], seen: new Set(), lines: {} }); }
+  // Adds an event that is drawn in d seconds, and moves on by the beats that its kind takes.
+  add(kind, takes, o = {}, d = takes * BEAT) { if (kind !== 'look' && kind !== 'join') this.even(); const e = { kind, t: +(this.beat * BEAT).toFixed(3), d: +d.toFixed(3), ...o }; this.events.push(e); this.beat += takes; return e; }
+  even() { this.beat += this.beat % 2; return this; }
+  step(n) { this.even(); if (this.now === n) return this; this.now = n; const first = !this.seen.has(n); this.seen.add(n); this.add('step', first ? TAKES.newStep : TAKES.step, { n: n - 1 }); return this; }
   pages(ids) { [].concat(ids).forEach(i => { this.sheets[i] = { id: i }; }); this.log.push(['view', [].concat(ids)]); return this; }
-  write(sheet, row, text, { col = 0, speed = 1 } = {}) {
-    const item = { sheet, row, col, text, id: this.events.length }, d = (.25 + text.length * .085) / speed;
-    this.add('write', d, { sheet, row, col, text, id: item.id }); this.T += d + .16; this.log.push(['write', item]); return item;
+  write(sheet, row, text, { col = 0 } = {}) {
+    const item = { sheet, row, col, text, id: this.events.length };
+    this.add('write', TAKES.write, { sheet, row, col, text, id: item.id }, Math.min(.84, .3 + text.length * .045)); this.log.push(['write', item]); return item;
   }
-  head(sheet, text) { const d = .2 + text.length * .07; this.add('head', d, { sheet, text }); this.T += d + .2; return this; }
-  dot(it) { this.add('dot', .25, { id: it.id }); this.T += .6; this.log.push(['dot', it]); return this; }
+  head(sheet, text) { this.add('head', TAKES.head, { sheet, text }, .7); return this; }
+  dot(it) { this.add('dot', TAKES.dot, { id: it.id }, .3); this.log.push(['dot', it]); return this; }
   cross(it) {
-    this.add('cross', .42, { id: it.id }); this.T += .55; this.log.push(['cross', it]);
+    this.add('cross', TAKES.cross, { id: it.id }, .5); this.log.push(['cross', it]);
     // Join crossed-out tasks that are directly above or below each other.
     const near = this.log.filter(l => l[0] === 'cross').map(l => l[1]).filter(o => o !== it && o.sheet === it.sheet && o.col === it.col && Math.abs(o.row - it.row) === 1 && !(this.lines[it.sheet] || []).includes(Math.min(o.row, it.row)));
-    near.forEach(o => { this.add('join', .22, { ids: [o.id, it.id] }); this.T += .3; });
-    this.T += .2; return this;
+    near.forEach(o => this.add('join', TAKES.join, { ids: [o.id, it.id] }, .3)); return this.even();
   }
-  line(sheet, row) { this.add('line', .7, { sheet, row }); this.T += 1; (this.lines[sheet] = this.lines[sheet] || []).push(row); this.log.push(['line', { sheet, row }]); return this; }
-  columns(sheet) { this.add('columns', .8, { sheet }); this.T += 1; return this; }
-  highlight(items) { items.forEach(it => { this.add('dismiss', .55, { id: it.id }); this.T += .75; this.log.push(['dismiss', it]); }); return this; }
-  read(items, labels = []) { items.forEach((it, i) => { const d = labels[i] ? .9 : .3; this.add('look', d, { id: it.id, label: labels[i] || '' }); this.T += d; this.log.push(['read', it]); }); this.T += .2; return this; }
+  line(sheet, row) { this.add('line', TAKES.line, { sheet, row }, .7); (this.lines[sheet] = this.lines[sheet] || []).push(row); this.log.push(['line', { sheet, row }]); return this; }
+  columns(sheet) { this.add('columns', TAKES.columns, { sheet }, .8); return this; }
+  highlight(items) { items.forEach(it => { this.add('dismiss', TAKES.dismiss, { id: it.id }, .6); this.log.push(['dismiss', it]); }); return this; }
+  read(items, labels = []) { items.forEach((it, i) => { this.add('look', labels[i] ? 2 : TAKES.scan, { id: it.id, label: labels[i] || '' }); this.log.push(['read', it]); }); return this.stretch(); }
+  // Holds the last thing for one more beat when that is needed to end on an even one.
+  stretch() { if (this.beat % 2) { this.events[this.events.length - 1].d += BEAT; this.beat++; } return this; }
+  // Stays on the last thing for some more beats.
+  hold(n) { this.events[this.events.length - 1].d += n * BEAT; this.beat += n; return this; }
   // Looks at each task in turn. With yes, the last one is chosen.
-  look(items, { yes = false, step = .5 } = {}) {
-    items.forEach((it, i) => { const hit = yes && i === items.length - 1, d = hit ? 1.5 : step + .1; this.add('look', d, { id: it.id, hit, label: hit ? this.ready : '', wait: .35 }); this.T += d; this.log.push(['look', it, hit]); });
-    this.T += .1; return this;
+  look(items, { yes = false } = {}) {
+    items.forEach((it, i) => { const hit = yes && i === items.length - 1; this.add('look', hit ? TAKES.chosen : TAKES.scan, { id: it.id, hit, label: hit ? this.ready : '', wait: BEAT / 2 }); this.log.push(['look', it, hit]); });
+    return this.stretch();
   }
-  // Compares each task with the last dotted one, which is boxed. Slower the first few times.
+  // Compares each task with the last dotted one: two beats to wonder, two beats for the answer.
   ask(than, items, { yes = false, word = 'More than' } = {}) {
-    const box = this.add('box', 0, { id: than.id }), t0 = this.T; this.T += .35;
-    items.forEach((it, i) => {
-      const hit = yes && i === items.length - 1, think = this.asks < 2 ? 1.5 : this.asks < 5 ? 1 : .6, d = think + (hit ? 1.1 : this.asks < 5 ? .9 : .6); this.asks++;
-      this.add('look', d, { id: it.id, hit, ask: [word, than.text + '?'], label: hit ? 'Yes' : 'No', wait: think }); this.T += d; this.log.push(['look', it, hit]);
-    });
-    box.d = +(this.T - t0).toFixed(3); this.T += .1; return this;
+    this.add('box', 0, { id: than.id }, items.length * TAKES.ask * BEAT);
+    items.forEach((it, i) => { const hit = yes && i === items.length - 1; this.add('look', TAKES.ask, { id: it.id, hit, ask: [word, than.text + '?'], label: hit ? 'Yes' : 'No', wait: TAKES.ask / 2 * BEAT }); this.log.push(['look', it, hit]); });
+    return this;
   }
-  work(it, { more = false, d = 1.8 } = {}) { this.add('work', d, { id: it.id, label: 'Working' }); this.T += d; it.more = more; this.log.push(['work', it, more]); return this; }
+  work(it, { more = false } = {}) { this.add('work', TAKES.work, { id: it.id, label: 'Working' }); it.more = more; this.log.push(['work', it, more]); return this; }
   // Says whether the task is finished, as the step that deals with it lights up.
-  done(it, n) { if (n) this.add('step', 0, { n: n - 1 }); const d = Math.max(1, n ? this.hold(n) : 1); this.add('verdict', d, { id: it.id, label: it.more ? 'Not finished' : 'Finished' }); this.T += d + .1; return this; }
-  end() { this.T += 3; this.total = this.T; return this; }
+  done(it, n) { const o = { id: it.id, label: it.more ? 'Not finished' : 'Finished' }; if (!n) { this.add('verdict', TAKES.verdict, o); return this; } const at = this.beat; this.step(n); const to = this.beat; this.beat = at; this.add('verdict', to - at, o); return this; }
+  end() { this.beat += 6; this.total = this.beat * BEAT; return this; }
 }
 module.exports = { Video };
 if (require.main === module) { const S = require('./scripts.js'), o = {}; for (const k in S) { const v = S[k](); o[k] = { title: v.title, year: v.year, layout: v.layout, steps: v.steps, total: v.total, events: v.events }; } console.log(JSON.stringify(o)); }
