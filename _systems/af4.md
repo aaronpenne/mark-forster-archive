@@ -19,11 +19,11 @@ Each day, start where you left off. He left his last task open, with a dot besid
 
 ## Urgent tasks
 
-If something needs doing now, do it now ([2009](/2009/09/05/preliminary-instructions-for-autofocus-v-4/#comments:~:text=You%20can%20only%20go%20one%20way%20through)). Then carry on from that task. Don’t go back to where you were ([2009](/forum/post/916458/#post916488)). Moving through the lists quickly takes care of most other urgent work ([2009](/forum/post/916989/#post917999)). If your work is always urgent, [Autofocus 2](/systems/af2/) may suit you better, but don’t switch between the two ([2009](/forum/post/916989/#post917022), [2009](/forum/post/916989/#post917999)).
+If something needs doing now, do it now ([2009](/2009/09/05/preliminary-instructions-for-autofocus-v-4/#comments:~:text=You%20can%20only%20go%20one%20way%20through)). Then carry on from that task. Don’t go back to where you were ([2009](/forum/post/916458/#post916488)). Moving through the lists quickly takes care of most other urgent work ([2009](/forum/post/916989/#post917999)). Mark spent about the same time on the closed list on each visit, whether it was long or short ([2009](/forum/post/882075/#post883008)). If your work is always urgent, [Autofocus 2](/systems/af2/) may suit you better, but don’t switch between the two ([2009](/forum/post/916989/#post917022), [2009](/forum/post/916989/#post917999)).
 
 ## Keep the list short
 
-This is the most important thing to get right. A long list means a long time before you draw a new line. The open list grows and the closed list hardly moves ([2009](/forum/post/899977/#post967377)). Starting with a pile of tasks from old lists “really kills AF4”, because the first closed list can take weeks or months ([2009](/forum/post/937599/#post941451)). List only what you are working on now ([2009](/forum/post/899977/#post933726)).
+This is the most important thing to get right. A long list means a long time before you draw a new line. The open list grows and the closed list hardly moves ([2009](/forum/post/899977/#post967377)). Starting with a pile of tasks from old lists “really kills AF4”, because the first closed list can take weeks or months ([2009](/forum/post/937599/#post941451)). List only what you are working on now ([2009](/forum/post/899977/#post933726)). Put anything you can’t or don’t want to do within two days in a reminder ([2009](/forum/post/915943/#post916548)).
 
 - Add tasks as they come up ([2009](/forum/post/937599/#post941451)).
 - Don’t add to the closed list, and don’t expect to finish it in a day ([2010](/forum/post/989552/#post989591)).
@@ -32,7 +32,7 @@ This is the most important thing to get right. A long list means a long time bef
 
 ## More than one place
 
-Keep a separate list for each location. Don’t skip dismissing because you are in the wrong place ([2009](/forum/post/950905/#post950912)). If you do, you are working from an open list alone, and the system stops working ([2009](/forum/post/950905/#post952884)). You may write dismissed tasks straight back on the open list ([2009](/forum/post/939541/#post940442)).
+Keep a separate list for each location. Don’t skip dismissing because you are in the wrong place ([2009](/forum/post/950905/#post950912)). If you do, you are working from an open list alone, and the system stops working ([2009](/forum/post/950905/#post952884)). If you do keep one list for work and home, finish each work day near the start of the open list, so that your home tasks are all still to come that evening ([2010](/forum/post/997657/#post998421)). You may write dismissed tasks straight back on the open list ([2009](/forum/post/939541/#post940442)).
 
 Other lists are fine alongside this one. Write “Work on Project X” or “Telephone Call List” as a task, and use that list when you reach it ([2009](/forum/post/964712/#post964746)).
 

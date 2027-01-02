@@ -14,13 +14,13 @@ You keep one long list and always start looking from the end, where the newest t
 6. Then draw a new line under the oldest block of tasks. These have until tomorrow.
 7. Read the list from the beginning to the end before you start work ([2009](/2009/06/27/autofocus-2-time-management-system-af2/)).
 
-Don’t rewrite a task at the end of the list just to escape the line ([2009](/forum/post/819735/#post819864)).
+Don’t rewrite a task at the end of the list just to escape the line ([2009](/forum/post/819735/#post819864)). A day with no time for the list doesn’t count towards dismissing, but decide that beforehand, not when the day goes wrong ([2009](/forum/post/822925/#post831729)).
 
 ## Why it works backwards
 
 New and urgent work is at the end, so you see it first. You also start from a slightly different place each time, because you keep adding tasks. When Mark tried it from the front, he read the same tasks over and over without taking them in ([2009](/forum/post/830928/#post831727)). He also tried carrying on from where he was, and found that going back to the end kept the list more sensitive to the time of day and to new work ([2009](/2009/06/27/autofocus-2-time-management-system-af2/#comments:~:text=quickly%20found%20that%20it%20was%20much%20better)).
 
-The line pulls you the other way. To save the oldest tasks you have to go back to them, passing everything else on the way. Break up large blocks of old tasks so that you never have to drop many at once ([2009](/forum/post/818889/#post819115)). Reading the list each morning does the same job. Without it you are “heading off into the desert with no idea where you're going” ([2009](/2009/06/27/autofocus-2-time-management-system-af2/#comments:~:text=it%27s%20important%20to%20be%20aware%20of%20the%20items)).
+The line pulls you the other way. To save the oldest tasks you have to go back to them, passing everything else on the way. That is why tasks due to be dropped stay at the beginning, and why you shouldn’t skip straight to them ([2009](/forum/post/821318/#post822399), [2009](/forum/post/819952/#post820194)). Break up large blocks of old tasks so that you never have to drop many at once ([2009](/forum/post/818889/#post819115)). Reading the list each morning does the same job. Without it you are “heading off into the desert with no idea where you're going” ([2009](/2009/06/27/autofocus-2-time-management-system-af2/#comments:~:text=it%27s%20important%20to%20be%20aware%20of%20the%20items)).
 
 ## Starting the list
 
