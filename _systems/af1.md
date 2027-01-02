@@ -6,7 +6,7 @@ Autofocus is one long list in a notebook. You work through it a page at a time, 
 
 ## Rules
 
-Use a lined notebook with 25 to 35 lines on a page.
+Use a lined notebook with 25 to 35 lines on a page. Short pages slow you down, because you have to do something on each one ([2009](/forum/post/624280/#post624442)). In August 2011 Mark used 46 lines and wondered whether longer pages might solve some of the system’s problems ([2011](/forum/post/1550964/#post1569968)).
 
 1. Write your tasks in one list, one to a line. Add new ones at the end.
 2. Read quickly through the first page without doing anything. If this puts you off, leave it out ([2015](/forum/post/2471107/#post2471184)).
@@ -16,13 +16,15 @@ Use a lined notebook with 25 to 35 lines on a page.
 6. If you visit a page and nothing stands out, dismiss everything left on it with a highlighter. This doesn’t apply to the last page, where you are still adding tasks.
 7. After the last page, go back to the first page with tasks left ([2009](/2009/01/06/autofocus-system-instructions/)).
 
-Each day, start where you left off ([2009](/2009/01/06/the-first-day-of-the-new-system/#comments:~:text=At%20the%20beginning%20of%20the%20day)). If something needs to be done now, do it now, wherever it is ([2010](/2010/10/26/my-favourite-time-management-system/)).
+Each day, start where you left off ([2009](/2009/01/06/the-first-day-of-the-new-system/#comments:~:text=At%20the%20beginning%20of%20the%20day)). Or start on the page that holds the first task you wrote the day before. In January 2012 Mark said he couldn’t imagine how he had missed this for three years ([2012](/forum/post/1688987/#post1689663)). It puts yesterday’s new and unfinished work first ([2012](/forum/post/1688987/#post1689569)). If something needs to be done now, do it now, wherever it is ([2010](/2010/10/26/my-favourite-time-management-system/)).
 
 You only have to do one task on each visit to a page ([2009](/2009/06/13/autofocus-a-closer-look-at-dismissal/#comments:~:text=On%20each%20visit%20to%20a%20page)).
 
+Mark put a dot in the margin when he started a task, and drew the line across from the dot when he finished ([2009](/forum/post/628293/#post628548)). He joined crossed-out neighbours with a line down through the dots, so the open tasks were easy to see ([2009](/forum/post/637804/#post684736)).
+
 ## What “standing out” means
 
-A task stands out when it feels ready to be done, whether it is pleasant or not ([2009](/forum/post/667000/#post668186)). Don’t try to work out priorities. Wait for a feeling of release about a task ([2009](/2009/01/06/autofocus-system-instructions/)). The skill is like a tennis player’s: they react without analysing, but the reaction comes from experience ([2009](/2009/01/06/clarification-speed-of-movement/#comments:~:text=No%2C%20not%20random)).
+A task stands out when it feels ready to be done, whether it is pleasant or not ([2009](/forum/post/667000/#post668186)). Don’t try to work out priorities. Wait for a feeling of release about a task ([2009](/2009/01/06/autofocus-system-instructions/)). The skill is like a tennis player’s: they react without analysing, but the reaction comes from experience ([2009](/2009/01/06/clarification-speed-of-movement/#comments:~:text=No%2C%20not%20random)). If everything on a page stands out, do no more than half of it before you move on ([2009](/forum/post/635118/#post635618)). If nothing ever does, try giving each task a mark out of 10 for how much you resist it ([2009](/forum/post/660002/#post661226)).
 
 You are only ever choosing from one page. Mark had 111 tasks at one point and never had to choose from more than 32 ([2009](/2009/01/10/autofocus-beta-testers/#comments:~:text=AF%20consists%20of%20a%20series%20of%20closed%20lists)).
 
@@ -46,9 +48,11 @@ If a page puts you off, remember that you only have to do one task on it, and on
 
 Autofocus is also meant to help you find out what your goals are. Start a project as “Plan Project X”, and break it down until you have a lot of small, definite tasks. What fits your goals will get done often and well. The rest will be dismissed. This works only if you are ready to dismiss a great deal, sometimes a whole page ([2015](/forum/post/2468533/#post2470366)).
 
+For a big project, Mark wrote “Project X Action” on the list. When he reached it, he made a separate task list for the project ([2009](/forum/post/700900/#post795070)).
+
 ## Dismissing tasks
 
-When a page produces nothing, you choose between doing one of its tasks and admitting that you aren’t going to do any of them. Without this step it is only a to-do list ([2009](/2009/06/13/autofocus-a-closer-look-at-dismissal/)). Mark said in 2021 that this makes Autofocus easier than [Simple Scanning](/systems/simple-scanning/), where tasks that never move stay on the list as a reproach ([2021](/2021/05/10/revisiting-autofocus/#comments:~:text=Dismissal%20is%20not%20intended%20to%20be%20tough)). You don’t need to decide whether to dismiss. Follow the rule. It isn’t a failure, and Mark once dismissed 30 of the 32 tasks on a page ([2010](/2010/10/26/my-favourite-time-management-system/#comments:~:text=When%20I%20first%20introduced%20AF1)).
+When a page produces nothing, you choose between doing one of its tasks and admitting that you aren’t going to do any of them. Without this step it is only a to-do list ([2009](/2009/06/13/autofocus-a-closer-look-at-dismissal/)). Mark said in 2021 that this makes Autofocus easier than [Simple Scanning](/systems/simple-scanning/), where tasks that never move stay on the list as a reproach ([2021](/2021/05/10/revisiting-autofocus/#comments:~:text=Dismissal%20is%20not%20intended%20to%20be%20tough)). You don’t need to decide whether to dismiss. Follow the rule. It isn’t a failure, and Mark once dismissed 30 of the 32 tasks on a page ([2010](/2010/10/26/my-favourite-time-management-system/#comments:~:text=When%20I%20first%20introduced%20AF1)). Dismiss a task even if you can’t do it at that moment. It has already had plenty of chances ([2009](/forum/post/673196/#post675668)).
 
 Dismissed doesn’t mean never. Keep a recurring task called “Review dismissed tasks” ([2009](/forum/post/698321/#post698501)). For each one, let some time pass, then ask ([2009](/2009/06/13/autofocus-a-closer-look-at-dismissal/)):
 
@@ -70,7 +74,7 @@ If you still have too much, set a limit of about 15 active pages. When you start
 
 ## Work and home
 
-Either keep a list for each place ([2009](/2009/01/06/the-first-day-of-the-new-system/#comments:~:text=really%20up%20to%20you%20to%20decide)), or divide each page into a work part and a home part. Choose from the whole page, but dismiss only work tasks at work and home tasks at home ([2009](/forum/post/624652/#post624701)).
+Either keep a list for each place ([2009](/2009/01/06/the-first-day-of-the-new-system/#comments:~:text=really%20up%20to%20you%20to%20decide)), or divide each page into a work part and a home part. Choose from the whole page, but dismiss only work tasks at work and home tasks at home ([2009](/forum/post/624652/#post624701)). When travelling, Mark used a separate notebook with only the tasks and projects for the trip ([2009](/forum/post/764172/#post765550)).
 
 ## Changing notebooks
 
@@ -85,6 +89,8 @@ Finish the old notebook alongside the new one, or copy the open tasks across. If
 ## How it turned out
 
 Mark found that Autofocus lowered resistance and could feel almost addictive. It had three weaknesses. Easy tasks crowd out hard ones, urgent tasks wait too long, and it is poor for tasks that must be done in order ([2011](/2011/01/24/review-of-the-systems-autofocus-1/)). Most of his later systems tried to fix these without losing the ease.
+
+In January 2012 he began to think its main purpose was not to filter tasks but to keep action going, because doing something once leads to doing more of it ([2012](/forum/post/672251/#post1691917)). He saw that the dismissal rule keeps your attention on what you haven’t done ([2012](/forum/post/1690127/#post1693171)).
 
 He kept coming back to it. In 2010 he called it his favourite, and wondered whether the versions after it had been “just a giant distraction” ([2010](/2010/10/26/my-favourite-time-management-system/), [2010](/forum/post/1131336/#post1142651)). In January 2013 he said the original rules work better than any of the changes people had suggested, provided you don’t hesitate to dismiss tasks and you keep “Weed List” as a recurring task ([2013](/forum/post/2037791/#post2054922), [2013](/forum/post/2037791/#post2055235)). Later that year he thought he had misnamed it. It doesn’t whittle many things down to a few. It grows a few good plants from a lot of seeds, so “Seedbed” would have been a better name ([2013](/forum/post/2227611/#post2236030)). In December 2014 he wrote that Autofocus suited his own way of working best. He had developed the later systems more for the people on the forum than for himself ([2014](/forum/post/2443900/#post2448622)).
 

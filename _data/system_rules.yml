@@ -41,6 +41,7 @@ af1:
   - "Keep going round the same page until nothing stands out, then turn to the next."
   - "If nothing stands out on your first pass of a page, dismiss everything left on it with a highlighter. The last page is exempt."
   - "After the last page, go back to the first active page."
+  - "If something needs doing now, do it now."
 
 af2:
   - "Keep one list. Add new tasks at the end."
@@ -59,11 +60,12 @@ af3:
   - "Then draw a new line under the oldest block of tasks."
 
 af4:
-  - "Draw a line under your list. Above it is the Backlog. New tasks go below, in the Active List."
-  - "Go round and round the Backlog, doing what feels ready. Unfinished tasks go to the end of the Active List."
-  - "When a whole pass of the Backlog produces nothing, take one pass through the Active List."
-  - "Go back to the Backlog. If your first pass there produces nothing, dismiss what is left."
-  - "When the Backlog is empty, draw a new line. The Active List becomes the Backlog."
+  - "Draw a line under your list. Above it is the closed list. New tasks go below, in the open list."
+  - "Go round the closed list, doing what feels ready. Unfinished and recurring tasks go to the end of the open list."
+  - "When a whole round of the closed list produces nothing, go once through the open list."
+  - "Go back to the closed list. If your first time through produces nothing, dismiss what is left."
+  - "When nothing is left on the closed list, draw a new line. The open list becomes the closed list."
+  - "If something needs doing now, do it now."
 
 dwm:
   - "Use a page-a-day diary."
@@ -71,6 +73,7 @@ dwm:
   - "When you work on a task but need to return to it, write it on the page one week from today."
   - "Treat all pages from today onwards as one list. Go round it doing what stands out."
   - "Anything on a page before today has expired."
+  - "In a notebook instead, keep one list under dated headings and dot new tasks. Undotted tasks expire after a week, dotted ones after a month."
 
 3t:
   - "Pick three tasks."
@@ -102,6 +105,7 @@ fv:
   - "At the end of the list, do the dotted tasks in reverse order."
   - "Unfinished tasks go to the end of the list."
   - "Start again from the first task left."
+  - "Urgent? Write it at the end, dot it and do it next."
 
 smema:
   - "Write three tasks."
@@ -160,6 +164,7 @@ fvp:
   - "At the end of the list, do the last dotted task. If it isn’t finished, write it again at the end."
   - "Take the previous dotted task and ask the question again, looking only at tasks below the one you just did."
   - "When you have done the first task, dot the next one left and start again."
+  - "Urgent? Write it at the end and you will choose it next."
 
 five-two:
   - "Write five tasks."

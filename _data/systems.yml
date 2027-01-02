@@ -125,6 +125,7 @@
     - { text: "Notebook version, in Mark’s comments", url: /2010/10/26/my-favourite-time-management-system/#comments }
   full_list: true
   prunes: true
+  handles: [urgent]
 
 - id: 3t
   name: Three Task Method
@@ -305,7 +306,7 @@
   links:
     - { text: "Rules", url: /2016/04/12/no-list-types-i-the-hammer/ }
     - { text: "A reader’s week with it", url: /2020/09/07/testimonial-secrets-of-productive-peoples-52-system/ }
-  handles: [stuck]
+  handles: [stuck, finish]
 
 - id: no-list-af
   name: No-List Autofocus
@@ -389,7 +390,7 @@
     - { text: "Rules (original forum)", url: "http://markforster.squarespace.com/forum/post/2006818#post2070863" }
     - { text: "Mark on using it", url: /2017/02/15/this-one/ }
   full_list: true
-  handles: [urgent, simple]
+  handles: [urgent, long, simple]
 
 - id: nq-fvp
   name: No-Question FVP
@@ -464,6 +465,7 @@
   how: "Circle the first ten tasks until nothing stands out. Move on to the next ten."
   src: /2020/03/25/ten-tasks/
   full_list: true
+  handles: [long]
 
 - id: two-list-af2
   name: Two-List Autofocus 2
